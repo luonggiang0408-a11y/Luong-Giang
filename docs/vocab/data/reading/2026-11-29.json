@@ -1,0 +1,1003 @@
+{
+ "words": [
+  {
+   "word": "drive sb crazy",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "làm ai phát điên / khiến ai cực kỳ khó chịu"
+  },
+  {
+   "word": "assume",
+   "ipa": "/əˈsuːm/",
+   "pos": "Verb",
+   "meaning": "cho rằng, giả định điều gì là đúng khi chưa chắc chắn"
+  },
+  {
+   "word": "non-profit organization",
+   "ipa": "/ˌnɒnˈprɒf.ɪt ˌɔː.ɡən.aɪˈzeɪ.ʃən/",
+   "pos": "Phrase N",
+   "meaning": "tổ chức phi lợi nhuận"
+  },
+  {
+   "word": "out of st",
+   "ipa": "/ˈaʊt əv/",
+   "pos": "Prep",
+   "meaning": "ra khỏi đâu đó"
+  },
+  {
+   "word": "one by one",
+   "ipa": "/ˌwʌn baɪ ˈwʌn/",
+   "pos": "Phrase V",
+   "meaning": "lần lượt, từng cái một"
+  },
+  {
+   "word": "be (just) around the corner from + địa điểm",
+   "ipa": "/əˌraʊnd ðə ˈkɔː.nər/",
+   "pos": "Collocation",
+   "meaning": "gần đây = nearby"
+  },
+  {
+   "word": "be (just) around the corner",
+   "ipa": "/əˌraʊnd ðə ˈkɔː.nər/",
+   "pos": "Collocation",
+   "meaning": "sắp đến"
+  },
+  {
+   "word": "There's/There are + danh từ + around the corner",
+   "ipa": "/əˌraʊnd ðə ˈkɔː.nər/",
+   "pos": "Collocation",
+   "meaning": "gần đây = nearby"
+  },
+  {
+   "word": "show up",
+   "ipa": "/ʃəʊ ʌp/",
+   "pos": "Phrase V",
+   "meaning": "xuất hiện, có mặt, đến"
+  },
+  {
+   "word": "stretch",
+   "ipa": "/stretʃ/",
+   "pos": "Verb",
+   "meaning": "kéo dài, trải dài"
+  },
+  {
+   "word": "imagine V_ing",
+   "ipa": "/ɪˈmædʒ.ɪn/",
+   "pos": "Collocation",
+   "meaning": "tưởng tượng việc làm gì"
+  },
+  {
+   "word": "all the way through",
+   "ipa": "/ˌɔːl ðə weɪ ˈθruː/",
+   "pos": "Collocation",
+   "meaning": "xuyên suốt, từ đầu đến cuối"
+  },
+  {
+   "word": "load sth into sth",
+   "ipa": "/ləʊd/",
+   "pos": "Phrase V",
+   "meaning": "chất, xếp thứ gì vào đâu"
+  },
+  {
+   "word": "the whole process",
+   "ipa": "/ðə həʊl ˈprəʊ.ses/",
+   "pos": "Phrase N",
+   "meaning": "toàn bộ quá trình"
+  },
+  {
+   "word": "st take sb + khoảng thời gian to V",
+   "ipa": "/teɪk/",
+   "pos": "Collocation",
+   "meaning": "mất bao lâu để hoàn thành"
+  },
+  {
+   "word": "just under",
+   "ipa": "/dʒʌst ˈʌn.dər/",
+   "pos": "Phrase V",
+   "meaning": "chưa đến, ít hơn một chút"
+  },
+  {
+   "word": "rush hour",
+   "ipa": "/ˈrʌʃ ˌaʊə/",
+   "pos": "Noun",
+   "meaning": "giờ cao điểm"
+  },
+  {
+   "word": "be in a hurry",
+   "ipa": "/ɪn ə ˈhʌri/",
+   "pos": "Phrase V",
+   "meaning": "vội vã"
+  },
+  {
+   "word": "get stuck in traffic jams",
+   "ipa": "/ɡet stʌk ɪn ˈtræfɪk dʒæmz/",
+   "pos": "Collocation",
+   "meaning": "bị kẹt xe"
+  },
+  {
+   "word": "stressful",
+   "ipa": "/ˈstresfl/",
+   "pos": "Adj",
+   "meaning": "gây căng thẳng (nói về sự việc)"
+  },
+  {
+   "word": "a wide variety of",
+   "ipa": "/ə waɪd vəˈraɪəti əv/",
+   "pos": "Collocation",
+   "meaning": "rất nhiều loại khác nhau (Nhấn mạnh sự khác biệt giữa các loại trong cùng một nhóm)"
+  },
+  {
+   "word": "get to work",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "thời điểm đến nơi"
+  },
+  {
+   "word": "poor value for money",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "không đáng đồng tiền"
+  },
+  {
+   "word": "dress (the way you want)",
+   "ipa": "/dres/",
+   "pos": "Verb",
+   "meaning": "ăn mặc (theo ý mình)"
+  },
+  {
+   "word": "be willing to do sth",
+   "ipa": "/bi ˈwɪlɪŋ tə/",
+   "pos": "Collocation",
+   "meaning": "sẵn sàng làm gì"
+  },
+  {
+   "word": "experiment with sth",
+   "ipa": "/ɪkˈsperɪment wɪð/",
+   "pos": "Collocation",
+   "meaning": "thử nghiệm, thử cách mới với điều gì"
+  },
+  {
+   "word": "go into business",
+   "ipa": "/ɡəʊ ˈɪntə ˈbɪznəs/",
+   "pos": "Verb phrase",
+   "meaning": "bước vào kinh doanh"
+  },
+  {
+   "word": "engineering",
+   "ipa": "/ˌendʒɪˈnɪərɪŋ/",
+   "pos": "Noun",
+   "meaning": "ngành kỹ thuật"
+  },
+  {
+   "word": "an engineer",
+   "ipa": "/ˌendʒɪˈnɪə/",
+   "pos": "Noun",
+   "meaning": "kỹ sư"
+  },
+  {
+   "word": "architecture",
+   "ipa": "/ˈɑːkɪtektʃə/",
+   "pos": "Noun",
+   "meaning": "ngành kiến trúc"
+  },
+  {
+   "word": "an architect",
+   "ipa": "/ˈɑːkɪtekt/",
+   "pos": "Noun",
+   "meaning": "kiến trúc sư"
+  },
+  {
+   "word": "psychology",
+   "ipa": "/saɪˈkɒlədʒi/",
+   "pos": "Noun",
+   "meaning": "tâm lý học"
+  },
+  {
+   "word": "a psychologist",
+   "ipa": "/saɪˈkɒlədʒɪst/",
+   "pos": "Noun",
+   "meaning": "nhà tâm lý học"
+  },
+  {
+   "word": "undergraduate",
+   "ipa": "/ˌʌndəˈɡrædʒuət/",
+   "pos": "Noun",
+   "meaning": "sinh viên đại học"
+  },
+  {
+   "word": "a graduate (of somewhere)",
+   "ipa": "/ə ˈɡrædʒuət/",
+   "pos": "Noun/ V",
+   "meaning": "người đã tốt nghiệp (đại học)"
+  },
+  {
+   "word": "postgraduate",
+   "ipa": "/ˌpəʊstˈɡrædʒuət/",
+   "pos": "Noun / Adjective",
+   "meaning": "học viên sau đại học"
+  },
+  {
+   "word": "graduate from somewhere",
+   "ipa": "/ˈɡrædʒueɪt/",
+   "pos": "Verb",
+   "meaning": "tốt nghiệp ở (trường nào)"
+  },
+  {
+   "word": "a bachelor's degree in something",
+   "ipa": "/ə ˈbætʃələz dɪˈɡriː/",
+   "pos": "Noun phrase",
+   "meaning": "bằng cử nhân ngành..."
+  },
+  {
+   "word": "a first degree",
+   "ipa": "/ə fɜːst dɪˈɡriː/",
+   "pos": "Noun phrase",
+   "meaning": "bằng đại học đầu tiên"
+  },
+  {
+   "word": "a PhD student",
+   "ipa": "/ə ˌpiː eɪtʃ ˈdiː ˈstjuːdnt/",
+   "pos": "Noun phrase",
+   "meaning": "nghiên cứu sinh"
+  },
+  {
+   "word": "a doctoral candidate",
+   "ipa": "",
+   "pos": "Noun phrase",
+   "meaning": "nghiên cứu sinh"
+  },
+  {
+   "word": "certificate in something",
+   "ipa": "/səˈtɪfɪkət/",
+   "pos": "Noun",
+   "meaning": "chứng chỉ về..."
+  },
+  {
+   "word": "go on to do something",
+   "ipa": "/ɡəʊ ɒn tə duː/",
+   "pos": "Verb phrase",
+   "meaning": "sau đó làm tiếp (việc mới)"
+  }
+ ],
+ "passages": [
+  {
+   "title": "From Traffic Jams to the Metro",
+   "text": "For years, Minh's mornings were a battle. Like millions of people in Ho Chi Minh City, he had to **get to work** by eight, and that meant leaving home during the **rush hour**. If he **was in a hurry**, the situation only got worse, because the roads were so crowded that it was easy to **get stuck in traffic jams** for ages. The journey **took him forty minutes to** cover only ten kilometres, and he arrived at the office exhausted. He found the whole experience deeply **stressful**.\n\nEverything changed when his company moved to a new building that **is just around the corner from** a metro station. The new line **stretches** across the city from the north to the south, and the ride takes **just under** twenty-five minutes. Minh was afraid that the trains would be late, but they **show up** every four minutes. He can read a book **all the way through** his journey, something he never imagined doing while sitting on a motorbike.\n\nNow he arrives calm and ready to start the day. His colleagues have noticed the difference, and several of them have also decided to leave their cars at home and take the train.",
+   "summary_vi": "Minh bớt căng thẳng khi chuyển sang đi tàu điện ngầm thay vì kẹt xe giờ cao điểm.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase with its English definition.",
+     "items": [
+      {
+       "word": "rush hour",
+       "definition": "the busiest time of day on the roads, when people travel to or from work",
+       "explain": "Giờ cao điểm là lúc đường đông nhất vì mọi người đi làm hoặc về nhà."
+      },
+      {
+       "word": "be in a hurry",
+       "definition": "to need to do something quickly because you have little time",
+       "explain": "Be in a hurry nghĩa là vội vã vì không có nhiều thời gian."
+      },
+      {
+       "word": "get stuck in traffic jams",
+       "definition": "to be unable to move because many vehicles block the road",
+       "explain": "Cụm này chỉ việc bị kẹt xe, xe cộ không thể di chuyển."
+      },
+      {
+       "word": "stressful",
+       "definition": "causing worry and pressure",
+       "explain": "Stressful mô tả điều gì đó gây căng thẳng."
+      },
+      {
+       "word": "get to work",
+       "definition": "to arrive at the place where you work",
+       "explain": "Get to work là đến nơi làm việc."
+      },
+      {
+       "word": "st take sb + khoảng thời gian to V",
+       "definition": "used to say how much time someone needs to finish something",
+       "explain": "Cấu trúc 'take sb + thời gian + to V' nói ai đó mất bao lâu để làm gì."
+      },
+      {
+       "word": "just under",
+       "definition": "a little less than a particular number or amount",
+       "explain": "Just under là chưa đến, ít hơn một chút."
+      },
+      {
+       "word": "stretch",
+       "definition": "to cover a long distance or area; to extend",
+       "explain": "Stretch nghĩa là trải dài trên một khoảng cách lớn."
+      },
+      {
+       "word": "all the way through",
+       "definition": "from the beginning to the end without stopping",
+       "explain": "All the way through là xuyên suốt từ đầu đến cuối."
+      },
+      {
+       "word": "show up",
+       "definition": "to arrive or appear somewhere",
+       "explain": "Show up là xuất hiện, có mặt."
+      },
+      {
+       "word": "be (just) around the corner from + địa điểm",
+       "definition": "very near a particular place",
+       "explain": "Cụm này nghĩa là rất gần một địa điểm nào đó."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the box. Change the form if necessary.",
+     "wordBank": [
+      "rush hour",
+      "stressful",
+      "show up",
+      "stretches",
+      "all the way through",
+      "just under",
+      "gets stuck in traffic jams",
+      "get to work"
+     ],
+     "items": [
+      {
+       "q": "The buses are packed during ____, so I leave home before 7 a.m.",
+       "answer": "rush hour",
+       "explain": "Giờ cao điểm là lúc xe buýt đông nhất."
+      },
+      {
+       "q": "Planning a wedding for two hundred guests can be extremely ____.",
+       "answer": "stressful",
+       "explain": "Việc lo đám cưới lớn gây căng thẳng, cần tính từ stressful."
+      },
+      {
+       "q": "Please call me if your friends don't ____ at the party by nine.",
+       "answer": "show up",
+       "explain": "Show up là xuất hiện/đến dự."
+      },
+      {
+       "q": "The beautiful beach ____ for ten kilometres along the coast.",
+       "answer": "stretches",
+       "explain": "Chủ ngữ số ít nên dùng stretches (trải dài)."
+      },
+      {
+       "q": "I read the whole novel ____ on the flight to Hanoi.",
+       "answer": "all the way through",
+       "explain": "Đọc từ đầu đến cuối = all the way through."
+      },
+      {
+       "q": "Our flight takes ____ three hours, so we'll arrive before lunch.",
+       "answer": "just under",
+       "explain": "Chuyến bay chưa đến 3 giờ = just under three hours."
+      },
+      {
+       "q": "He hates driving downtown because he always ____.",
+       "answer": "gets stuck in traffic jams",
+       "explain": "Chủ ngữ 'he' nên dùng gets stuck in traffic jams."
+      },
+      {
+       "q": "What time do you usually ____ in the morning?",
+       "answer": "get to work",
+       "explain": "Hỏi mấy giờ đến chỗ làm: get to work."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer (a, b, c or d).",
+     "items": [
+      {
+       "q": "Why was Minh's journey to work so difficult before?",
+       "options": [
+        "The roads were crowded at rush hour.",
+        "His motorbike was often broken.",
+        "He lived very far from the city.",
+        "His boss did not allow him to arrive late."
+       ],
+       "answer": 0,
+       "explain": "Bài viết nói đường đông đúc vào giờ cao điểm khiến anh bị kẹt xe."
+      },
+      {
+       "q": "What changed Minh's daily routine?",
+       "options": [
+        "He bought a faster car.",
+        "His company moved near a metro station.",
+        "He started working from home.",
+        "He changed his job."
+       ],
+       "answer": 1,
+       "explain": "Công ty chuyển đến toà nhà gần ga tàu điện ngầm."
+      },
+      {
+       "q": "What can Minh do on the metro?",
+       "options": [
+        "Sleep for an hour",
+        "Watch a film",
+        "Read a whole book chapter",
+        "Read a book during the journey"
+       ],
+       "answer": 3,
+       "explain": "Anh có thể đọc sách suốt hành trình, điều không thể làm trên xe máy."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "Minh used to drive a car to work.",
+       "answer": "False",
+       "explain": "Bài nói anh ngồi trên xe máy, không phải ô tô."
+      },
+      {
+       "q": "The metro ride takes less than half an hour.",
+       "answer": "True",
+       "explain": "Chuyến đi mất chưa đến 25 phút."
+      },
+      {
+       "q": "Trains arrive every four minutes.",
+       "answer": "True",
+       "explain": "Bài nói tàu 'show up' mỗi bốn phút."
+      },
+      {
+       "q": "Minh pays less for the metro than he used to pay for petrol.",
+       "answer": "Not Given",
+       "explain": "Bài không đề cập đến chi phí."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A New Start in Da Nang",
+   "text": "When Lan moved to Da Nang, the building site next door **drove her crazy**. She had **assumed** that a small street would be quiet, but the machines started at six every morning. Luckily, a friendly neighbour told her about a **non-profit organization** that collects used books for village schools, and Lan decided to volunteer on Saturdays.\n\nThat first weekend, the volunteers carried heavy boxes **out of** an old storage room and checked the books **one by one**. Some were damaged, so they had to be repaired or thrown away. Then the team **loaded the boxes into** a small truck and drove them to a school in the mountains. Lan was surprised by how much she enjoyed **the whole process**.\n\nShe also discovered how convenient her new area was. **There's a cheap noodle shop around the corner**, and the library where the group meets **is just around the corner** too. Exams are coming soon, and the end of the semester **is around the corner**, so she studies there every evening. Now, when she tries to **imagine living** anywhere else, she realises she would miss the people she has met. The noise still annoys her sometimes, but she no longer thinks about moving away.",
+   "summary_vi": "Lan chuyển đến Đà Nẵng, bị tiếng ồn làm phiền nhưng tìm được niềm vui khi làm tình nguyện cho một tổ chức quyên góp sách.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase with its English definition.",
+     "items": [
+      {
+       "word": "drive sb crazy",
+       "definition": "to annoy someone very much",
+       "explain": "Drive sb crazy là làm ai đó phát điên vì khó chịu."
+      },
+      {
+       "word": "assume",
+       "definition": "to believe that something is true without having proof",
+       "explain": "Assume là cho rằng điều gì đúng dù chưa chắc chắn."
+      },
+      {
+       "word": "non-profit organization",
+       "definition": "a group that uses its money to help society rather than to make a profit",
+       "explain": "Tổ chức phi lợi nhuận không nhằm kiếm lời."
+      },
+      {
+       "word": "out of st",
+       "definition": "from the inside to the outside of a place",
+       "explain": "Out of nghĩa là ra khỏi một nơi."
+      },
+      {
+       "word": "one by one",
+       "definition": "separately, one after another",
+       "explain": "One by one là lần lượt từng cái."
+      },
+      {
+       "word": "be (just) around the corner",
+       "definition": "about to happen very soon",
+       "explain": "Cụm này nói điều gì sắp đến."
+      },
+      {
+       "word": "There's/There are + danh từ + around the corner",
+       "definition": "used to say that something is nearby",
+       "explain": "Cấu trúc này nói có thứ gì đó ở gần."
+      },
+      {
+       "word": "imagine V_ing",
+       "definition": "to form a picture in your mind of doing something",
+       "explain": "Imagine + V-ing là tưởng tượng việc làm gì."
+      },
+      {
+       "word": "load sth into sth",
+       "definition": "to put things inside a vehicle or container",
+       "explain": "Load sth into sth là chất đồ vào xe/hộp."
+      },
+      {
+       "word": "the whole process",
+       "definition": "all the stages of an activity from start to finish",
+       "explain": "The whole process là toàn bộ quá trình."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the box. Change the form if necessary.",
+     "wordBank": [
+      "drive me crazy",
+      "assume",
+      "non-profit organization",
+      "out of",
+      "one by one",
+      "are just around the corner",
+      "imagine living",
+      "the whole process"
+     ],
+     "items": [
+      {
+       "q": "My little brother's constant questions ____.",
+       "answer": "drive me crazy",
+       "explain": "Chủ ngữ số nhiều nên dùng drive me crazy."
+      },
+      {
+       "q": "Don't ____ that everyone knows the rules; explain them first.",
+       "answer": "assume",
+       "explain": "Assume là cho rằng; đừng cho rằng ai cũng biết."
+      },
+      {
+       "q": "She works for a ____ that provides free meals for homeless people.",
+       "answer": "non-profit organization",
+       "explain": "Tổ chức giúp người vô gia cư miễn phí là phi lợi nhuận."
+      },
+      {
+       "q": "The children ran ____ the classroom when the bell rang.",
+       "answer": "out of",
+       "explain": "Chạy ra khỏi lớp = out of."
+      },
+      {
+       "q": "The teacher called the students' names ____.",
+       "answer": "one by one",
+       "explain": "Gọi từng tên lần lượt = one by one."
+      },
+      {
+       "q": "The summer holidays ____, so everyone is excited.",
+       "answer": "are just around the corner",
+       "explain": "Kỳ nghỉ sắp đến, chủ ngữ số nhiều nên dùng are."
+      },
+      {
+       "q": "Can you ____ on a boat for a whole year?",
+       "answer": "imagine living",
+       "explain": "Sau imagine dùng V-ing."
+      },
+      {
+       "q": "We watched ____ of making paper from bamboo, from cutting to drying.",
+       "answer": "the whole process",
+       "explain": "Từ cắt đến phơi khô là toàn bộ quá trình."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer (a, b, c or d).",
+     "items": [
+      {
+       "q": "What problem did Lan have in her new street?",
+       "options": [
+        "Her neighbour was unfriendly.",
+        "Construction noise started very early.",
+        "The shops were too expensive.",
+        "The street was too quiet."
+       ],
+       "answer": 1,
+       "explain": "Máy móc ở công trường chạy từ sáu giờ sáng."
+      },
+      {
+       "q": "What does the non-profit organization do?",
+       "options": [
+        "It sells new books in shops.",
+        "It builds schools in the mountains.",
+        "It collects used books for village schools.",
+        "It repairs old trucks."
+       ],
+       "answer": 2,
+       "explain": "Tổ chức thu gom sách cũ cho trường làng."
+      },
+      {
+       "q": "Why does Lan not want to move away?",
+       "options": [
+        "Her rent is very low.",
+        "She would miss the people she has met.",
+        "The noise has completely stopped.",
+        "Her job is nearby."
+       ],
+       "answer": 1,
+       "explain": "Bài nói cô sẽ nhớ những người cô quen."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "Lan moved to Da Nang.",
+       "answer": "True",
+       "explain": "Câu đầu bài nêu rõ điều này."
+      },
+      {
+       "q": "The machines at the building site started at six every morning.",
+       "answer": "True",
+       "explain": "Bài nói máy móc bắt đầu lúc sáu giờ mỗi sáng."
+      },
+      {
+       "q": "All the books were in good condition.",
+       "answer": "False",
+       "explain": "Một số cuốn bị hỏng nên phải sửa hoặc bỏ."
+      },
+      {
+       "q": "Lan receives money for volunteering.",
+       "answer": "Not Given",
+       "explain": "Bài không nói gì về tiền công."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fashion on Her Own Terms",
+   "text": "Linh always loved fashion, but she hated shopping in big department stores. The clothes were expensive, and many of them were **poor value for money**: after two washes, the colours faded and the seams came apart. She also felt that she could not **dress the way she wanted** because shops sold the same boring styles to everybody.\n\nAfter graduating, she decided to **go into business** by herself. She rented a tiny workshop and bought a second-hand sewing machine. At first, she **was willing to work** sixteen hours a day, because she knew a new brand needs time to grow. She loved to **experiment with** different fabrics, such as recycled cotton and old silk scarves, and she often combined them in unexpected ways.\n\nHer shop now offers **a wide variety of** products, from simple T-shirts to colourful jackets, and customers say the quality lasts for years. Linh believes that fashion should be fun, not a rule that tells people what to wear. Her message to young designers is clear: stay curious, **be willing to** make mistakes, and never stop trying new ideas.",
+   "summary_vi": "Linh mở cửa hàng thời trang riêng để mọi người mặc theo ý thích với chất lượng đáng tiền.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase with its English definition.",
+     "items": [
+      {
+       "word": "poor value for money",
+       "definition": "not worth the price you pay for it",
+       "explain": "Poor value for money là không đáng đồng tiền."
+      },
+      {
+       "word": "dress (the way you want)",
+       "definition": "to wear the clothes that you choose",
+       "explain": "Dress the way you want là ăn mặc theo ý mình."
+      },
+      {
+       "word": "be willing to do sth",
+       "definition": "to be ready and happy to do something",
+       "explain": "Be willing to do sth là sẵn sàng làm gì."
+      },
+      {
+       "word": "experiment with sth",
+       "definition": "to try new ideas or methods to see what happens",
+       "explain": "Experiment with là thử nghiệm điều mới."
+      },
+      {
+       "word": "go into business",
+       "definition": "to start working for yourself by setting up a company",
+       "explain": "Go into business là bước vào kinh doanh."
+      },
+      {
+       "word": "a wide variety of",
+       "definition": "many different types of something",
+       "explain": "A wide variety of là rất nhiều loại khác nhau."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the box. Change the form if necessary.",
+     "wordBank": [
+      "poor value for money",
+      "dress the way they want",
+      "willing to",
+      "go into business",
+      "experiment with",
+      "a wide variety of"
+     ],
+     "items": [
+      {
+       "q": "The phone was ____ — it broke after only a month.",
+       "answer": "poor value for money",
+       "explain": "Hỏng sau một tháng nghĩa là không đáng tiền."
+      },
+      {
+       "q": "Students should be free to ____ at weekends.",
+       "answer": "dress the way they want",
+       "explain": "Tự do ăn mặc theo ý mình."
+      },
+      {
+       "q": "Are you ____ help me move house on Sunday?",
+       "answer": "willing to",
+       "explain": "Sau willing dùng to + V."
+      },
+      {
+       "q": "My uncle plans to ____ after he sells his farm.",
+       "answer": "go into business",
+       "explain": "Bán trang trại rồi bắt đầu kinh doanh."
+      },
+      {
+       "q": "Chefs often ____ new spices to create unusual dishes.",
+       "answer": "experiment with",
+       "explain": "Đầu bếp thử nghiệm gia vị mới."
+      },
+      {
+       "q": "The market sells ____ fruit, from mangoes to dragon fruit.",
+       "answer": "a wide variety of",
+       "explain": "Từ xoài đến thanh long là rất nhiều loại."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer (a, b, c or d).",
+     "items": [
+      {
+       "q": "Why did Linh dislike department stores?",
+       "options": [
+        "The shops were too far away.",
+        "Their clothes were costly and poor quality.",
+        "The staff were rude.",
+        "They sold only children's clothes."
+       ],
+       "answer": 1,
+       "explain": "Quần áo đắt và nhanh hỏng."
+      },
+      {
+       "q": "How did Linh start her business?",
+       "options": [
+        "She borrowed a lot of money from the bank.",
+        "She joined a large fashion company.",
+        "She opened a big shop in the city centre.",
+        "She rented a tiny workshop and bought a second-hand machine."
+       ],
+       "answer": 3,
+       "explain": "Cô thuê xưởng nhỏ và mua máy may cũ."
+      },
+      {
+       "q": "What is Linh's advice to young designers?",
+       "options": [
+        "Copy famous brands.",
+        "Stay curious and accept mistakes.",
+        "Only use expensive fabrics.",
+        "Avoid recycled materials."
+       ],
+       "answer": 1,
+       "explain": "Câu cuối: stay curious, be willing to make mistakes."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "Linh bought a new, expensive sewing machine.",
+       "answer": "False",
+       "explain": "Cô mua máy may cũ (second-hand)."
+      },
+      {
+       "q": "Linh uses recycled materials in her designs.",
+       "answer": "True",
+       "explain": "Cô dùng cotton tái chế và khăn lụa cũ."
+      },
+      {
+       "q": "Linh's shop sells only T-shirts.",
+       "answer": "False",
+       "explain": "Cửa hàng bán từ áo thun đến áo khoác."
+      },
+      {
+       "q": "Linh has opened shops in other countries.",
+       "answer": "Not Given",
+       "explain": "Bài không nhắc đến cửa hàng ở nước ngoài."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Three Friends, Three Careers",
+   "text": "Three friends from the same university took very different paths after their studies. Nam was a bright **undergraduate** who loved mathematics, so he chose **engineering**. He earned **a bachelor's degree in** mechanical engineering and is now **an engineer** at a car factory. His sister Hoa preferred drawing, and she studied **architecture** for five years. As **an architect**, she designs schools and small houses, and she is proud to be **a graduate of** the city's best design university.\n\nThe third friend, Tuan, was fascinated by people's behaviour, so he chose **psychology**. He completed **a first degree** in it, but he did not want to stop learning. He began **postgraduate** studies and later became **a PhD student** researching how teenagers deal with stress. Some people call him **a doctoral candidate**, but he simply says he is still a student. In the evenings he also took a short course and received **a certificate in** counselling, which will help him work with patients in the future.\n\nLast year Tuan told his friends the good news. He will **graduate from** his university next summer and then **go on to work** as **a psychologist** in a children's hospital. Nam and Hoa were delighted. They agreed that studying hard had been worth it, and they promised to meet every year to celebrate their different careers.",
+   "summary_vi": "Ba người bạn chọn ba con đường học tập khác nhau: kỹ sư, kiến trúc sư và nhà tâm lý học.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase with its English definition.",
+     "items": [
+      {
+       "word": "engineering",
+       "definition": "the study or job of designing and building machines, roads or bridges",
+       "explain": "Engineering là ngành kỹ thuật."
+      },
+      {
+       "word": "an engineer",
+       "definition": "a person whose job is to design or build machines, roads or buildings",
+       "explain": "An engineer là kỹ sư."
+      },
+      {
+       "word": "architecture",
+       "definition": "the study and art of designing buildings",
+       "explain": "Architecture là ngành kiến trúc."
+      },
+      {
+       "word": "an architect",
+       "definition": "a person who designs buildings",
+       "explain": "An architect là kiến trúc sư."
+      },
+      {
+       "word": "psychology",
+       "definition": "the scientific study of the mind and behaviour",
+       "explain": "Psychology là tâm lý học."
+      },
+      {
+       "word": "a psychologist",
+       "definition": "a person who studies the mind and treats mental problems",
+       "explain": "A psychologist là nhà tâm lý học."
+      },
+      {
+       "word": "undergraduate",
+       "definition": "a university student who is studying for a first degree",
+       "explain": "Undergraduate là sinh viên đại học chưa tốt nghiệp."
+      },
+      {
+       "word": "a graduate (of somewhere)",
+       "definition": "a person who has completed a university degree",
+       "explain": "A graduate là người đã tốt nghiệp."
+      },
+      {
+       "word": "postgraduate",
+       "definition": "relating to studies after a first degree; a student doing these studies",
+       "explain": "Postgraduate là sau đại học."
+      },
+      {
+       "word": "graduate from somewhere",
+       "definition": "to finish your studies at a school or university",
+       "explain": "Graduate from là tốt nghiệp ở trường nào."
+      },
+      {
+       "word": "a bachelor's degree in something",
+       "definition": "a first university qualification in a subject",
+       "explain": "Bằng cử nhân ngành nào đó."
+      },
+      {
+       "word": "a first degree",
+       "definition": "the first university qualification a person gets",
+       "explain": "A first degree là bằng đại học đầu tiên."
+      },
+      {
+       "word": "a PhD student",
+       "definition": "a person studying for the highest university degree",
+       "explain": "A PhD student là nghiên cứu sinh."
+      },
+      {
+       "word": "a doctoral candidate",
+       "definition": "a student who is working to get a doctorate",
+       "explain": "Doctoral candidate cũng là nghiên cứu sinh."
+      },
+      {
+       "word": "certificate in something",
+       "definition": "an official paper showing that you passed a course in a subject",
+       "explain": "Certificate in là chứng chỉ về lĩnh vực nào đó."
+      },
+      {
+       "word": "go on to do something",
+       "definition": "to do something new after finishing something else",
+       "explain": "Go on to do là sau đó làm tiếp việc mới."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the box. Change the form if necessary.",
+     "wordBank": [
+      "engineering",
+      "a first degree",
+      "an architect",
+      "a psychologist",
+      "undergraduate",
+      "a PhD student",
+      "graduate from",
+      "a certificate in"
+     ],
+     "items": [
+      {
+       "q": "She wants to design bridges, so she is studying ____.",
+       "answer": "engineering",
+       "explain": "Thiết kế cầu thuộc ngành kỹ thuật."
+      },
+      {
+       "q": "Many students get ____ in law before taking a master's.",
+       "answer": "a first degree",
+       "explain": "Bằng đại học đầu tiên là a first degree."
+      },
+      {
+       "q": "She is ____ who designs eco-friendly houses.",
+       "answer": "an architect",
+       "explain": "Người thiết kế nhà là kiến trúc sư."
+      },
+      {
+       "q": "Mai wants to become ____ and work with children.",
+       "answer": "a psychologist",
+       "explain": "Làm việc với trẻ em về tâm lý là nhà tâm lý học."
+      },
+      {
+       "q": "As a first-year ____, he lives in the university dormitory.",
+       "answer": "undergraduate",
+       "explain": "Sinh viên năm nhất là undergraduate."
+      },
+      {
+       "q": "She is ____ writing a thesis about climate change.",
+       "answer": "a PhD student",
+       "explain": "Viết luận án tiến sĩ là nghiên cứu sinh."
+      },
+      {
+       "q": "He plans to ____ Hanoi University next year.",
+       "answer": "graduate from",
+       "explain": "Tốt nghiệp trường: graduate from."
+      },
+      {
+       "q": "Ben took a short course and received ____ teaching English.",
+       "answer": "a certificate in",
+       "explain": "Chứng chỉ về dạy tiếng Anh: a certificate in."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer (a, b, c or d).",
+     "items": [
+      {
+       "q": "What does Hoa do for a living?",
+       "options": [
+        "She builds cars.",
+        "She treats patients.",
+        "She designs buildings.",
+        "She researches stress."
+       ],
+       "answer": 2,
+       "explain": "Hoa là kiến trúc sư, thiết kế trường học và nhà nhỏ."
+      },
+      {
+       "q": "What is Tuan researching?",
+       "options": [
+        "How teenagers deal with stress",
+        "How to build bridges",
+        "How to design houses",
+        "How cars are made"
+       ],
+       "answer": 0,
+       "explain": "Anh nghiên cứu cách thanh thiếu niên đối phó với căng thẳng."
+      },
+      {
+       "q": "What will Tuan do after he graduates?",
+       "options": [
+        "Work at a car factory",
+        "Work as a psychologist in a children's hospital",
+        "Study architecture",
+        "Leave the country"
+       ],
+       "answer": 1,
+       "explain": "Anh sẽ làm nhà tâm lý học ở bệnh viện nhi."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "Nam works at a car factory.",
+       "answer": "True",
+       "explain": "Bài nói Nam là kỹ sư ở nhà máy ô tô."
+      },
+      {
+       "q": "Hoa studied architecture for four years.",
+       "answer": "False",
+       "explain": "Bài nói cô học kiến trúc năm năm."
+      },
+      {
+       "q": "Tuan has already finished his PhD.",
+       "answer": "False",
+       "explain": "Anh vẫn còn là nghiên cứu sinh, sẽ tốt nghiệp vào mùa hè tới."
+      },
+      {
+       "q": "Nam and Hoa plan to open a company together.",
+       "answer": "Not Given",
+       "explain": "Bài không nhắc đến kế hoạch này."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
