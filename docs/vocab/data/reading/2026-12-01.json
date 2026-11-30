@@ -1,0 +1,1631 @@
+{
+ "words": [
+  {
+   "word": "look in",
+   "ipa": "",
+   "pos": "",
+   "meaning": "nhìn vào"
+  },
+  {
+   "word": "go into",
+   "ipa": "",
+   "pos": "",
+   "meaning": "đi vào"
+  },
+  {
+   "word": "squash",
+   "ipa": "",
+   "pos": "",
+   "meaning": ""
+  },
+  {
+   "word": "go wrong",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "Bất ổn, trục trặc"
+  },
+  {
+   "word": "on my own",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "tự một mình = by myself"
+  },
+  {
+   "word": "get on with st",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "tiếp tục làm việc đó / bắt tay vào làm đi (đừng trì hoãn nữa)"
+  },
+  {
+   "word": "run into",
+   "ipa": "",
+   "pos": "Pharse V",
+   "meaning": "tình cờ gặp ai"
+  },
+  {
+   "word": "shiny",
+   "ipa": "/ˈʃaɪ.ni/",
+   "pos": "Adj",
+   "meaning": "sáng bóng, bóng loáng"
+  },
+  {
+   "word": "digestive",
+   "ipa": "/daɪˈdʒestɪv/",
+   "pos": "Adj",
+   "meaning": "thuộc về tiêu hóa / liên quan đến tiêu hóa."
+  },
+  {
+   "word": "sneak into",
+   "ipa": "/sni:k/",
+   "pos": "Verb",
+   "meaning": "lén lút đi / làm gì đó một cách kín đáo để không bị phát hiện."
+  },
+  {
+   "word": "wise",
+   "ipa": "/waɪz/",
+   "pos": "Adj",
+   "meaning": "khôn ngoan, sáng suốt"
+  },
+  {
+   "word": "wisdom",
+   "ipa": "/ˈwɪz.dəm/",
+   "pos": "Noun",
+   "meaning": "sự khôn ngoan, sự thông thái, trí tuệ có được từ kiến thức và kinh nghiệm."
+  },
+  {
+   "word": "That always works",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "Cách đó lúc nào cũng hiệu quả / Cái đó luôn có tác dụng."
+  },
+  {
+   "word": "buckle up",
+   "ipa": "/ˈbʌk.əl ʌp/",
+   "pos": "Pharse V",
+   "meaning": "thắt/cài dây an toàn hoặc chuẩn bị tinh thần đi / sẵn sàng đi, vì sắp có chuyện khó khăn hoặc thú vị xảy ra.”"
+  },
+  {
+   "word": "have số lượng left",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "còn lại bao nhiêu"
+  },
+  {
+   "word": "linger",
+   "ipa": "/ˈlɪŋgər/",
+   "pos": "Verb",
+   "meaning": "nán lại, ở lại lâu hơn dự kiến hoặc kéo dài, vẫn còn dai dẳng."
+  },
+  {
+   "word": "Drop of coffee",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "Giọt cà phê"
+  },
+  {
+   "word": "Rectum",
+   "ipa": "/ˈrek.təm/",
+   "pos": "Noun",
+   "meaning": "Trực tràng"
+  },
+  {
+   "word": "block of flats",
+   "ipa": "/ˌblɑːk əv ˈflæts/",
+   "pos": "Noun",
+   "meaning": "tòa nhà gồm nhiều căn hộ"
+  },
+  {
+   "word": "an apartment building",
+   "ipa": "/ən əˈpɑːrtmənt ˌbɪldɪŋ/",
+   "pos": "Noun",
+   "meaning": "tòa nhà chung cư, tòa nhà gồm nhiều căn hộ"
+  },
+  {
+   "word": "refrigerator",
+   "ipa": "/rɪˈfrɪdʒ.ə.reɪ.t̬ɚ/",
+   "pos": "",
+   "meaning": "tủ lạnh"
+  },
+  {
+   "word": "quinoa",
+   "ipa": "/kɪnˈwɑː/",
+   "pos": "Noun",
+   "meaning": "Hạt diêm mạch"
+  },
+  {
+   "word": "fashionable clothes",
+   "ipa": "/ˈfæʃ.ən.ə.bəl kləʊðz~kloʊðz/",
+   "pos": "Collocation",
+   "meaning": "quần áo thời trang"
+  },
+  {
+   "word": "casual clothes",
+   "ipa": "/ˈkæʒ.u.əl kləʊðz/",
+   "pos": "Phrase N",
+   "meaning": "quần áo thường ngày"
+  },
+  {
+   "word": "shop with a friend",
+   "ipa": "/ʃɑːp/",
+   "pos": "",
+   "meaning": "đi mua sắm cùng bạn"
+  },
+  {
+   "word": "I'll take it.",
+   "ipa": "",
+   "pos": "",
+   "meaning": "Tôi lấy/mua món này."
+  },
+  {
+   "word": "eggplant",
+   "ipa": "/ˈeɡ.plænt/",
+   "pos": "Noun",
+   "meaning": "cà tím (AmE)"
+  },
+  {
+   "word": "aubergine",
+   "ipa": "/ˈəʊbərʒiːn/",
+   "pos": "Noun",
+   "meaning": "cà tím (BrE)"
+  },
+  {
+   "word": "radish",
+   "ipa": "/ˈræd.ɪʃ/",
+   "pos": "Noun",
+   "meaning": "củ cải nhỏ, thường là củ cải đỏ"
+  },
+  {
+   "word": "daikon",
+   "ipa": "/ˈdaɪkɑːn/",
+   "pos": "Noun",
+   "meaning": "củ cải trắng"
+  },
+  {
+   "word": "bean sprouts",
+   "ipa": "/ˈbiːn spraʊts/",
+   "pos": "Noun",
+   "meaning": "giá đỗ"
+  },
+  {
+   "word": "kohlrabi",
+   "ipa": "/ˌkoʊlˈrɑː.bi/",
+   "pos": "Noun",
+   "meaning": "su hào"
+  },
+  {
+   "word": "loofah",
+   "ipa": "/ˈluː.fə/",
+   "pos": "Noun",
+   "meaning": "quả mướp; xơ mướp"
+  },
+  {
+   "word": "just before serving",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "ngay trước khi dùng/dọn món"
+  },
+  {
+   "word": "basil",
+   "ipa": "/ˈbeɪ.zəl/",
+   "pos": "Noun",
+   "meaning": "rau húng quế"
+  },
+  {
+   "word": "shallot",
+   "ipa": "/ʃəˈlɑːt/",
+   "pos": "Adj",
+   "meaning": "hành tím/hành khô"
+  },
+  {
+   "word": "soy sauce",
+   "ipa": "/ˈsɔɪ ˌsɔːs/",
+   "pos": "Noun",
+   "meaning": "nước tương/xì dầu"
+  },
+  {
+   "word": "pay interest on sth",
+   "ipa": "/peɪ ˈɪn.trəst ɒn/",
+   "pos": "Collocation",
+   "meaning": "trả lãi cho khoản tiền nào đó"
+  },
+  {
+   "word": "Be diagnosed with + disease",
+   "ipa": "/ˌdaɪəɡˈnəʊs/",
+   "pos": "Collocation",
+   "meaning": "được chuẩn đoán bị bệnh gì"
+  },
+  {
+   "word": "be rich in vitamins",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "giàu vitamin"
+  },
+  {
+   "word": "overtake something/somebody",
+   "ipa": "/ˌəʊvəˈteɪk/",
+   "pos": "Phrase V",
+   "meaning": "vượt (xe khác)"
+  },
+  {
+   "word": "(turn onto) side road",
+   "ipa": "/ˈsaɪd rəʊd/",
+   "pos": "Noun",
+   "meaning": "(rẽ vào) đường nhánh, đường nhỏ"
+  },
+  {
+   "word": "step off something",
+   "ipa": "/step ɒf/",
+   "pos": "Verb",
+   "meaning": "bước xuống khỏi (lề đường, bậc…)"
+  },
+  {
+   "word": "a minor injury",
+   "ipa": "/ə ˈmaɪnə ˈɪndʒəri/",
+   "pos": "Noun",
+   "meaning": "thương tích nhẹ"
+  },
+  {
+   "word": "be badly damaged",
+   "ipa": "/ˈdæmɪdʒ/",
+   "pos": "Verb",
+   "meaning": "bị hư hại nặng"
+  },
+  {
+   "word": "pencil sharpener",
+   "ipa": "/ˈpensl ˌʃɑːpnə/",
+   "pos": "Noun",
+   "meaning": "gọt bút chì"
+  },
+  {
+   "word": "sharpen something",
+   "ipa": "/ˈʃɑːpən/",
+   "pos": "Verb",
+   "meaning": "gọt, mài cho sắc (bút chì)"
+  },
+  {
+   "word": "swap places (with somebody)",
+   "ipa": "/swɒp ˈpleɪsɪz/",
+   "pos": "Verb phrase",
+   "meaning": "đổi chỗ ngồi cho nhau"
+  },
+  {
+   "word": "be divided into something",
+   "ipa": "/dɪˈvaɪdɪd ˈɪntə/",
+   "pos": "Verb phrase",
+   "meaning": "được chia thành"
+  },
+  {
+   "word": "break the rules",
+   "ipa": "/breɪk ðə ruːlz/",
+   "pos": "Verb phrase",
+   "meaning": "vi phạm nội quy"
+  },
+  {
+   "word": "be punished (for doing something)",
+   "ipa": "/ˈpʌnɪʃt/",
+   "pos": "Verb phrase",
+   "meaning": "bị phạt (vì làm gì)"
+  },
+  {
+   "word": "stay behind",
+   "ipa": "/ˌsteɪ bɪˈhaɪnd/",
+   "pos": "Phrasal verb",
+   "meaning": "ở lại sau khi người khác đã về"
+  },
+  {
+   "word": "get into trouble (for doing something)",
+   "ipa": "/ɡet ˈɪntə ˈtrʌbl/",
+   "pos": "Verb phrase",
+   "meaning": "bị khiển trách, gặp rắc rối (vì làm gì)"
+  },
+  {
+   "word": "consonant",
+   "ipa": "/ˈkɒnsənənt/",
+   "pos": "Noun",
+   "meaning": "phụ âm"
+  },
+  {
+   "word": "revise for something ",
+   "ipa": "/rɪˈvaɪz fə/",
+   "pos": "Verb phrase",
+   "meaning": "ôn thi (BrE)/ rivew for something (AmE)"
+  },
+  {
+   "word": "do well",
+   "ipa": "/duː wel/",
+   "pos": "Verb phrase",
+   "meaning": "làm bài tốt, đạt kết quả tốt"
+  },
+  {
+   "word": "get a good grade",
+   "ipa": "/ɡet ə ɡʊd ɡreɪd/",
+   "pos": "Verb phrase",
+   "meaning": "đạt điểm tốt (grade: hay dùng ở Mỹ, điểm chữ A/B/C)"
+  },
+  {
+   "word": "get a good mark",
+   "ipa": "/ɡet ə ɡʊd mɑːk/",
+   "pos": "Verb phrase",
+   "meaning": "đạt điểm tốt (mark: hay dùng ở Anh, điểm số)"
+  },
+  {
+   "word": "do an essay",
+   "ipa": "/duː ən ˈeseɪ/",
+   "pos": "Verb phrase",
+   "meaning": "làm một bài luận (đồng nghĩa với write an essay)"
+  },
+  {
+   "word": "get through something",
+   "ipa": "/ɡet θruː/",
+   "pos": "Phrasal verb",
+   "meaning": "làm xong, học hết (một lượng nội dung)"
+  },
+  {
+   "word": "grade",
+   "ipa": "/ɡreɪd/",
+   "pos": "Noun",
+   "meaning": "điểm số, xếp loại (syn: mark)"
+  },
+  {
+   "word": "mark",
+   "ipa": "/mɑːk/",
+   "pos": "Noun",
+   "meaning": "điểm số (syn: grade)"
+  },
+  {
+   "word": "revision",
+   "ipa": "/rɪˈvɪʒn/",
+   "pos": "Noun",
+   "meaning": "việc ôn tập"
+  },
+  {
+   "word": "holding area",
+   "ipa": "/ˈhəʊl.dɪŋ ˈeə.ri.ə/",
+   "pos": "Noun phrase",
+   "meaning": "Nơi lưu giữ tạm thời; khu vực chứa thông tin trước khi được xử lý"
+  },
+  {
+   "word": "give something time to soak in",
+   "ipa": "/ɡɪv ˈsʌm.θɪŋ taɪm tə səʊk ɪn/",
+   "pos": "Verb phrase",
+   "meaning": "Cho bản thân thời gian để tiếp thu, hiểu và ghi nhớ thông tin"
+  },
+  {
+   "word": "get good grades (in something)",
+   "ipa": "/ɡet ɡʊd ɡreɪdz/",
+   "pos": "Verb phrase",
+   "meaning": "đạt điểm tốt (ở môn gì)"
+  },
+  {
+   "word": "get a place (at somewhere)",
+   "ipa": "/ɡet ə pleɪs/",
+   "pos": "Verb phrase",
+   "meaning": "đỗ / có suất học (ở trường nào)"
+  },
+  {
+   "word": "study for / do a degree (in something)",
+   "ipa": "/ˈstʌdi fər ə dɪˈɡriː/",
+   "pos": "Verb phrase",
+   "meaning": "học lấy bằng đại học (ngành gì)"
+  },
+  {
+   "word": "have / get a degree (in something)",
+   "ipa": "/hæv ə dɪˈɡriː/",
+   "pos": "Verb phrase",
+   "meaning": "có bằng (ngành gì)"
+  },
+  {
+   "word": "complete a course successfully",
+   "ipa": "/kəmˈpliːt ə kɔːs səkˈsesfəli/",
+   "pos": "Verb phrase",
+   "meaning": "hoàn thành khóa học thành công"
+  },
+  {
+   "word": "receive a certificate",
+   "ipa": "/rɪˈsiːv ə səˈtɪfɪkət/",
+   "pos": "Verb phrase",
+   "meaning": "nhận chứng chỉ"
+  },
+  {
+   "word": "last (+ thời gian)",
+   "ipa": "/lɑːst/",
+   "pos": "Verb",
+   "meaning": "kéo dài (bao lâu)"
+  },
+  {
+   "word": "attend a lecture",
+   "ipa": "/əˈtend ə ˈlektʃə/",
+   "pos": "Verb phrase",
+   "meaning": "dự một bài giảng"
+  },
+  {
+   "word": "write an essay (about something)",
+   "ipa": "/raɪt ən ˈeseɪ/",
+   "pos": "Verb phrase",
+   "meaning": "viết tiểu luận"
+  },
+  {
+   "word": "work in the library",
+   "ipa": "/wɜːk ɪn ðə ˈlaɪbrəri/",
+   "pos": "Verb phrase",
+   "meaning": "làm việc / học ở thư viện"
+  },
+  {
+   "word": "work in a laboratory (lab)",
+   "ipa": "/wɜːk ɪn ə ləˈbɒrətri/",
+   "pos": "Verb phrase",
+   "meaning": "làm việc trong phòng thí nghiệm"
+  },
+  {
+   "word": "qualification (in something)",
+   "ipa": "/ˌkwɒlɪfɪˈkeɪʃn/",
+   "pos": "Noun",
+   "meaning": "bằng cấp, trình độ"
+  },
+  {
+   "word": "qualify as something",
+   "ipa": "/ˈkwɒlɪfaɪ əz/",
+   "pos": "Verb",
+   "meaning": "đủ điều kiện hành nghề"
+  },
+  {
+   "word": "succeed in doing something",
+   "ipa": "/səkˈsiːd ɪn ˈduːɪŋ/",
+   "pos": "Verb",
+   "meaning": "thành công trong việc gì"
+  },
+  {
+   "word": "lecturer",
+   "ipa": "/ˈlektʃərə/",
+   "pos": "Noun",
+   "meaning": "giảng viên"
+  },
+  {
+   "word": "Professor",
+   "ipa": "/prəˈfesə/",
+   "pos": "Noun",
+   "meaning": "giáo sư (chức danh cao nhất)"
+  },
+  {
+   "word": "arts subjects",
+   "ipa": "/ɑːts ˈsʌbdʒɪkts/",
+   "pos": "Noun",
+   "meaning": "các môn khối nghệ thuật / xã hội"
+  },
+  {
+   "word": "a science degree",
+   "ipa": "/ə ˈsaɪəns dɪˈɡriː/",
+   "pos": "Noun",
+   "meaning": "bằng khoa học tự nhiên"
+  },
+  {
+   "word": "qualified",
+   "ipa": "/ˈkwɒlɪfaɪd/",
+   "pos": "Adjective",
+   "meaning": "có đủ trình độ / đủ điều kiện"
+  },
+  {
+   "word": "(un)successful",
+   "ipa": "/(ʌn)səkˈsesfl/",
+   "pos": "Adjective",
+   "meaning": "(không) thành công"
+  },
+  {
+   "word": "represent somebody",
+   "ipa": "/ˌreprɪˈzent/",
+   "pos": "Verb",
+   "meaning": "đại diện cho ai (về mặt pháp lý)"
+  },
+  {
+   "word": "plan the building of something",
+   "ipa": "/plæn ðə ˈbɪldɪŋ əv/",
+   "pos": "Verb phrase",
+   "meaning": "lên kế hoạch xây dựng cái gì (đường, cầu, máy móc)"
+  },
+  {
+   "word": "treat somebody",
+   "ipa": "/triːt/",
+   "pos": "Verb",
+   "meaning": "điều trị, chữa cho ai (người hoặc động vật)"
+  },
+  {
+   "word": "GP (general practitioner)",
+   "ipa": "/ˌdʒiː ˈpiː/",
+   "pos": "Noun",
+   "meaning": "bác sĩ đa khoa/bác sĩ gia đình (không làm ở bệnh viện)"
+  },
+  {
+   "word": "vet",
+   "ipa": "/vet/",
+   "pos": "Noun",
+   "meaning": "bác sĩ thú y"
+  },
+  {
+   "word": "operate on somebody",
+   "ipa": "/ˈɒpəreɪt ɒn/",
+   "pos": "Verb phrase",
+   "meaning": "phẫu thuật, mổ cho ai"
+  },
+  {
+   "word": "the armed forces",
+   "ipa": "/ði ɑːmd ˈfɔːsɪz/",
+   "pos": "Noun phrase",
+   "meaning": "lực lượng vũ trang (army, navy, air force)"
+  },
+  {
+   "word": "the emergency services",
+   "ipa": "/ði ɪˈmɜːdʒənsi ˈsɜːvɪsɪz/",
+   "pos": "Noun phrase",
+   "meaning": "các dịch vụ khẩn cấp (cảnh sát, cứu hỏa, cấp cứu)"
+  },
+  {
+   "word": "join the army",
+   "ipa": "/dʒɔɪn ði ˈɑːmi/",
+   "pos": "Verb phrase",
+   "meaning": "nhập ngũ, gia nhập quân đội"
+  },
+  {
+   "word": "soldier",
+   "ipa": "/ˈsəʊldʒə/",
+   "pos": "Noun",
+   "meaning": "binh sĩ (trong the army)"
+  },
+  {
+   "word": "sailor",
+   "ipa": "/ˈseɪlə/",
+   "pos": "Noun",
+   "meaning": "thủy thủ (trong the navy)"
+  },
+  {
+   "word": "police officer",
+   "ipa": "/pəˈliːs ˈɒfɪsə/",
+   "pos": "Noun",
+   "meaning": "cảnh sát (trong the police force)"
+  },
+  {
+   "word": "join the police force",
+   "ipa": "/dʒɔɪn ðə pəˈliːs fɔːs/",
+   "pos": "Verb phrase",
+   "meaning": "gia nhập lực lượng cảnh sát"
+  },
+  {
+   "word": "firefighter / fireman",
+   "ipa": "/ˈfaɪəfaɪtə/ /ˈfaɪəmən/",
+   "pos": "Noun",
+   "meaning": "lính cứu hỏa (trong the fire brigade)"
+  }
+ ],
+ "passages": [
+  {
+   "title": "Eating Well After a Health Scare",
+   "text": "Last spring my uncle was **diagnosed with** a serious stomach disease. His **GP** sent him straight to hospital, where a surgeon had to **operate on** him. The treatment was long, so our family decided to change how we ate.\n\nEvery Saturday we now visit the market. A farmer there sells **eggplant**, which my British aunt calls **aubergine**, beside piles of red **radish** and long white **daikon**. We also buy **kohlrabi**, crunchy **bean sprouts**, green **loofah**, and a bag of **quinoa**. Most of these foods **are rich in vitamins**, and they are gentle on the **digestive** system. At home I keep them in the **refrigerator**, with a yellow **squash** on the top shelf.\n\nMy uncle makes soup with chopped **shallot**, a splash of **soy sauce**, and torn leaves of **basil**, which he adds **just before serving** so the smell stays fresh. He has almost given up coffee, but on Sundays he allows himself one **drop of coffee** in his tea. He also says his pans look **shiny** again because he cooks every day.\n\nEarly detection matters. A nurse once explained that a problem in the **rectum** can be hard to notice, so regular check-ups are important. Our neighbour is a **vet**, and she jokes that she **treats** dogs with the same advice: eat less sugar and walk more. Cooking together has made us closer, and we now talk at dinner more than we ever did before.",
+   "summary_vi": "Sau khi người chú bị bệnh dạ dày, cả gia đình đổi sang chế độ ăn nhiều rau củ lành mạnh.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase to its definition.",
+     "items": [
+      {
+       "word": "Be diagnosed with + disease",
+       "definition": "to be told by a doctor that you have a particular illness",
+       "explain": "'Diagnose' là chuẩn đoán; be diagnosed with + bệnh = được bác sĩ kết luận mắc bệnh đó."
+      },
+      {
+       "word": "GP (general practitioner)",
+       "definition": "a family doctor who works in the community, not in a hospital",
+       "explain": "GP là bác sĩ gia đình/đa khoa, thường khám đầu tiên rồi chuyển đi bệnh viện."
+      },
+      {
+       "word": "operate on somebody",
+       "definition": "to cut a patient's body open to treat a medical problem",
+       "explain": "Phẫu thuật viên 'operate on' bệnh nhân, tức là mổ cho họ."
+      },
+      {
+       "word": "treat somebody",
+       "definition": "to give medical care to a person or an animal",
+       "explain": "'Treat' là điều trị, dùng cho cả người và động vật."
+      },
+      {
+       "word": "vet",
+       "definition": "a doctor who looks after sick animals",
+       "explain": "Vet là bác sĩ thú y, chữa cho chó mèo, v.v."
+      },
+      {
+       "word": "eggplant",
+       "definition": "a purple vegetable, the American English word",
+       "explain": "Eggplant là cách gọi cà tím của người Mỹ."
+      },
+      {
+       "word": "aubergine",
+       "definition": "the British English word for a purple vegetable",
+       "explain": "Aubergine là cách gọi cà tím của người Anh."
+      },
+      {
+       "word": "radish",
+       "definition": "a small round red root vegetable with a sharp taste",
+       "explain": "Radish là củ cải đỏ nhỏ, vị hơi cay."
+      },
+      {
+       "word": "daikon",
+       "definition": "a long white root vegetable used in Asian cooking",
+       "explain": "Daikon là củ cải trắng dài."
+      },
+      {
+       "word": "kohlrabi",
+       "definition": "a vegetable with a round, swollen stem like a turnip",
+       "explain": "Kohlrabi là su hào, phần thân phình tròn."
+      },
+      {
+       "word": "bean sprouts",
+       "definition": "small young shoots of beans, eaten raw or lightly cooked",
+       "explain": "Bean sprouts là giá đỗ, giòn và ăn sống hoặc xào nhanh."
+      },
+      {
+       "word": "loofah",
+       "definition": "a long green vegetable whose dried inside can be used as a sponge",
+       "explain": "Loofah là quả mướp; xơ mướp khô dùng cọ rửa."
+      },
+      {
+       "word": "quinoa",
+       "definition": "small seeds cooked and eaten like a grain",
+       "explain": "Quinoa là hạt diêm mạch, nấu như cơm."
+      },
+      {
+       "word": "be rich in vitamins",
+       "definition": "to contain a large amount of vitamins",
+       "explain": "'Rich in' nghĩa là chứa nhiều; giàu vitamin."
+      },
+      {
+       "word": "digestive",
+       "definition": "relating to the way the body breaks down food",
+       "explain": "Digestive liên quan đến tiêu hóa thức ăn."
+      },
+      {
+       "word": "refrigerator",
+       "definition": "a machine that keeps food cold and fresh",
+       "explain": "Refrigerator là tủ lạnh, giữ thực phẩm lạnh."
+      },
+      {
+       "word": "squash",
+       "definition": "a vegetable with a hard skin that grows on a vine, such as a pumpkin",
+       "explain": "Squash ở đây là bí (rau củ họ bầu bí)."
+      },
+      {
+       "word": "shallot",
+       "definition": "a small onion-like vegetable with a mild flavour",
+       "explain": "Shallot là hành tím/hành khô."
+      },
+      {
+       "word": "soy sauce",
+       "definition": "a dark salty liquid made from soya beans",
+       "explain": "Soy sauce là nước tương, vị mặn."
+      },
+      {
+       "word": "basil",
+       "definition": "a green herb with a sweet smell used in cooking",
+       "explain": "Basil là rau húng quế, một loại rau thơm."
+      },
+      {
+       "word": "just before serving",
+       "definition": "at the last moment before food is put on the table",
+       "explain": "'Just before serving' = ngay trước khi dọn món, để giữ hương vị tươi."
+      },
+      {
+       "word": "Drop of coffee",
+       "definition": "a very small amount of liquid coffee",
+       "explain": "A drop of = một giọt; rất ít cà phê."
+      },
+      {
+       "word": "shiny",
+       "definition": "bright and smooth because light reflects off the surface",
+       "explain": "Shiny là sáng bóng, như chảo sạch đang phản chiếu ánh sáng."
+      },
+      {
+       "word": "Rectum",
+       "definition": "the last part of the large intestine",
+       "explain": "Rectum là trực tràng, phần cuối của ruột già."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the box.",
+     "wordBank": [
+      "diagnosed with",
+      "just before serving",
+      "are rich in vitamins",
+      "soy sauce",
+      "refrigerator",
+      "vet",
+      "aubergine",
+      "digestive"
+     ],
+     "items": [
+      {
+       "q": "If you often feel tired and thirsty, you may be ____ diabetes after a blood test.",
+       "answer": "diagnosed with",
+       "explain": "Be diagnosed with + bệnh = được chuẩn đoán mắc bệnh."
+      },
+      {
+       "q": "Sprinkle fresh herbs on the pasta ____ so they stay green.",
+       "answer": "just before serving",
+       "explain": "Cụm 'just before serving' = ngay trước khi dọn món."
+      },
+      {
+       "q": "Spinach and carrots ____, so they are good for your skin and eyes.",
+       "answer": "are rich in vitamins",
+       "explain": "'Be rich in vitamins' = giàu vitamin, hợp với ý 'tốt cho da và mắt'."
+      },
+      {
+       "q": "Add a little ____ to the noodles to make them taste salty.",
+       "answer": "soy sauce",
+       "explain": "Nước tương (soy sauce) làm món ăn đậm vị mặn."
+      },
+      {
+       "q": "Put the milk back in the ____ or it will go sour.",
+       "answer": "refrigerator",
+       "explain": "Thực phẩm cần giữ lạnh trong tủ lạnh."
+      },
+      {
+       "q": "My dog hurt his leg, so we took him to the ____.",
+       "answer": "vet",
+       "explain": "Chó bị thương thì đem đến bác sĩ thú y (vet)."
+      },
+      {
+       "q": "The French dish ratatouille contains tomatoes, onions and ____, which Americans call eggplant.",
+       "answer": "aubergine",
+       "explain": "Aubergine là từ của người Anh cho cà tím, trong khi eggplant là từ Mỹ."
+      },
+      {
+       "q": "Peppermint tea can help if you have a problem with your ____ system.",
+       "answer": "digestive",
+       "explain": "Hệ tiêu hóa = digestive system."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer, A, B, C or D.",
+     "items": [
+      {
+       "q": "Why did the family change their diet?",
+       "options": [
+        "The uncle had a stomach disease",
+        "The uncle opened a restaurant",
+        "The aunt moved to Britain",
+        "The market closed down"
+       ],
+       "answer": 0,
+       "explain": "Đoạn đầu nói người chú bị bệnh dạ dày nên cả nhà đổi cách ăn."
+      },
+      {
+       "q": "What does the uncle add to his soup just before serving?",
+       "options": [
+        "Quinoa",
+        "Squash",
+        "Basil",
+        "Radish"
+       ],
+       "answer": 2,
+       "explain": "Văn bản viết ông cho lá húng quế (basil) vào ngay trước khi dọn."
+      },
+      {
+       "q": "What is the neighbour's job?",
+       "options": [
+        "A nurse",
+        "A GP",
+        "A vet",
+        "A farmer"
+       ],
+       "answer": 2,
+       "explain": "Bài nói hàng xóm là 'a vet' và chữa cho chó."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "The uncle's illness was in his stomach.",
+       "answer": "True",
+       "explain": "Bài nói 'a serious stomach disease'."
+      },
+      {
+       "q": "Eggplant and aubergine are two different vegetables.",
+       "answer": "False",
+       "explain": "Hai từ là cùng một loại rau; chỉ khác Anh-Mỹ."
+      },
+      {
+       "q": "The uncle drinks a lot of coffee every morning.",
+       "answer": "False",
+       "explain": "Ông gần như bỏ cà phê, chỉ cho một giọt vào trà vào Chủ nhật."
+      },
+      {
+       "q": "The uncle's operation cost a great deal of money.",
+       "answer": "Not Given",
+       "explain": "Bài không nhắc gì đến chi phí."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "First Months on My Own",
+   "text": "When I moved out of my parents' house, I rented a small flat in a **block of flats** near the river. My cousin lives in **an apartment building** across the street, so we often **run into** each other at the bus stop. Living **on my own** was exciting, but sometimes things **went wrong**: the heating failed twice in one week.\n\nMy grandfather is **wise**, and he told me that **wisdom** comes from solving your own problems. \"Stop complaining and **get on with** the repairs,\" he said. \"Fix one thing, then **buckle up** for the next. **That always works**.\"\n\nOn Saturday I decided to **shop with a friend**. She prefers **fashionable clothes**, while I choose **casual clothes** that are comfortable. I **looked in** a window and saw a grey jacket. We **went into** the shop, and when it fitted perfectly I said, \"**I'll take it.**\" Afterwards I **had ten euros left**, which was enough, because I also have to **pay interest on** my student loan. Outside, a group of children **sneaked into** a cinema without tickets, and the smell of fried food **lingered** in the street.\n\nOn the way home, a bus **overtook** a cyclist and **turned onto a side road**. I **stepped off** the pavement just as the cyclist fell. He suffered only **a minor injury**, but his bike **was badly damaged**. We waited together until his brother arrived.",
+   "summary_vi": "Một người trẻ sống tự lập trong căn hộ, đi mua sắm cùng bạn và chứng kiến một vụ tai nạn xe đạp nhỏ.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase to its definition.",
+     "items": [
+      {
+       "word": "look in",
+       "definition": "to look through an opening, such as a window, into a place",
+       "explain": "'Look in' = nhìn vào bên trong, ví dụ qua cửa kính."
+      },
+      {
+       "word": "go into",
+       "definition": "to enter a place",
+       "explain": "'Go into' = đi vào một nơi."
+      },
+      {
+       "word": "go wrong",
+       "definition": "to stop working properly or to develop problems",
+       "explain": "'Go wrong' = trục trặc, hỏng, như hệ thống sưởi bị hỏng."
+      },
+      {
+       "word": "on my own",
+       "definition": "alone, without anyone else",
+       "explain": "'On my own' = một mình, giống 'by myself'."
+      },
+      {
+       "word": "get on with st",
+       "definition": "to continue doing something instead of delaying it",
+       "explain": "'Get on with' = tiếp tục/bắt tay vào làm việc."
+      },
+      {
+       "word": "run into",
+       "definition": "to meet someone by chance",
+       "explain": "'Run into' = tình cờ gặp ai đó."
+      },
+      {
+       "word": "sneak into",
+       "definition": "to enter a place secretly so nobody notices",
+       "explain": "'Sneak into' = lén vào; bọn trẻ vào rạp mà không mua vé."
+      },
+      {
+       "word": "wise",
+       "definition": "able to make good decisions because of experience",
+       "explain": "Wise = khôn ngoan; ông biết nhiều từ kinh nghiệm sống."
+      },
+      {
+       "word": "wisdom",
+       "definition": "good judgement gained from knowledge and experience",
+       "explain": "Wisdom = sự thông thái, trí tuệ đến từ trải nghiệm."
+      },
+      {
+       "word": "That always works",
+       "definition": "used to say that a method is always successful",
+       "explain": "Câu này khẳng định một cách làm lúc nào cũng hiệu quả."
+      },
+      {
+       "word": "buckle up",
+       "definition": "to fasten a seat belt, or to get ready for something difficult",
+       "explain": "'Buckle up' = thắt dây an toàn/sẵn sàng đón việc khó."
+      },
+      {
+       "word": "have số lượng left",
+       "definition": "to still have a particular amount remaining",
+       "explain": "'Have + số lượng + left' = còn lại bao nhiêu."
+      },
+      {
+       "word": "linger",
+       "definition": "to stay for longer than expected",
+       "explain": "Linger = nán lại, kéo dài; mùi thức ăn vẫn còn trên phố."
+      },
+      {
+       "word": "block of flats",
+       "definition": "a large building divided into several homes",
+       "explain": "'Block of flats' = tòa nhà nhiều căn hộ (Anh)."
+      },
+      {
+       "word": "an apartment building",
+       "definition": "a building containing many apartments",
+       "explain": "'Apartment building' = chung cư (Mỹ)."
+      },
+      {
+       "word": "fashionable clothes",
+       "definition": "clothes that are popular at the moment",
+       "explain": "Fashionable = đang thịnh hành, hợp mốt."
+      },
+      {
+       "word": "casual clothes",
+       "definition": "relaxed, comfortable clothes for everyday wear",
+       "explain": "Casual clothes = quần áo thường ngày, thoải mái."
+      },
+      {
+       "word": "shop with a friend",
+       "definition": "to go shopping together with someone you know well",
+       "explain": "'Shop with a friend' = đi mua sắm cùng bạn."
+      },
+      {
+       "word": "I'll take it.",
+       "definition": "used in a shop to say you decide to buy something",
+       "explain": "Câu quen thuộc khi quyết định mua món đồ."
+      },
+      {
+       "word": "pay interest on sth",
+       "definition": "to pay extra money for borrowing money",
+       "explain": "Interest là tiền lãi; trả lãi cho khoản vay."
+      },
+      {
+       "word": "overtake something/somebody",
+       "definition": "to pass a moving vehicle or person ahead of you",
+       "explain": "Overtake = vượt xe/người phía trước."
+      },
+      {
+       "word": "(turn onto) side road",
+       "definition": "to enter a smaller road that leads off a main road",
+       "explain": "Side road = đường nhánh, nhỏ."
+      },
+      {
+       "word": "step off something",
+       "definition": "to move down from a surface such as a kerb",
+       "explain": "'Step off' = bước xuống khỏi vỉa hè."
+      },
+      {
+       "word": "a minor injury",
+       "definition": "a small hurt that is not serious",
+       "explain": "Minor = nhẹ; thương tích nhẹ."
+      },
+      {
+       "word": "be badly damaged",
+       "definition": "to be seriously harmed or broken",
+       "explain": "'Badly damaged' = hư hại nặng."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the box.",
+     "wordBank": [
+      "go wrong",
+      "on my own",
+      "get on with",
+      "run into",
+      "casual clothes",
+      "linger",
+      "I'll take it.",
+      "block of flats"
+     ],
+     "items": [
+      {
+       "q": "If the plan starts to ____, we will need a backup.",
+       "answer": "go wrong",
+       "explain": "'Go wrong' = trục trặc, có vấn đề."
+      },
+      {
+       "q": "My roommate moved out, so I now live ____.",
+       "answer": "on my own",
+       "explain": "Sống một mình = on my own."
+      },
+      {
+       "q": "Stop talking and ____ your homework.",
+       "answer": "get on with",
+       "explain": "'Get on with' = tiếp tục làm việc đó."
+      },
+      {
+       "q": "I might ____ my old teacher at the supermarket.",
+       "answer": "run into",
+       "explain": "'Run into' = tình cờ gặp."
+      },
+      {
+       "q": "Jeans and a T-shirt are ____ for a picnic.",
+       "answer": "casual clothes",
+       "explain": "Quần jeans và áo thun là quần áo thường ngày."
+      },
+      {
+       "q": "The smell of paint will ____ in the room for days.",
+       "answer": "linger",
+       "explain": "Mùi kéo dài, nán lại = linger."
+      },
+      {
+       "q": "When the assistant showed me the shoes, I smiled and said, '____.'",
+       "answer": "I'll take it.",
+       "explain": "Dùng khi quyết định mua món đồ."
+      },
+      {
+       "q": "Our old ____ has forty homes on ten floors.",
+       "answer": "block of flats",
+       "explain": "Tòa nhà nhiều căn hộ = block of flats."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer, A, B, C or D.",
+     "items": [
+      {
+       "q": "Where does the narrator's cousin live?",
+       "options": [
+        "In the same flat",
+        "In an apartment building across the street",
+        "In a house by the river",
+        "In a cinema"
+       ],
+       "answer": 1,
+       "explain": "Bài viết rõ: cousin lives in an apartment building across the street."
+      },
+      {
+       "q": "What did the grandfather advise?",
+       "options": [
+        "Move back home",
+        "Buy a new bike",
+        "Get on with the repairs",
+        "Go shopping less"
+       ],
+       "answer": 2,
+       "explain": "Ông bảo hãy ngừng phàn nàn và bắt tay vào sửa chữa."
+      },
+      {
+       "q": "What happened to the cyclist's bike?",
+       "options": [
+        "It was stolen",
+        "It was badly damaged",
+        "It was sold",
+        "It was lost"
+       ],
+       "answer": 1,
+       "explain": "Bài nói chiếc xe đạp 'was badly damaged'."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "The narrator lives with their parents.",
+       "answer": "False",
+       "explain": "Người kể đã chuyển ra ở riêng trong một căn hộ."
+      },
+      {
+       "q": "The heating failed twice in one week.",
+       "answer": "True",
+       "explain": "Bài nói rõ 'twice in one week'."
+      },
+      {
+       "q": "The cyclist was taken to hospital.",
+       "answer": "Not Given",
+       "explain": "Bài chỉ nói thương tích nhẹ, không nhắc đến bệnh viện."
+      },
+      {
+       "q": "The narrator's friend prefers fashionable clothes.",
+       "answer": "True",
+       "explain": "Bài viết: 'She prefers fashionable clothes'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mr Bell's Strict Classroom",
+   "text": "My English class at secondary school was **divided into** four groups. Our teacher, Mr Bell, was strict: if you **broke the rules**, you would **be punished**. Once I asked to **swap places** with a classmate, and I **got into trouble** for talking. I had to **stay behind** after the lesson and **sharpen** every pencil in the room with the old **pencil sharpener**.\n\nMr Bell taught us that learning has stages. He called short-term memory a **holding area**, where new facts wait before they are stored. \"You must **give** new ideas **time to soak in**,\" he said. In each lesson he wrote a **consonant** on the board, such as b or t, and we had to list words beginning with it. A lesson seemed to **last** forty-five minutes, but time passed quickly.\n\nBefore exams, we **revised for** each subject. Mr Bell said **revision** should be regular, not a last-minute rush. I tried to **get through** one unit a day, and I even had to **do an essay** every weekend. If you want to **do well**, he told us, you must plan. Students who **get a good grade** in English often **get a good mark** in other subjects too. One **grade** can change your future, and a single **mark** may decide whether you **get a place** at a good university. My sister, who **gets good grades** in maths, proved it.",
+   "summary_vi": "Một học sinh kể về thầy giáo nghiêm khắc, các quy định trong lớp và lời khuyên về việc ôn thi, đạt điểm tốt.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase to its definition.",
+     "items": [
+      {
+       "word": "pencil sharpener",
+       "definition": "a small tool that makes a pencil's point sharp",
+       "explain": "Pencil sharpener = gọt bút chì."
+      },
+      {
+       "word": "sharpen something",
+       "definition": "to make something, such as a pencil, pointed or keen",
+       "explain": "Sharpen = làm cho nhọn."
+      },
+      {
+       "word": "swap places (with somebody)",
+       "definition": "to exchange seats with another person",
+       "explain": "'Swap places' = đổi chỗ ngồi cho nhau."
+      },
+      {
+       "word": "be divided into something",
+       "definition": "to be separated into parts or groups",
+       "explain": "'Be divided into' = được chia thành."
+      },
+      {
+       "word": "break the rules",
+       "definition": "to do something that is not allowed",
+       "explain": "'Break the rules' = vi phạm nội quy."
+      },
+      {
+       "word": "be punished (for doing something)",
+       "definition": "to receive a penalty because you did something wrong",
+       "explain": "'Be punished' = bị phạt vì làm sai."
+      },
+      {
+       "word": "stay behind",
+       "definition": "to remain in a place after others have left",
+       "explain": "'Stay behind' = ở lại sau khi người khác về."
+      },
+      {
+       "word": "get into trouble (for doing something)",
+       "definition": "to be blamed or told off for something you did",
+       "explain": "'Get into trouble' = bị khiển trách, gặp rắc rối."
+      },
+      {
+       "word": "consonant",
+       "definition": "a letter or sound that is not a vowel",
+       "explain": "Consonant = phụ âm, như b hay t."
+      },
+      {
+       "word": "revise for something ",
+       "definition": "to study again before an exam",
+       "explain": "'Revise for' = ôn thi."
+      },
+      {
+       "word": "do well",
+       "definition": "to achieve good results",
+       "explain": "'Do well' = làm tốt, đạt kết quả cao."
+      },
+      {
+       "word": "get a good grade",
+       "definition": "to receive a high letter or score in school work",
+       "explain": "'Grade' hay dùng ở Mỹ; get a good grade = đạt điểm tốt."
+      },
+      {
+       "word": "get a good mark",
+       "definition": "to receive a high score, often British usage",
+       "explain": "'Mark' hay dùng ở Anh; get a good mark = đạt điểm tốt."
+      },
+      {
+       "word": "do an essay",
+       "definition": "to write a piece of work on a subject",
+       "explain": "'Do an essay' = làm/viết bài luận."
+      },
+      {
+       "word": "get through something",
+       "definition": "to finish a large amount of work or study",
+       "explain": "'Get through' = hoàn thành, học hết một lượng nội dung."
+      },
+      {
+       "word": "grade",
+       "definition": "a score or level given to a student's work",
+       "explain": "Grade = điểm số/xếp loại."
+      },
+      {
+       "word": "mark",
+       "definition": "a number or score given to schoolwork",
+       "explain": "Mark = điểm số, đồng nghĩa với grade."
+      },
+      {
+       "word": "revision",
+       "definition": "the act of studying again before a test",
+       "explain": "Revision = việc ôn tập."
+      },
+      {
+       "word": "holding area",
+       "definition": "a place or stage where something waits before being processed",
+       "explain": "Holding area = nơi lưu giữ tạm, như trí nhớ ngắn hạn."
+      },
+      {
+       "word": "give something time to soak in",
+       "definition": "to allow yourself time to understand and remember information",
+       "explain": "'Soak in' = thấm vào; cho ý mới thời gian để tiếp thu."
+      },
+      {
+       "word": "get good grades (in something)",
+       "definition": "to receive high scores in a subject",
+       "explain": "'Get good grades in maths' = đạt điểm cao môn toán."
+      },
+      {
+       "word": "get a place (at somewhere)",
+       "definition": "to be accepted by a school or university",
+       "explain": "'Get a place' = đỗ, có suất học."
+      },
+      {
+       "word": "last (+ thời gian)",
+       "definition": "to continue for a period of time",
+       "explain": "'Last' = kéo dài trong bao lâu."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the box.",
+     "wordBank": [
+      "stay behind",
+      "break the rules",
+      "pencil sharpener",
+      "revise for",
+      "do well",
+      "swap places",
+      "consonant",
+      "last"
+     ],
+     "items": [
+      {
+       "q": "Please ____ after class and wait for me.",
+       "answer": "stay behind",
+       "explain": "'Stay behind' = ở lại sau khi mọi người về."
+      },
+      {
+       "q": "If you ____, the teacher will take away your phone.",
+       "answer": "break the rules",
+       "explain": "Vi phạm nội quy thì bị phạt."
+      },
+      {
+       "q": "My pencil is blunt; I need a ____.",
+       "answer": "pencil sharpener",
+       "explain": "Bút chì cùn cần dụng cụ gọt."
+      },
+      {
+       "q": "I will ____ my chemistry test all weekend.",
+       "answer": "revise for",
+       "explain": "'Revise for' = ôn thi."
+      },
+      {
+       "q": "If you study hard, you will ____ in the final exam.",
+       "answer": "do well",
+       "explain": "Học chăm thì làm bài tốt."
+      },
+      {
+       "q": "Can we ____? I cannot see the board from here.",
+       "answer": "swap places",
+       "explain": "Đổi chỗ ngồi = swap places."
+      },
+      {
+       "q": "The letters p, k and t are each a ____.",
+       "answer": "consonant",
+       "explain": "P, k, t là phụ âm."
+      },
+      {
+       "q": "The film was so long that it seemed to ____ three hours.",
+       "answer": "last",
+       "explain": "'Last' = kéo dài."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer, A, B, C or D.",
+     "items": [
+      {
+       "q": "Why did the narrator have to stay behind?",
+       "options": [
+        "For talking after asking to swap places",
+        "For forgetting homework",
+        "For losing a pencil",
+        "For arriving late"
+       ],
+       "answer": 0,
+       "explain": "Người kể đổi chỗ rồi nói chuyện nên bị phạt ở lại."
+      },
+      {
+       "q": "What did Mr Bell call short-term memory?",
+       "options": [
+        "A holding area",
+        "A classroom",
+        "A consonant",
+        "A revision"
+       ],
+       "answer": 0,
+       "explain": "Thầy gọi trí nhớ ngắn hạn là 'a holding area'."
+      },
+      {
+       "q": "What was Mr Bell's advice about revision?",
+       "options": [
+        "Do it the night before",
+        "It should be regular",
+        "It is not needed",
+        "Do it with a friend"
+       ],
+       "answer": 1,
+       "explain": "Thầy nói revision phải đều đặn, không dồn vào phút cuối."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "The class was divided into four groups.",
+       "answer": "True",
+       "explain": "Câu đầu: divided into four groups."
+      },
+      {
+       "q": "Mr Bell was a gentle and relaxed teacher.",
+       "answer": "False",
+       "explain": "Bài nói thầy 'strict' (nghiêm khắc)."
+      },
+      {
+       "q": "The narrator's sister studied at a university in London.",
+       "answer": "Not Given",
+       "explain": "Bài không nói sister học ở đâu."
+      },
+      {
+       "q": "Mr Bell thought revision should be done at the last minute.",
+       "answer": "False",
+       "explain": "Thầy nói revision nên đều đặn, 'not a last-minute rush'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Degrees, Uniforms and Careers",
+   "text": "University opens many doors. Some students **study for a degree** in **arts subjects** such as history, while others choose **a science degree**. Each week they **attend a lecture** given by a **lecturer** or a famous **Professor**, **write an essay**, **work in the library**, and **work in a laboratory**. Those who **complete a course successfully** **receive a certificate**, and after three years most people **have a degree**. A good **qualification** helps you find work, but it is not the only path.\n\nA person with a law degree may **qualify as** a lawyer and **represent** clients in court. A civil engineer must be **qualified** to **plan the building of** bridges and roads. Many graduates **succeed in** finding jobs quickly, though some are **unsuccessful** at first, which is quite normal.\n\nOther careers do not need a degree. Brave young people may **join the army** and become a **soldier**, or serve as a **sailor** at sea. The **armed forces** are one option; the **emergency services** are another. A **police officer** keeps our streets safe, and to **join the police force** you must pass tough fitness tests. A **firefighter** rescues people from burning buildings, often at great risk. Whatever you choose, work hard, stay patient, and remember that every job helps society in its own way.",
+   "summary_vi": "Bài viết nói về đời sống đại học, bằng cấp và các nghề nghiệp từ luật sư, kỹ sư đến lính, cảnh sát, cứu hỏa.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase to its definition.",
+     "items": [
+      {
+       "word": "study for / do a degree (in something)",
+       "definition": "to follow a university programme in order to earn a qualification",
+       "explain": "'Study for a degree' = học lấy bằng đại học."
+      },
+      {
+       "word": "have / get a degree (in something)",
+       "definition": "to own or receive a university qualification",
+       "explain": "'Have a degree' = có bằng đại học."
+      },
+      {
+       "word": "complete a course successfully",
+       "definition": "to finish a programme of study and pass it",
+       "explain": "Hoàn thành khóa học thành công, thường được cấp chứng chỉ."
+      },
+      {
+       "word": "receive a certificate",
+       "definition": "to be given an official paper that proves you passed a course",
+       "explain": "'Receive a certificate' = nhận chứng chỉ."
+      },
+      {
+       "word": "attend a lecture",
+       "definition": "to go to a talk given by a teacher at university",
+       "explain": "'Attend a lecture' = dự bài giảng."
+      },
+      {
+       "word": "write an essay (about something)",
+       "definition": "to produce a piece of writing on a topic",
+       "explain": "'Write an essay' = viết tiểu luận."
+      },
+      {
+       "word": "work in the library",
+       "definition": "to study or work in a place where books are kept",
+       "explain": "Làm việc/học ở thư viện."
+      },
+      {
+       "word": "work in a laboratory (lab)",
+       "definition": "to do scientific experiments in a special room",
+       "explain": "Làm việc trong phòng thí nghiệm."
+      },
+      {
+       "word": "qualification (in something)",
+       "definition": "an exam, course or certificate that shows your ability",
+       "explain": "Qualification = bằng cấp, trình độ."
+      },
+      {
+       "word": "qualify as something",
+       "definition": "to complete the training needed to practise a profession",
+       "explain": "'Qualify as' = đủ điều kiện hành nghề."
+      },
+      {
+       "word": "succeed in doing something",
+       "definition": "to manage to do what you tried to do",
+       "explain": "'Succeed in doing' = thành công trong việc gì."
+      },
+      {
+       "word": "lecturer",
+       "definition": "a university teacher who gives talks to students",
+       "explain": "Lecturer = giảng viên đại học."
+      },
+      {
+       "word": "Professor",
+       "definition": "a university teacher of the highest rank",
+       "explain": "Professor = giáo sư, chức danh cao nhất."
+      },
+      {
+       "word": "arts subjects",
+       "definition": "school subjects like history, languages or literature",
+       "explain": "Arts subjects = các môn nghệ thuật/xã hội."
+      },
+      {
+       "word": "a science degree",
+       "definition": "a university qualification in a natural science",
+       "explain": "A science degree = bằng khoa học tự nhiên."
+      },
+      {
+       "word": "qualified",
+       "definition": "having the right training and exams for a job",
+       "explain": "Qualified = có đủ trình độ."
+      },
+      {
+       "word": "(un)successful",
+       "definition": "achieving or not achieving what you wanted",
+       "explain": "(Un)successful = (không) thành công."
+      },
+      {
+       "word": "represent somebody",
+       "definition": "to speak or act officially on behalf of someone, such as in court",
+       "explain": "Luật sư 'represent' thân chủ = đại diện pháp lý."
+      },
+      {
+       "word": "plan the building of something",
+       "definition": "to design and organise the construction of a road or bridge",
+       "explain": "Kỹ sư lên kế hoạch xây dựng cầu, đường."
+      },
+      {
+       "word": "the armed forces",
+       "definition": "the army, navy and air force together",
+       "explain": "Armed forces = lực lượng vũ trang."
+      },
+      {
+       "word": "the emergency services",
+       "definition": "police, fire and ambulance services that help in danger",
+       "explain": "Emergency services = các dịch vụ khẩn cấp."
+      },
+      {
+       "word": "join the army",
+       "definition": "to become a member of the military land force",
+       "explain": "'Join the army' = nhập ngũ."
+      },
+      {
+       "word": "soldier",
+       "definition": "a person who serves in the army",
+       "explain": "Soldier = binh sĩ."
+      },
+      {
+       "word": "sailor",
+       "definition": "a person who works on a ship or in the navy",
+       "explain": "Sailor = thủy thủ."
+      },
+      {
+       "word": "police officer",
+       "definition": "a person whose job is to enforce the law",
+       "explain": "Police officer = cảnh sát."
+      },
+      {
+       "word": "join the police force",
+       "definition": "to become a member of the police",
+       "explain": "'Join the police force' = gia nhập lực lượng cảnh sát."
+      },
+      {
+       "word": "firefighter / fireman",
+       "definition": "a person whose job is to put out fires",
+       "explain": "Firefighter = lính cứu hỏa."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the box.",
+     "wordBank": [
+      "have a degree",
+      "qualify as",
+      "qualified",
+      "receive a certificate",
+      "emergency services",
+      "firefighter",
+      "sailor",
+      "represent"
+     ],
+     "items": [
+      {
+       "q": "After three years she will ____ in economics.",
+       "answer": "have a degree",
+       "explain": "'Have a degree' = có bằng."
+      },
+      {
+       "q": "He wants to ____ an architect next year.",
+       "answer": "qualify as",
+       "explain": "'Qualify as' = đủ điều kiện hành nghề."
+      },
+      {
+       "q": "Only a ____ electrician may fix the wiring.",
+       "answer": "qualified",
+       "explain": "Cần người có đủ trình độ: qualified."
+      },
+      {
+       "q": "At the end of the workshop, each student will ____.",
+       "answer": "receive a certificate",
+       "explain": "Học xong sẽ nhận chứng chỉ."
+      },
+      {
+       "q": "Call the ____ if there is a fire or a serious accident.",
+       "answer": "emergency services",
+       "explain": "Cháy hoặc tai nạn thì gọi các dịch vụ khẩn cấp."
+      },
+      {
+       "q": "A ____ climbed a ladder to save the cat from the burning house.",
+       "answer": "firefighter",
+       "explain": "Cứu người/vật khỏi đám cháy là việc của lính cứu hỏa."
+      },
+      {
+       "q": "A ____ may spend months at sea on a navy ship.",
+       "answer": "sailor",
+       "explain": "Sailor làm việc trên tàu, ở biển nhiều tháng."
+      },
+      {
+       "q": "The lawyer will ____ the company at the trial.",
+       "answer": "represent",
+       "explain": "Luật sư đại diện cho công ty."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer, A, B, C or D.",
+     "items": [
+      {
+       "q": "What may a person with a law degree do?",
+       "options": [
+        "Qualify as a lawyer",
+        "Become a sailor immediately",
+        "Plan a bridge",
+        "Treat patients"
+       ],
+       "answer": 0,
+       "explain": "Bài nói người có bằng luật có thể 'qualify as a lawyer'."
+      },
+      {
+       "q": "Who rescues people from burning buildings?",
+       "options": [
+        "A soldier",
+        "A sailor",
+        "A firefighter",
+        "A lecturer"
+       ],
+       "answer": 2,
+       "explain": "Đoạn cuối: A firefighter rescues people from burning buildings."
+      },
+      {
+       "q": "How long does a degree usually take, according to the text?",
+       "options": [
+        "One year",
+        "Three years",
+        "Seven years",
+        "Ten years"
+       ],
+       "answer": 1,
+       "explain": "Bài nói 'after three years most people have a degree'."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "Everyone must have a degree to have a career.",
+       "answer": "False",
+       "explain": "Bài nói 'Other careers do not need a degree'."
+      },
+      {
+       "q": "Police candidates must pass tough fitness tests.",
+       "answer": "True",
+       "explain": "Bài viết: join the police force you must pass tough fitness tests."
+      },
+      {
+       "q": "Most graduates earn high salaries.",
+       "answer": "Not Given",
+       "explain": "Bài không nói gì về lương."
+      },
+      {
+       "q": "Some graduates are unsuccessful at first.",
+       "answer": "True",
+       "explain": "Bài viết: some are unsuccessful at first, which is quite normal."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
