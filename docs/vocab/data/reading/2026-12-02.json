@@ -1,0 +1,1653 @@
+{
+ "words": [
+  {
+   "word": "refrigerator",
+   "ipa": "/rɪˈfrɪdʒ.ə.reɪ.t̬ɚ/",
+   "pos": "",
+   "meaning": "tủ lạnh"
+  },
+  {
+   "word": "quinoa",
+   "ipa": "/kɪnˈwɑː/",
+   "pos": "Noun",
+   "meaning": "Hạt diêm mạch"
+  },
+  {
+   "word": "assume",
+   "ipa": "/əˈsuːm/",
+   "pos": "Verb",
+   "meaning": "cho rằng, giả định điều gì là đúng khi chưa chắc chắn"
+  },
+  {
+   "word": "fashionable clothes",
+   "ipa": "/ˈfæʃ.ən.ə.bəl kləʊðz~kloʊðz/",
+   "pos": "Collocation",
+   "meaning": "quần áo thời trang"
+  },
+  {
+   "word": "casual clothes",
+   "ipa": "/ˈkæʒ.u.əl kləʊðz/",
+   "pos": "Phrase N",
+   "meaning": "quần áo thường ngày"
+  },
+  {
+   "word": "shop with a friend",
+   "ipa": "/ʃɑːp/",
+   "pos": "",
+   "meaning": "đi mua sắm cùng bạn"
+  },
+  {
+   "word": "pork",
+   "ipa": "/pɔːrk/",
+   "pos": "Noun",
+   "meaning": "thịt lợn/heo"
+  },
+  {
+   "word": "chicken",
+   "ipa": "/ˈtʃɪk.ɪn/",
+   "pos": "Noun",
+   "meaning": "thịt gà / con gà"
+  },
+  {
+   "word": "duck",
+   "ipa": "/dʌk/",
+   "pos": "Noun",
+   "meaning": "thịt vịt / con vịt"
+  },
+  {
+   "word": "fresh fish",
+   "ipa": "/freʃ fɪʃ/",
+   "pos": "Noun",
+   "meaning": "cá tươi"
+  },
+  {
+   "word": "frozen fish",
+   "ipa": "/ˈfroʊ.zən fɪʃ/",
+   "pos": "Noun",
+   "meaning": "cá đông lạnh"
+  },
+  {
+   "word": "raw fish",
+   "ipa": "/rɔː fɪʃ/",
+   "pos": "Noun",
+   "meaning": "cá sống"
+  },
+  {
+   "word": "shrimp",
+   "ipa": "/ʃrɪmp/",
+   "pos": "Noun",
+   "meaning": "tôm (Anh Mỹ)"
+  },
+  {
+   "word": "clam",
+   "ipa": "/klæm/",
+   "pos": "Noun",
+   "meaning": "nghêu/ngao"
+  },
+  {
+   "word": "be (just) around the corner from + địa điểm",
+   "ipa": "/əˌraʊnd ðə ˈkɔː.nər/",
+   "pos": "Collocation",
+   "meaning": "gần đây = nearby"
+  },
+  {
+   "word": "be (just) around the corner",
+   "ipa": "/əˌraʊnd ðə ˈkɔː.nər/",
+   "pos": "Collocation",
+   "meaning": "sắp đến"
+  },
+  {
+   "word": "There's/There are + danh từ + around the corner",
+   "ipa": "/əˌraʊnd ðə ˈkɔː.nər/",
+   "pos": "Collocation",
+   "meaning": "gần đây = nearby"
+  },
+  {
+   "word": "stretch",
+   "ipa": "/stretʃ/",
+   "pos": "Verb",
+   "meaning": "kéo dài, trải dài"
+  },
+  {
+   "word": "stressful",
+   "ipa": "/ˈstresfl/",
+   "pos": "Adj",
+   "meaning": "gây căng thẳng (nói về sự việc)"
+  },
+  {
+   "word": "poor value for money",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "không đáng đồng tiền"
+  },
+  {
+   "word": "wheat",
+   "ipa": "/wiːt/",
+   "pos": "Noun",
+   "meaning": "lúa mì"
+  },
+  {
+   "word": "until sunset",
+   "ipa": "/ənˈtɪl ˈsʌn.set/",
+   "pos": "Phrase V",
+   "meaning": "cho đến khi mặt trời lặn"
+  },
+  {
+   "word": "Increase revenue",
+   "ipa": "/ˈrevənuː/",
+   "pos": "Phrase V",
+   "meaning": "tăng doanh thu"
+  },
+  {
+   "word": "overtake something/somebody",
+   "ipa": "/ˌəʊvəˈteɪk/",
+   "pos": "Phrase V",
+   "meaning": "vượt (xe khác)"
+  },
+  {
+   "word": "consonant",
+   "ipa": "/ˈkɒnsənənt/",
+   "pos": "Noun",
+   "meaning": "phụ âm"
+  },
+  {
+   "word": "revise for something ",
+   "ipa": "/rɪˈvaɪz fə/",
+   "pos": "Verb phrase",
+   "meaning": "ôn thi (BrE)/ rivew for something (AmE)"
+  },
+  {
+   "word": "do well",
+   "ipa": "/duː wel/",
+   "pos": "Verb phrase",
+   "meaning": "làm bài tốt, đạt kết quả tốt"
+  },
+  {
+   "word": "get a good grade",
+   "ipa": "/ɡet ə ɡʊd ɡreɪd/",
+   "pos": "Verb phrase",
+   "meaning": "đạt điểm tốt (grade: hay dùng ở Mỹ, điểm chữ A/B/C)"
+  },
+  {
+   "word": "get a good mark",
+   "ipa": "/ɡet ə ɡʊd mɑːk/",
+   "pos": "Verb phrase",
+   "meaning": "đạt điểm tốt (mark: hay dùng ở Anh, điểm số)"
+  },
+  {
+   "word": "do an essay",
+   "ipa": "/duː ən ˈeseɪ/",
+   "pos": "Verb phrase",
+   "meaning": "làm một bài luận (đồng nghĩa với write an essay)"
+  },
+  {
+   "word": "get through something",
+   "ipa": "/ɡet θruː/",
+   "pos": "Phrasal verb",
+   "meaning": "làm xong, học hết (một lượng nội dung)"
+  },
+  {
+   "word": "grade",
+   "ipa": "/ɡreɪd/",
+   "pos": "Noun",
+   "meaning": "điểm số, xếp loại (syn: mark)"
+  },
+  {
+   "word": "mark",
+   "ipa": "/mɑːk/",
+   "pos": "Noun",
+   "meaning": "điểm số (syn: grade)"
+  },
+  {
+   "word": "revision",
+   "ipa": "/rɪˈvɪʒn/",
+   "pos": "Noun",
+   "meaning": "việc ôn tập"
+  },
+  {
+   "word": "study / do + subject",
+   "ipa": "/ˈstʌdi/",
+   "pos": "Verb phrase",
+   "meaning": "học một ngành"
+  },
+  {
+   "word": "medicine",
+   "ipa": "/ˈmedsn/",
+   "pos": "Noun",
+   "meaning": "ngành y"
+  },
+  {
+   "word": "a doctor",
+   "ipa": "/ˈdɒktə/",
+   "pos": "Noun",
+   "meaning": "bác sĩ"
+  },
+  {
+   "word": "law",
+   "ipa": "/lɔː/",
+   "pos": "Noun",
+   "meaning": "ngành luật"
+  },
+  {
+   "word": "a lawyer",
+   "ipa": "/ˈlɔɪə/",
+   "pos": "Noun",
+   "meaning": "luật sư"
+  },
+  {
+   "word": "economics",
+   "ipa": "/ˌiːkəˈnɒmɪks/",
+   "pos": "Noun",
+   "meaning": "kinh tế học"
+  },
+  {
+   "word": "an economist",
+   "ipa": "/ɪˈkɒnəmɪst/",
+   "pos": "Noun",
+   "meaning": "nhà kinh tế học"
+  },
+  {
+   "word": "business studies",
+   "ipa": "/ˈbɪznəs ˈstʌdiz/",
+   "pos": "Noun",
+   "meaning": "ngành kinh doanh"
+  },
+  {
+   "word": "a businessman / businesswoman",
+   "ipa": "/ˈbɪznəsmən/ /ˈbɪznəswʊmən/",
+   "pos": "Noun",
+   "meaning": "doanh nhân"
+  },
+  {
+   "word": "start something with a resolution to do something",
+   "ipa": "/ˌrez.əˈluː.ʃən/",
+   "pos": "Phrase V",
+   "meaning": "Bắt đầu điều gì đó với quyết tâm làm một việc cụ thể"
+  },
+  {
+   "word": "sensory memory",
+   "ipa": "/ˈsen.sər.i ˈmem.ər.i/",
+   "pos": "Phrase N",
+   "meaning": "Trí nhớ giác quan; lưu giữ thông tin từ các giác quan trong thời gian rất ngắn"
+  },
+  {
+   "word": "take in something from",
+   "ipa": "/teɪk ɪn/",
+   "pos": "Phrasal verb",
+   "meaning": "Tiếp nhận, tiếp thu thông tin từ một nguồn nào đó"
+  },
+  {
+   "word": "holding area",
+   "ipa": "/ˈhəʊl.dɪŋ ˈeə.ri.ə/",
+   "pos": "Noun phrase",
+   "meaning": "Nơi lưu giữ tạm thời; khu vực chứa thông tin trước khi được xử lý"
+  },
+  {
+   "word": "make an effort (to do something)",
+   "ipa": "/meɪk ən ˈef.ət/",
+   "pos": "Verb phrase",
+   "meaning": "Cố gắng, nỗ lực để đạt được điều gì đó"
+  },
+  {
+   "word": "illustration",
+   "ipa": "/ˌɪl.əˈstreɪ.ʃən/",
+   "pos": "Countable noun",
+   "meaning": "Hình minh họa; ví dụ giúp giải thích một ý tưởng"
+  },
+  {
+   "word": "give something time to soak in",
+   "ipa": "/ɡɪv ˈsʌm.θɪŋ taɪm tə səʊk ɪn/",
+   "pos": "Verb phrase",
+   "meaning": "Cho bản thân thời gian để tiếp thu, hiểu và ghi nhớ thông tin"
+  },
+  {
+   "word": "cram (for an exam)",
+   "ipa": "/kræm/",
+   "pos": "Verb",
+   "meaning": "Học nhồi nhét; cố học rất nhiều kiến thức ngay trước kỳ thi"
+  },
+  {
+   "word": "study for / do a degree (in something)",
+   "ipa": "/ˈstʌdi fər ə dɪˈɡriː/",
+   "pos": "Verb phrase",
+   "meaning": "học lấy bằng đại học (ngành gì)"
+  },
+  {
+   "word": "have / get a degree (in something)",
+   "ipa": "/hæv ə dɪˈɡriː/",
+   "pos": "Verb phrase",
+   "meaning": "có bằng (ngành gì)"
+  },
+  {
+   "word": "complete a course successfully",
+   "ipa": "/kəmˈpliːt ə kɔːs səkˈsesfəli/",
+   "pos": "Verb phrase",
+   "meaning": "hoàn thành khóa học thành công"
+  },
+  {
+   "word": "receive a certificate",
+   "ipa": "/rɪˈsiːv ə səˈtɪfɪkət/",
+   "pos": "Verb phrase",
+   "meaning": "nhận chứng chỉ"
+  },
+  {
+   "word": "attend a lecture",
+   "ipa": "/əˈtend ə ˈlektʃə/",
+   "pos": "Verb phrase",
+   "meaning": "dự một bài giảng"
+  },
+  {
+   "word": "qualification (in something)",
+   "ipa": "/ˌkwɒlɪfɪˈkeɪʃn/",
+   "pos": "Noun",
+   "meaning": "bằng cấp, trình độ"
+  },
+  {
+   "word": "qualify as something",
+   "ipa": "/ˈkwɒlɪfaɪ əz/",
+   "pos": "Verb",
+   "meaning": "đủ điều kiện hành nghề"
+  },
+  {
+   "word": "succeed in doing something",
+   "ipa": "/səkˈsiːd ɪn ˈduːɪŋ/",
+   "pos": "Verb",
+   "meaning": "thành công trong việc gì"
+  },
+  {
+   "word": "qualified",
+   "ipa": "/ˈkwɒlɪfaɪd/",
+   "pos": "Adjective",
+   "meaning": "có đủ trình độ / đủ điều kiện"
+  },
+  {
+   "word": "undergraduate",
+   "ipa": "/ˌʌndəˈɡrædʒuət/",
+   "pos": "Noun",
+   "meaning": "sinh viên đại học"
+  },
+  {
+   "word": "a graduate (of somewhere)",
+   "ipa": "/ə ˈɡrædʒuət/",
+   "pos": "Noun/ V",
+   "meaning": "người đã tốt nghiệp (đại học)"
+  },
+  {
+   "word": "postgraduate",
+   "ipa": "/ˌpəʊstˈɡrædʒuət/",
+   "pos": "Noun / Adjective",
+   "meaning": "học viên sau đại học"
+  },
+  {
+   "word": "graduate from somewhere",
+   "ipa": "/ˈɡrædʒueɪt/",
+   "pos": "Verb",
+   "meaning": "tốt nghiệp ở (trường nào)"
+  },
+  {
+   "word": "a bachelor's degree in something",
+   "ipa": "/ə ˈbætʃələz dɪˈɡriː/",
+   "pos": "Noun phrase",
+   "meaning": "bằng cử nhân ngành..."
+  },
+  {
+   "word": "a first degree",
+   "ipa": "/ə fɜːst dɪˈɡriː/",
+   "pos": "Noun phrase",
+   "meaning": "bằng đại học đầu tiên"
+  },
+  {
+   "word": "a PhD student",
+   "ipa": "/ə ˌpiː eɪtʃ ˈdiː ˈstjuːdnt/",
+   "pos": "Noun phrase",
+   "meaning": "nghiên cứu sinh"
+  },
+  {
+   "word": "a doctoral candidate",
+   "ipa": "",
+   "pos": "Noun phrase",
+   "meaning": "nghiên cứu sinh"
+  },
+  {
+   "word": "certificate in something",
+   "ipa": "/səˈtɪfɪkət/",
+   "pos": "Noun",
+   "meaning": "chứng chỉ về..."
+  },
+  {
+   "word": "go on to do something",
+   "ipa": "/ɡəʊ ɒn tə duː/",
+   "pos": "Verb phrase",
+   "meaning": "sau đó làm tiếp (việc mới)"
+  },
+  {
+   "word": "work in something (sales / marketing / a bank)",
+   "ipa": "/wɜːk ɪn/",
+   "pos": "Verb phrase",
+   "meaning": "làm trong lĩnh vực / ngành nào"
+  },
+  {
+   "word": "work for something / somebody",
+   "ipa": "/wɜːk fɔː/",
+   "pos": "Verb phrase",
+   "meaning": "làm việc cho (công ty / người nào)"
+  },
+  {
+   "word": "do something for a living",
+   "ipa": "/duː … fɔːr ə ˈlɪvɪŋ/",
+   "pos": "Verb phrase",
+   "meaning": "làm nghề gì để kiếm sống"
+  },
+  {
+   "word": "advise somebody (on / about something)",
+   "ipa": "/ədˈvaɪz/",
+   "pos": "Verb",
+   "meaning": "tư vấn, khuyên ai (về điều gì)"
+  },
+  {
+   "word": "give somebody advice",
+   "ipa": "/ɡɪv … ədˈvaɪs/",
+   "pos": "Verb phrase",
+   "meaning": "cho ai lời khuyên (advice là danh từ không đếm được)"
+  },
+  {
+   "word": "consultant",
+   "ipa": "/kənˈsʌltənt/",
+   "pos": "Noun",
+   "meaning": "chuyên viên tư vấn"
+  },
+  {
+   "word": "set up something",
+   "ipa": "/set ʌp/",
+   "pos": "Phrasal verb",
+   "meaning": "thành lập, bắt đầu (công ty, doanh nghiệp)"
+  },
+  {
+   "word": "deal with something",
+   "ipa": "/diːl wɪð/",
+   "pos": "Phrasal verb",
+   "meaning": "giải quyết, xử lý (công việc, vấn đề)"
+  },
+  {
+   "word": "handle something",
+   "ipa": "/ˈhændl/",
+   "pos": "Verb",
+   "meaning": "xử lý, đảm nhiệm (≈ deal with)"
+  },
+  {
+   "word": "be responsible for something",
+   "ipa": "/bi rɪˈspɒnsəbl fɔː/",
+   "pos": "Adjective phrase",
+   "meaning": "chịu trách nhiệm về việc gì"
+  },
+  {
+   "word": "be in charge of something",
+   "ipa": "/bi ɪn tʃɑːdʒ əv/",
+   "pos": "Adjective phrase",
+   "meaning": "phụ trách, quản lý (≈ be responsible for)"
+  },
+  {
+   "word": "run something",
+   "ipa": "/rʌn/",
+   "pos": "Verb",
+   "meaning": "điều hành, quản lý (một nơi, doanh nghiệp)"
+  },
+  {
+   "word": "involve something / doing something",
+   "ipa": "/ɪnˈvɒlv/",
+   "pos": "Verb",
+   "meaning": "bao gồm, đòi hỏi (không dùng involve + to V)"
+  },
+  {
+   "word": "day-to-day",
+   "ipa": "/ˌdeɪ tə ˈdeɪ/",
+   "pos": "Adjective",
+   "meaning": "hằng ngày, thường nhật"
+  },
+  {
+   "word": "admin",
+   "ipa": "/ˈædmɪn/",
+   "pos": "Noun",
+   "meaning": "công việc hành chính, giấy tờ"
+  },
+  {
+   "word": "make a complaint (about something)",
+   "ipa": "/meɪk ə kəmˈpleɪnt/",
+   "pos": "Verb phrase",
+   "meaning": "khiếu nại (về điều gì)"
+  },
+  {
+   "word": "handle a complaint",
+   "ipa": "/ˈhændl ə kəmˈpleɪnt/",
+   "pos": "Verb phrase",
+   "meaning": "giải quyết khiếu nại"
+  },
+  {
+   "word": "product",
+   "ipa": "/ˈprɒdʌkt/",
+   "pos": "Noun",
+   "meaning": "sản phẩm"
+  },
+  {
+   "word": "be paid (monthly / weekly)",
+   "ipa": "/biː peɪd/",
+   "pos": "Verb phrase",
+   "meaning": "được trả lương (theo tháng/tuần)"
+  },
+  {
+   "word": "salary",
+   "ipa": "/ˈsæləri/",
+   "pos": "Noun",
+   "meaning": "lương (nhân viên văn phòng, chuyên môn; trả tháng vào tài khoản)"
+  },
+  {
+   "word": "wages",
+   "ipa": "/ˈweɪdʒɪz/",
+   "pos": "Noun (plural)",
+   "meaning": "tiền công (theo giờ/ngày/tuần, việc chân tay)"
+  },
+  {
+   "word": "income",
+   "ipa": "/ˈɪŋkʌm/",
+   "pos": "Noun",
+   "meaning": "thu nhập (tổng tiền nhận một năm)"
+  },
+  {
+   "word": "earn something",
+   "ipa": "/ɜːn/",
+   "pos": "Verb",
+   "meaning": "kiếm được (tiền)"
+  },
+  {
+   "word": "make money",
+   "ipa": "/meɪk ˈmʌni/",
+   "pos": "Verb phrase",
+   "meaning": "kiếm tiền (≈ earn)"
+  },
+  {
+   "word": "income tax",
+   "ipa": "/ˈɪŋkʌm tæks/",
+   "pos": "Noun",
+   "meaning": "thuế thu nhập"
+  },
+  {
+   "word": "fixed hours",
+   "ipa": "/fɪkst ˈaʊəz/",
+   "pos": "Noun phrase",
+   "meaning": "giờ làm cố định"
+  },
+  {
+   "word": "a nine-to-five job",
+   "ipa": "/ə ˌnaɪn tə ˈfaɪv dʒɒb/",
+   "pos": "Noun phrase",
+   "meaning": "công việc giờ hành chính"
+  },
+  {
+   "word": "do / work overtime",
+   "ipa": "/duː ˈəʊvətaɪm/",
+   "pos": "Verb phrase",
+   "meaning": "làm thêm giờ"
+  },
+  {
+   "word": "working conditions",
+   "ipa": "/ˈwɜːkɪŋ kənˈdɪʃənz/",
+   "pos": "Noun phrase",
+   "meaning": "điều kiện làm việc"
+  },
+  {
+   "word": "time off",
+   "ipa": "/taɪm ɒf/",
+   "pos": "Noun phrase",
+   "meaning": "thời gian nghỉ (không đi làm)"
+  },
+  {
+   "word": "minimum wage",
+   "ipa": "/ˌmɪnɪməm ˈweɪdʒ/",
+   "pos": "Noun phrase",
+   "meaning": "mức lương tối thiểu"
+  }
+ ],
+ "passages": [
+  {
+   "title": "A Saturday at the Market",
+   "text": "Last Saturday I decided to **shop with a friend** at the new market in Hoi An. Mai **assumed** it would be crowded, so we left early. The road **stretched** along the river for several kilometres, and a motorbike tried to **overtake** our taxi on a bend, which made the short ride rather **stressful**.\n\nMai wanted to look for **fashionable clothes**, but I preferred **casual clothes** that stay cool in hot weather. We found plenty of both, although one silk scarf was **poor value for money**: the seller wanted far too much for it.\n\nBy noon we were hungry. The fish hall **is just around the corner from** the clothes stalls, so we walked there. Customers were choosing **fresh fish** on ice, while next to it a woman sold **frozen fish** at a lower price. A chef was preparing **raw fish** for a salad, and we ordered **shrimp** and **clam** soup, which tasted wonderful. Mai tried **chicken** and **duck**, and I chose **pork** with rice noodles.\n\nThe market stays open **until sunset**, so there was no hurry. **There are two more food stalls around the corner**, the waiter told us, and the evening lantern festival **is just around the corner** as well. Before leaving, I bought **quinoa** and a loaf of **wheat** bread to take home. My small **refrigerator** is already full, so I will have to eat well this week!",
+   "summary_vi": "Một người kể về chuyến đi chợ ở Hội An cùng bạn: mua quần áo, ăn hải sản và mua thực phẩm mang về.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase to its definition.",
+     "items": [
+      {
+       "word": "refrigerator",
+       "definition": "a machine in the kitchen that keeps food cold",
+       "explain": "\"refrigerator\" nghĩa là: tủ lạnh."
+      },
+      {
+       "word": "quinoa",
+       "definition": "a small seed eaten as a healthy grain-like food",
+       "explain": "\"quinoa\" nghĩa là: Hạt diêm mạch."
+      },
+      {
+       "word": "assume",
+       "definition": "to think something is true without having proof",
+       "explain": "\"assume\" nghĩa là: cho rằng, giả định điều gì là đúng khi chưa chắc chắn."
+      },
+      {
+       "word": "fashionable clothes",
+       "definition": "clothes that are popular at the moment",
+       "explain": "\"fashionable clothes\" nghĩa là: quần áo thời trang."
+      },
+      {
+       "word": "casual clothes",
+       "definition": "relaxed clothes for ordinary daily wear",
+       "explain": "\"casual clothes\" nghĩa là: quần áo thường ngày."
+      },
+      {
+       "word": "shop with a friend",
+       "definition": "to go and buy things together with someone you like",
+       "explain": "\"shop with a friend\" nghĩa là: đi mua sắm cùng bạn."
+      },
+      {
+       "word": "pork",
+       "definition": "meat that comes from a pig",
+       "explain": "\"pork\" nghĩa là: thịt lợn/heo."
+      },
+      {
+       "word": "chicken",
+       "definition": "meat from a common farm bird kept for eggs and meat",
+       "explain": "\"chicken\" nghĩa là: thịt gà / con gà."
+      },
+      {
+       "word": "duck",
+       "definition": "meat from a water bird with a flat beak",
+       "explain": "\"duck\" nghĩa là: thịt vịt / con vịt."
+      },
+      {
+       "word": "fresh fish",
+       "definition": "fish that was caught recently and has not been stored",
+       "explain": "\"fresh fish\" nghĩa là: cá tươi."
+      },
+      {
+       "word": "frozen fish",
+       "definition": "fish kept at a very low temperature so it lasts longer",
+       "explain": "\"frozen fish\" nghĩa là: cá đông lạnh."
+      },
+      {
+       "word": "raw fish",
+       "definition": "fish that has not been cooked",
+       "explain": "\"raw fish\" nghĩa là: cá sống."
+      },
+      {
+       "word": "shrimp",
+       "definition": "a small sea animal with a curved body, eaten as seafood",
+       "explain": "\"shrimp\" nghĩa là: tôm (Anh Mỹ)."
+      },
+      {
+       "word": "clam",
+       "definition": "a shellfish with two hard shells that lives in sand",
+       "explain": "\"clam\" nghĩa là: nghêu/ngao."
+      },
+      {
+       "word": "be (just) around the corner from + địa điểm",
+       "definition": "very close to a particular place",
+       "explain": "\"be (just) around the corner from + địa điểm\" nghĩa là: gần đây = nearby."
+      },
+      {
+       "word": "be (just) around the corner",
+       "definition": "about to happen soon",
+       "explain": "\"be (just) around the corner\" nghĩa là: sắp đến."
+      },
+      {
+       "word": "There's/There are + danh từ + around the corner",
+       "definition": "something exists nearby",
+       "explain": "\"There's/There are + danh từ + around the corner\" nghĩa là: gần đây = nearby."
+      },
+      {
+       "word": "stretch",
+       "definition": "to extend over a long distance",
+       "explain": "\"stretch\" nghĩa là: kéo dài, trải dài."
+      },
+      {
+       "word": "stressful",
+       "definition": "causing worry and mental pressure",
+       "explain": "\"stressful\" nghĩa là: gây căng thẳng (nói về sự việc)."
+      },
+      {
+       "word": "poor value for money",
+       "definition": "not worth the price you pay",
+       "explain": "\"poor value for money\" nghĩa là: không đáng đồng tiền."
+      },
+      {
+       "word": "wheat",
+       "definition": "a cereal crop used to make flour and bread",
+       "explain": "\"wheat\" nghĩa là: lúa mì."
+      },
+      {
+       "word": "until sunset",
+       "definition": "up to the time the sun goes down",
+       "explain": "\"until sunset\" nghĩa là: cho đến khi mặt trời lặn."
+      },
+      {
+       "word": "overtake something/somebody",
+       "definition": "to pass a vehicle that is moving ahead of you",
+       "explain": "\"overtake something/somebody\" nghĩa là: vượt (xe khác)."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the word bank.",
+     "wordBank": [
+      "refrigerator",
+      "quinoa",
+      "overtake",
+      "assume",
+      "casual clothes",
+      "until sunset",
+      "poor value for money",
+      "raw fish"
+     ],
+     "items": [
+      {
+       "q": "My mother keeps leftover soup in the ____ so that it does not go bad overnight.",
+       "answer": "refrigerator",
+       "explain": "Tủ lạnh (refrigerator) là nơi giữ thức ăn không bị hỏng."
+      },
+      {
+       "q": "For a healthy dinner, she cooked ____ with vegetables instead of rice.",
+       "answer": "quinoa",
+       "explain": "Quinoa là hạt diêm mạch, món ăn lành mạnh thay cho cơm."
+      },
+      {
+       "q": "Be careful when you ____ a lorry on a narrow road; it can be dangerous.",
+       "answer": "overtake",
+       "explain": "Overtake nghĩa là vượt xe khác trên đường."
+      },
+      {
+       "q": "Many people ____ that expensive shoes are always good quality, but that is not true.",
+       "answer": "assume",
+       "explain": "Assume là cho rằng điều gì đúng khi chưa chắc chắn."
+      },
+      {
+       "q": "I wore ____ to the picnic because jeans and a T-shirt are comfortable.",
+       "answer": "casual clothes",
+       "explain": "Jeans và áo phông là quần áo thường ngày (casual clothes)."
+      },
+      {
+       "q": "The beach is open ____, so we can swim all afternoon.",
+       "answer": "until sunset",
+       "explain": "Mở cửa đến lúc mặt trời lặn là until sunset."
+      },
+      {
+       "q": "This coat cost 200 dollars but it is already torn, so it was ____.",
+       "answer": "poor value for money",
+       "explain": "Đắt mà nhanh hỏng nghĩa là không đáng đồng tiền."
+      },
+      {
+       "q": "Japanese sushi is often made with ____, which is not cooked.",
+       "answer": "raw fish",
+       "explain": "Sushi dùng cá sống (raw fish)."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer.",
+     "items": [
+      {
+       "q": "Why did Mai and the writer leave early?",
+       "options": [
+        "They wanted to avoid a crowded market.",
+        "They had to catch a train.",
+        "They were late for work.",
+        "They wanted to see a festival."
+       ],
+       "answer": 0,
+       "explain": "Mai cho rằng chợ sẽ đông nên cả hai đi sớm."
+      },
+      {
+       "q": "What problem happened on the road?",
+       "options": [
+        "The taxi broke down.",
+        "A motorbike tried to pass the taxi.",
+        "It started to rain.",
+        "The river flooded."
+       ],
+       "answer": 1,
+       "explain": "Một chiếc xe máy cố vượt taxi nên chuyến đi căng thẳng."
+      },
+      {
+       "q": "What does the writer say about the market's food?",
+       "options": [
+        "It was all too expensive.",
+        "It was only frozen.",
+        "It tasted wonderful.",
+        "It was unavailable."
+       ],
+       "answer": 2,
+       "explain": "Súp tôm và nghêu được miêu tả là rất ngon."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "The writer went to the market alone.",
+       "answer": "False",
+       "explain": "Người viết đi cùng bạn là Mai."
+      },
+      {
+       "q": "The silk scarf was too expensive for its quality.",
+       "answer": "True",
+       "explain": "Chiếc khăn bị nói là không đáng đồng tiền."
+      },
+      {
+       "q": "The market closes at noon.",
+       "answer": "False",
+       "explain": "Chợ mở cửa đến khi mặt trời lặn."
+      },
+      {
+       "q": "The writer's refrigerator is brand new.",
+       "answer": "Not Given",
+       "explain": "Bài không nói tủ lạnh mới hay cũ."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Choosing a Subject and Surviving Exams",
+   "text": "In my family everyone has a different idea about what I should **study**. Dad wants me to become **a doctor**, so he talks about **medicine** all the time. Mum prefers **law**, because **a lawyer** can earn a lot. My uncle, **an economist**, says **economics** teaches you how money moves, while my cousin, **a businessman**, thinks **business studies** is the safest choice. In the end I chose English.\n\nThis term I must **revise for** a phonetics exam in which I have to separate every vowel from a **consonant**. **Revision** is boring, but I **make an effort** every evening. I **started** the term **with a resolution to** finish one chapter a day, and so far I can **get through** a whole unit in two hours.\n\nMy teacher explained why this works. **Sensory memory** is a **holding area** that **takes in** facts **from** what we see and hear, but it keeps them for only a moment. A clear **illustration**, such as a diagram, helps the brain keep them longer. We should also **give** new facts **time to soak in**, because students who **cram** the night before usually forget everything quickly.\n\nI want to **do well** in every paper. Last year I managed to **get a good grade** in grammar, and my British friend says she tried to **get a good mark** in the same course. This week I must **do an essay** about education. Whatever my final **grade**, I hope the **mark** will show how much I have learned.",
+   "summary_vi": "Một sinh viên kể về việc chọn ngành học trong gia đình và cách ôn thi hiệu quả nhờ hiểu về trí nhớ.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase to its definition.",
+     "items": [
+      {
+       "word": "consonant",
+       "definition": "a speech sound that is not a vowel, such as b, t or s",
+       "explain": "\"consonant\" nghĩa là: phụ âm."
+      },
+      {
+       "word": "revise for something ",
+       "definition": "to study again what you have learned before an exam",
+       "explain": "\"revise for something\" nghĩa là: ôn thi (BrE)/ rivew for something (AmE)."
+      },
+      {
+       "word": "do well",
+       "definition": "to get good results in a test or task",
+       "explain": "\"do well\" nghĩa là: làm bài tốt, đạt kết quả tốt."
+      },
+      {
+       "word": "get a good grade",
+       "definition": "to receive a high letter score, especially in American English",
+       "explain": "\"get a good grade\" nghĩa là: đạt điểm tốt (grade: hay dùng ở Mỹ, điểm chữ A/B/C)."
+      },
+      {
+       "word": "get a good mark",
+       "definition": "to receive a high number score, especially in British English",
+       "explain": "\"get a good mark\" nghĩa là: đạt điểm tốt (mark: hay dùng ở Anh, điểm số)."
+      },
+      {
+       "word": "do an essay",
+       "definition": "to write a short piece of writing on a topic",
+       "explain": "\"do an essay\" nghĩa là: làm một bài luận (đồng nghĩa với write an essay)."
+      },
+      {
+       "word": "get through something",
+       "definition": "to finish a large amount of work or material",
+       "explain": "\"get through something\" nghĩa là: làm xong, học hết (một lượng nội dung)."
+      },
+      {
+       "word": "grade",
+       "definition": "a letter or level showing how good your work is",
+       "explain": "\"grade\" nghĩa là: điểm số, xếp loại (syn: mark)."
+      },
+      {
+       "word": "mark",
+       "definition": "a number score given for a piece of work",
+       "explain": "\"mark\" nghĩa là: điểm số (syn: grade)."
+      },
+      {
+       "word": "revision",
+       "definition": "the act of studying again before a test",
+       "explain": "\"revision\" nghĩa là: việc ôn tập."
+      },
+      {
+       "word": "study / do + subject",
+       "definition": "to learn a subject at school or university",
+       "explain": "\"study / do + subject\" nghĩa là: học một ngành."
+      },
+      {
+       "word": "medicine",
+       "definition": "the science and study of treating illness",
+       "explain": "\"medicine\" nghĩa là: ngành y."
+      },
+      {
+       "word": "a doctor",
+       "definition": "a person trained to treat sick people",
+       "explain": "\"a doctor\" nghĩa là: bác sĩ."
+      },
+      {
+       "word": "law",
+       "definition": "the subject of rules made by a government",
+       "explain": "\"law\" nghĩa là: ngành luật."
+      },
+      {
+       "word": "a lawyer",
+       "definition": "a person who is trained to give legal advice and work in courts",
+       "explain": "\"a lawyer\" nghĩa là: luật sư."
+      },
+      {
+       "word": "economics",
+       "definition": "the study of money, trade and industry",
+       "explain": "\"economics\" nghĩa là: kinh tế học."
+      },
+      {
+       "word": "an economist",
+       "definition": "an expert who studies how money and trade work",
+       "explain": "\"an economist\" nghĩa là: nhà kinh tế học."
+      },
+      {
+       "word": "business studies",
+       "definition": "a subject about how companies are managed",
+       "explain": "\"business studies\" nghĩa là: ngành kinh doanh."
+      },
+      {
+       "word": "a businessman / businesswoman",
+       "definition": "a man who works in business, especially at a high level",
+       "explain": "\"a businessman / businesswoman\" nghĩa là: doanh nhân."
+      },
+      {
+       "word": "start something with a resolution to do something",
+       "definition": "starting something with a firm decision to do a specific thing",
+       "explain": "\"start something with a resolution to do something\" nghĩa là: Bắt đầu điều gì đó với quyết tâm làm một việc cụ thể."
+      },
+      {
+       "word": "sensory memory",
+       "definition": "the very brief storage of information from the senses",
+       "explain": "\"sensory memory\" nghĩa là: Trí nhớ giác quan; lưu giữ thông tin từ các giác quan trong thời gian rất ngắn."
+      },
+      {
+       "word": "take in something from",
+       "definition": "to receive and absorb information from a source",
+       "explain": "\"take in something from\" nghĩa là: Tiếp nhận, tiếp thu thông tin từ một nguồn nào đó."
+      },
+      {
+       "word": "holding area",
+       "definition": "a place where something is kept for a short time before use",
+       "explain": "\"holding area\" nghĩa là: Nơi lưu giữ tạm thời; khu vực chứa thông tin trước khi được xử lý."
+      },
+      {
+       "word": "make an effort (to do something)",
+       "definition": "to try hard to achieve something",
+       "explain": "\"make an effort (to do something)\" nghĩa là: Cố gắng, nỗ lực để đạt được điều gì đó."
+      },
+      {
+       "word": "illustration",
+       "definition": "a picture or example that helps explain an idea",
+       "explain": "\"illustration\" nghĩa là: Hình minh họa; ví dụ giúp giải thích một ý tưởng."
+      },
+      {
+       "word": "give something time to soak in",
+       "definition": "enough time to let information be absorbed and understood",
+       "explain": "\"give something time to soak in\" nghĩa là: Cho bản thân thời gian để tiếp thu, hiểu và ghi nhớ thông tin."
+      },
+      {
+       "word": "cram (for an exam)",
+       "definition": "to study a lot of facts quickly just before an exam",
+       "explain": "\"cram (for an exam)\" nghĩa là: Học nhồi nhét; cố học rất nhiều kiến thức ngay trước kỳ thi."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the word bank.",
+     "wordBank": [
+      "a doctor",
+      "law",
+      "do an essay",
+      "cram",
+      "consonant",
+      "do well",
+      "get through",
+      "give"
+     ],
+     "items": [
+      {
+       "q": "My brother wants to become ____ because he enjoys helping people who are ill.",
+       "answer": "a doctor",
+       "explain": "Người chữa bệnh là bác sĩ (a doctor)."
+      },
+      {
+       "q": "If you want to defend people in court, you should study ____.",
+       "answer": "law",
+       "explain": "Ngành học về luật để bào chữa là law."
+      },
+      {
+       "q": "Our teacher asked us to ____ about the importance of sleep for homework.",
+       "answer": "do an essay",
+       "explain": "Làm một bài luận là do an essay."
+      },
+      {
+       "q": "I never ____ the night before a test because I forget everything the next day.",
+       "answer": "cram",
+       "explain": "Học nhồi nhét sát giờ thi là cram."
+      },
+      {
+       "q": "In the word 'table', the letter t is a ____ and a is a vowel.",
+       "answer": "consonant",
+       "explain": "T là phụ âm (consonant)."
+      },
+      {
+       "q": "Tom studied hard, so he hopes to ____ in the final exam.",
+       "answer": "do well",
+       "explain": "Làm bài tốt, đạt kết quả cao là do well."
+      },
+      {
+       "q": "She worked all weekend to ____ the huge pile of reading before Monday.",
+       "answer": "get through",
+       "explain": "Get through là làm xong một lượng lớn việc."
+      },
+      {
+       "q": "You should ____ new vocabulary time to soak in before you test yourself.",
+       "answer": "give",
+       "explain": "Cụm đúng là give something time to soak in; đáp án là give."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer.",
+     "items": [
+      {
+       "q": "Why does the writer's father mention medicine?",
+       "options": [
+        "He wants the writer to be a doctor.",
+        "He is a lawyer.",
+        "He dislikes English.",
+        "He studied economics."
+       ],
+       "answer": 0,
+       "explain": "Bố muốn người viết trở thành bác sĩ nên nhắc đến ngành y."
+      },
+      {
+       "q": "What does the teacher say about sensory memory?",
+       "options": [
+        "It stores facts for many years.",
+        "It keeps facts for only a moment.",
+        "It works only with sounds.",
+        "It is not useful for exams."
+       ],
+       "answer": 1,
+       "explain": "Trí nhớ giác quan chỉ giữ thông tin trong chốc lát."
+      },
+      {
+       "q": "What is the writer's opinion of cramming?",
+       "options": [
+        "It is the best method.",
+        "It is fun.",
+        "It makes you forget quickly.",
+        "It is only for essays."
+       ],
+       "answer": 2,
+       "explain": "Học nhồi nhét khiến người ta quên rất nhanh."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "The writer finally chose to study law.",
+       "answer": "False",
+       "explain": "Người viết chọn học tiếng Anh."
+      },
+      {
+       "q": "The writer reads one chapter every day.",
+       "answer": "True",
+       "explain": "Người viết có quyết tâm học một chương mỗi ngày."
+      },
+      {
+       "q": "The writer's cousin works as an economist.",
+       "answer": "False",
+       "explain": "Người anh/em họ là doanh nhân, còn chú là nhà kinh tế."
+      },
+      {
+       "q": "The writer has already passed the phonetics exam.",
+       "answer": "Not Given",
+       "explain": "Bài chưa nói kết quả kỳ thi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "From Student to Consultant",
+   "text": "My cousin Nam began as an **undergraduate** in Hanoi. He chose to **study for a degree** in finance and often had to **attend a lecture** at eight in the morning. He **succeeded in** passing every exam and **graduated from** the National Economics University with **a bachelor's degree in** finance, his **first degree**. As **a graduate** of that university, he soon discovered that employers want more than one **qualification**.\n\nSo Nam decided to **complete a course successfully** in data analysis and **receive a certificate**. The **certificate in** data analysis was useful, but in his country you must be fully **qualified** before you can **qualify as** an accountant, which takes extra exams. He did not want that, so he became a **postgraduate** and **went on to** become a **PhD student** at a British university. His roommate was a **doctoral candidate** who studied climate economics.\n\nToday Nam **has a degree** and a doctorate, and he **works in** banking. He **works for** a large firm in Singapore. What does he **do for a living**? He is a **consultant**: he **advises** companies on how to save money and **gives** them **advice** about new markets. Last year he even helped a friend **set up** a small business of her own. When I ask about the hard years, Nam smiles and says every lecture was worth it.",
+   "summary_vi": "Câu chuyện về Nam, từ sinh viên đại học đến nghiên cứu sinh rồi trở thành chuyên viên tư vấn.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase to its definition.",
+     "items": [
+      {
+       "word": "study for / do a degree (in something)",
+       "definition": "to spend time at university in order to earn a degree",
+       "explain": "\"study for / do a degree (in something)\" nghĩa là: học lấy bằng đại học (ngành gì)."
+      },
+      {
+       "word": "have / get a degree (in something)",
+       "definition": "to hold a university qualification",
+       "explain": "\"have / get a degree (in something)\" nghĩa là: có bằng (ngành gì)."
+      },
+      {
+       "word": "complete a course successfully",
+       "definition": "to finish a course and pass it",
+       "explain": "\"complete a course successfully\" nghĩa là: hoàn thành khóa học thành công."
+      },
+      {
+       "word": "receive a certificate",
+       "definition": "to be given an official paper proving you finished a course",
+       "explain": "\"receive a certificate\" nghĩa là: nhận chứng chỉ."
+      },
+      {
+       "word": "attend a lecture",
+       "definition": "to go to a talk given by a teacher at university",
+       "explain": "\"attend a lecture\" nghĩa là: dự một bài giảng."
+      },
+      {
+       "word": "qualification (in something)",
+       "definition": "an exam result or course that shows you can do something",
+       "explain": "\"qualification (in something)\" nghĩa là: bằng cấp, trình độ."
+      },
+      {
+       "word": "qualify as something",
+       "definition": "to pass the exams needed to work in a profession",
+       "explain": "\"qualify as something\" nghĩa là: đủ điều kiện hành nghề."
+      },
+      {
+       "word": "succeed in doing something",
+       "definition": "to manage to do what you tried to do",
+       "explain": "\"succeed in doing something\" nghĩa là: thành công trong việc gì."
+      },
+      {
+       "word": "qualified",
+       "definition": "having the skills and papers needed for a job",
+       "explain": "\"qualified\" nghĩa là: có đủ trình độ / đủ điều kiện."
+      },
+      {
+       "word": "undergraduate",
+       "definition": "a university student who has not yet finished a first degree",
+       "explain": "\"undergraduate\" nghĩa là: sinh viên đại học."
+      },
+      {
+       "word": "a graduate (of somewhere)",
+       "definition": "a person who has finished a university degree",
+       "explain": "\"a graduate (of somewhere)\" nghĩa là: người đã tốt nghiệp (đại học)."
+      },
+      {
+       "word": "postgraduate",
+       "definition": "a student who studies for a higher degree after a first one",
+       "explain": "\"postgraduate\" nghĩa là: học viên sau đại học."
+      },
+      {
+       "word": "graduate from somewhere",
+       "definition": "to complete your studies at a university or school",
+       "explain": "\"graduate from somewhere\" nghĩa là: tốt nghiệp ở (trường nào)."
+      },
+      {
+       "word": "a bachelor's degree in something",
+       "definition": "the first university degree, usually after three or four years",
+       "explain": "\"a bachelor's degree in something\" nghĩa là: bằng cử nhân ngành...."
+      },
+      {
+       "word": "a first degree",
+       "definition": "the first qualification a person earns at university",
+       "explain": "\"a first degree\" nghĩa là: bằng đại học đầu tiên."
+      },
+      {
+       "word": "a PhD student",
+       "definition": "a student working for the highest university degree",
+       "explain": "\"a PhD student\" nghĩa là: nghiên cứu sinh."
+      },
+      {
+       "word": "a doctoral candidate",
+       "definition": "a research student writing a doctorate",
+       "explain": "\"a doctoral candidate\" nghĩa là: nghiên cứu sinh."
+      },
+      {
+       "word": "certificate in something",
+       "definition": "an official paper showing you studied a certain subject",
+       "explain": "\"certificate in something\" nghĩa là: chứng chỉ về...."
+      },
+      {
+       "word": "go on to do something",
+       "definition": "to do something new after finishing something else",
+       "explain": "\"go on to do something\" nghĩa là: sau đó làm tiếp (việc mới)."
+      },
+      {
+       "word": "work in something (sales / marketing / a bank)",
+       "definition": "to be employed in a particular field such as banking",
+       "explain": "\"work in something (sales / marketing / a bank)\" nghĩa là: làm trong lĩnh vực / ngành nào."
+      },
+      {
+       "word": "work for something / somebody",
+       "definition": "to be employed by a particular company or person",
+       "explain": "\"work for something / somebody\" nghĩa là: làm việc cho (công ty / người nào)."
+      },
+      {
+       "word": "do something for a living",
+       "definition": "to have a job that pays you money to live",
+       "explain": "\"do something for a living\" nghĩa là: làm nghề gì để kiếm sống."
+      },
+      {
+       "word": "advise somebody (on / about something)",
+       "definition": "to tell someone what you think they should do",
+       "explain": "\"advise somebody (on / about something)\" nghĩa là: tư vấn, khuyên ai (về điều gì)."
+      },
+      {
+       "word": "give somebody advice",
+       "definition": "to offer someone suggestions about what to do",
+       "explain": "\"give somebody advice\" nghĩa là: cho ai lời khuyên (advice là danh từ không đếm được)."
+      },
+      {
+       "word": "consultant",
+       "definition": "an expert who gives professional advice to companies",
+       "explain": "\"consultant\" nghĩa là: chuyên viên tư vấn."
+      },
+      {
+       "word": "set up something",
+       "definition": "to start a company or organisation",
+       "explain": "\"set up something\" nghĩa là: thành lập, bắt đầu (công ty, doanh nghiệp)."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the word bank.",
+     "wordBank": [
+      "graduate from",
+      "doctoral candidate",
+      "do for a living",
+      "set up",
+      "certificate",
+      "consultant",
+      "qualified",
+      "qualify"
+     ],
+     "items": [
+      {
+       "q": "It took her three years to ____ the university in Da Nang.",
+       "answer": "graduate from",
+       "explain": "Tốt nghiệp ở trường nào là graduate from."
+      },
+      {
+       "q": "A ____ spends several years writing a long thesis about one topic.",
+       "answer": "doctoral candidate",
+       "explain": "Người viết luận án tiến sĩ là doctoral candidate (nghiên cứu sinh)."
+      },
+      {
+       "q": "What does your sister ____? She is a nurse.",
+       "answer": "do for a living",
+       "explain": "Hỏi nghề nghiệp: do for a living."
+      },
+      {
+       "q": "My uncle will ____ a small coffee shop next month.",
+       "answer": "set up",
+       "explain": "Set up là thành lập doanh nghiệp."
+      },
+      {
+       "q": "After the training course she received a ____ in first aid.",
+       "answer": "certificate",
+       "explain": "Chứng chỉ về lĩnh vực nào là certificate in."
+      },
+      {
+       "q": "The company hired a ____ to improve its sales plan.",
+       "answer": "consultant",
+       "explain": "Chuyên viên tư vấn là consultant."
+      },
+      {
+       "q": "Only a ____ teacher is allowed to work in our school.",
+       "answer": "qualified",
+       "explain": "Qualified: đủ trình độ."
+      },
+      {
+       "q": "He hopes to ____ as a pilot after two more years of training.",
+       "answer": "qualify",
+       "explain": "Qualify as nghĩa là đủ điều kiện hành nghề."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer.",
+     "items": [
+      {
+       "q": "What did Nam study first?",
+       "options": [
+        "Medicine",
+        "Finance",
+        "Law",
+        "Climate science"
+       ],
+       "answer": 1,
+       "explain": "Nam học ngành tài chính (finance) với bằng cử nhân."
+      },
+      {
+       "q": "Why did Nam take a short course in data analysis?",
+       "options": [
+        "Employers wanted more than one qualification.",
+        "He failed his first exams.",
+        "He wanted to move to Hanoi.",
+        "His roommate asked him to."
+       ],
+       "answer": 0,
+       "explain": "Nhà tuyển dụng muốn nhiều hơn một bằng cấp."
+      },
+      {
+       "q": "What does Nam do now?",
+       "options": [
+        "He teaches at a university.",
+        "He advises companies as a consultant.",
+        "He runs a restaurant.",
+        "He studies for a PhD."
+       ],
+       "answer": 1,
+       "explain": "Hiện Nam là chuyên viên tư vấn cho doanh nghiệp."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "Nam studied at a university in Hanoi.",
+       "answer": "True",
+       "explain": "Nam học ở Đại học Kinh tế Quốc dân."
+      },
+      {
+       "q": "Nam became an accountant.",
+       "answer": "False",
+       "explain": "Nam không muốn thi thêm để làm kế toán."
+      },
+      {
+       "q": "Nam's PhD took five years.",
+       "answer": "Not Given",
+       "explain": "Bài không nêu thời gian học tiến sĩ."
+      },
+      {
+       "q": "Nam helped a friend start a small business.",
+       "answer": "True",
+       "explain": "Năm ngoái Nam giúp bạn thành lập doanh nghiệp nhỏ."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Two Jobs, Two Pay Slips",
+   "text": "My sister Lan and I have very different jobs. Lan works in an office and **runs** the sales team. She **is in charge of** six people and **is responsible for** the monthly targets. Her **day-to-day** work **involves** answering emails, checking **admin** forms and planning how to **increase revenue**. When a customer wants to **make a complaint** about a damaged **product**, Lan **handles** the problem herself. She says it is a skill to **handle a complaint** politely, and she must **deal with** many difficult people.\n\nLan **is paid monthly**, and her **salary** goes straight into her bank account. She works **fixed hours**, a classic **nine-to-five** job, so she rarely has to **work overtime**. Her **working conditions** are good: she has a quiet desk and plenty of **time off** every year.\n\nI work in a factory, where I receive **wages** each Friday. The **minimum wage** here is low, and my hourly pay is only slightly above it. Last month I decided to **do overtime** on Saturdays to **earn** more. My total **income** is smaller than Lan's, but I still **make money** to support our parents. The government takes **income tax** from both of us, though I pay far less. We often joke that she has the better contract, but I have the better stories.",
+   "summary_vi": "So sánh công việc của hai chị em: một người quản lý văn phòng lương tháng, một người làm xưởng trả theo giờ.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase to its definition.",
+     "items": [
+      {
+       "word": "Increase revenue",
+       "definition": "to raise the amount of money a company receives",
+       "explain": "\"Increase revenue\" nghĩa là: tăng doanh thu."
+      },
+      {
+       "word": "deal with something",
+       "definition": "to take action to solve a problem or task",
+       "explain": "\"deal with something\" nghĩa là: giải quyết, xử lý (công việc, vấn đề)."
+      },
+      {
+       "word": "handle something",
+       "definition": "to manage or take care of a situation",
+       "explain": "\"handle something\" nghĩa là: xử lý, đảm nhiệm (≈ deal with)."
+      },
+      {
+       "word": "be responsible for something",
+       "definition": "to have the duty to take care of something",
+       "explain": "\"be responsible for something\" nghĩa là: chịu trách nhiệm về việc gì."
+      },
+      {
+       "word": "be in charge of something",
+       "definition": "to be the person who controls or manages something",
+       "explain": "\"be in charge of something\" nghĩa là: phụ trách, quản lý (≈ be responsible for)."
+      },
+      {
+       "word": "run something",
+       "definition": "to manage a business or department",
+       "explain": "\"run something\" nghĩa là: điều hành, quản lý (một nơi, doanh nghiệp)."
+      },
+      {
+       "word": "involve something / doing something",
+       "definition": "to include something as a necessary part",
+       "explain": "\"involve something / doing something\" nghĩa là: bao gồm, đòi hỏi (không dùng involve + to V)."
+      },
+      {
+       "word": "day-to-day",
+       "definition": "happening every day as part of ordinary life",
+       "explain": "\"day-to-day\" nghĩa là: hằng ngày, thường nhật."
+      },
+      {
+       "word": "admin",
+       "definition": "routine office work such as forms and paperwork",
+       "explain": "\"admin\" nghĩa là: công việc hành chính, giấy tờ."
+      },
+      {
+       "word": "make a complaint (about something)",
+       "definition": "to tell a company that you are not satisfied",
+       "explain": "\"make a complaint (about something)\" nghĩa là: khiếu nại (về điều gì)."
+      },
+      {
+       "word": "handle a complaint",
+       "definition": "to deal with a customer's unhappy message",
+       "explain": "\"handle a complaint\" nghĩa là: giải quyết khiếu nại."
+      },
+      {
+       "word": "product",
+       "definition": "something that a company makes or sells",
+       "explain": "\"product\" nghĩa là: sản phẩm."
+      },
+      {
+       "word": "be paid (monthly / weekly)",
+       "definition": "to receive money for work once a month",
+       "explain": "\"be paid (monthly / weekly)\" nghĩa là: được trả lương (theo tháng/tuần)."
+      },
+      {
+       "word": "salary",
+       "definition": "fixed pay for office or professional work, paid monthly",
+       "explain": "\"salary\" nghĩa là: lương (nhân viên văn phòng, chuyên môn; trả tháng vào tài khoản)."
+      },
+      {
+       "word": "wages",
+       "definition": "money paid by the hour, day or week, often for manual work",
+       "explain": "\"wages\" nghĩa là: tiền công (theo giờ/ngày/tuần, việc chân tay)."
+      },
+      {
+       "word": "income",
+       "definition": "the total amount of money a person receives in a year",
+       "explain": "\"income\" nghĩa là: thu nhập (tổng tiền nhận một năm)."
+      },
+      {
+       "word": "earn something",
+       "definition": "to receive money for work you do",
+       "explain": "\"earn something\" nghĩa là: kiếm được (tiền)."
+      },
+      {
+       "word": "make money",
+       "definition": "to get money by working or selling things",
+       "explain": "\"make money\" nghĩa là: kiếm tiền (≈ earn)."
+      },
+      {
+       "word": "income tax",
+       "definition": "money taken by the government from what you earn",
+       "explain": "\"income tax\" nghĩa là: thuế thu nhập."
+      },
+      {
+       "word": "fixed hours",
+       "definition": "working times that are the same every day",
+       "explain": "\"fixed hours\" nghĩa là: giờ làm cố định."
+      },
+      {
+       "word": "a nine-to-five job",
+       "definition": "a regular office job with normal daytime hours",
+       "explain": "\"a nine-to-five job\" nghĩa là: công việc giờ hành chính."
+      },
+      {
+       "word": "do / work overtime",
+       "definition": "to work more hours than your normal schedule",
+       "explain": "\"do / work overtime\" nghĩa là: làm thêm giờ."
+      },
+      {
+       "word": "working conditions",
+       "definition": "the physical and social situation in which you work",
+       "explain": "\"working conditions\" nghĩa là: điều kiện làm việc."
+      },
+      {
+       "word": "time off",
+       "definition": "days when you do not have to work",
+       "explain": "\"time off\" nghĩa là: thời gian nghỉ (không đi làm)."
+      },
+      {
+       "word": "minimum wage",
+       "definition": "the lowest hourly pay allowed by law",
+       "explain": "\"minimum wage\" nghĩa là: mức lương tối thiểu."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the word bank.",
+     "wordBank": [
+      "nine-to-five",
+      "work overtime",
+      "runs",
+      "time off",
+      "income tax",
+      "working conditions",
+      "salary",
+      "make money"
+     ],
+     "items": [
+      {
+       "q": "My brother has a ____ job, so he leaves home at eight and returns at six.",
+       "answer": "nine-to-five",
+       "explain": "Công việc giờ hành chính là nine-to-five."
+      },
+      {
+       "q": "Nurses often ____ at night when the hospital is short of staff.",
+       "answer": "work overtime",
+       "explain": "Làm thêm giờ là work overtime."
+      },
+      {
+       "q": "The manager says she ____ a sales team of ten people.",
+       "answer": "runs",
+       "explain": "Run là điều hành, quản lý."
+      },
+      {
+       "q": "The hotel gave her a week of ____ after the busy festival.",
+       "answer": "time off",
+       "explain": "Time off là thời gian nghỉ không đi làm."
+      },
+      {
+       "q": "You must pay ____ on the money you earn from your job.",
+       "answer": "income tax",
+       "explain": "Thuế thu nhập là income tax."
+      },
+      {
+       "q": "Good ____ include safe machines, fair breaks and clean toilets.",
+       "answer": "working conditions",
+       "explain": "Điều kiện làm việc là working conditions."
+      },
+      {
+       "q": "Teachers get a monthly ____, but factory workers often get weekly wages.",
+       "answer": "salary",
+       "explain": "Lương tháng của nhân viên là salary."
+      },
+      {
+       "q": "She hopes to ____ by selling handmade bags online.",
+       "answer": "make money",
+       "explain": "Make money là kiếm tiền."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer.",
+     "items": [
+      {
+       "q": "What is Lan's job?",
+       "options": [
+        "She works in a factory.",
+        "She runs a sales team.",
+        "She is a teacher.",
+        "She is a lawyer."
+       ],
+       "answer": 1,
+       "explain": "Lan điều hành nhóm bán hàng ở văn phòng."
+      },
+      {
+       "q": "How often does the writer get wages?",
+       "options": [
+        "Every Friday.",
+        "Every month.",
+        "Every year.",
+        "Every Saturday."
+       ],
+       "answer": 0,
+       "explain": "Người viết nhận tiền công vào thứ Sáu hằng tuần."
+      },
+      {
+       "q": "Why does the writer work on Saturdays?",
+       "options": [
+        "To earn more money.",
+        "To avoid tax.",
+        "To meet customers.",
+        "To get a certificate."
+       ],
+       "answer": 0,
+       "explain": "Làm thêm vào thứ Bảy để kiếm thêm tiền."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "Lan does not have to work overtime often.",
+       "answer": "True",
+       "explain": "Lan hiếm khi phải làm thêm giờ."
+      },
+      {
+       "q": "The writer earns more than Lan.",
+       "answer": "False",
+       "explain": "Thu nhập của người viết thấp hơn của Lan."
+      },
+      {
+       "q": "Lan hates her job.",
+       "answer": "Not Given",
+       "explain": "Bài không nói Lan ghét công việc."
+      },
+      {
+       "q": "The writer pays more income tax than Lan.",
+       "answer": "False",
+       "explain": "Người viết đóng ít thuế hơn."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
