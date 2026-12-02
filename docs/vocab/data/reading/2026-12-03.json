@@ -1,0 +1,1092 @@
+{
+ "words": [
+  {
+   "word": "alive",
+   "ipa": "/əˈlaɪv/",
+   "pos": "Adj",
+   "meaning": "còn sống, vẫn sống"
+  },
+  {
+   "word": "afterwards",
+   "ipa": "/ˈæf.tɚ.wɚdz/",
+   "pos": "Adv",
+   "meaning": "Sau đó = then"
+  },
+  {
+   "word": "front door",
+   "ipa": "/ˌfrʌnt ˈdɔːr/",
+   "pos": "Noun",
+   "meaning": "cửa chính"
+  },
+  {
+   "word": "duvet",
+   "ipa": "/duːˈveɪ/",
+   "pos": "",
+   "meaning": "chăn bông/chăn dày"
+  },
+  {
+   "word": "get through + N",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "vượt qua/hoàn thành (Kể về kỳ thi hoặc giai đoạn khó khăn)"
+  },
+  {
+   "word": "be short on time",
+   "ipa": "/biː ʃɔːrt ɒn taɪm/",
+   "pos": "Collocation",
+   "meaning": "thiếu thời gian, không có nhiều thời gian"
+  },
+  {
+   "word": "veal",
+   "ipa": "/viːl/",
+   "pos": "Noun",
+   "meaning": "thịt bê"
+  },
+  {
+   "word": "lamb",
+   "ipa": "/læm/",
+   "pos": "Noun",
+   "meaning": "thịt cừu non"
+  },
+  {
+   "word": "clam",
+   "ipa": "/klæm/",
+   "pos": "Noun",
+   "meaning": "nghêu/ngao"
+  },
+  {
+   "word": "one by one",
+   "ipa": "/ˌwʌn baɪ ˈwʌn/",
+   "pos": "Phrase V",
+   "meaning": "lần lượt, từng cái một"
+  },
+  {
+   "word": "all the way through",
+   "ipa": "/ˌɔːl ðə weɪ ˈθruː/",
+   "pos": "Collocation",
+   "meaning": "xuyên suốt, từ đầu đến cuối"
+  },
+  {
+   "word": "the whole process",
+   "ipa": "/ðə həʊl ˈprəʊ.ses/",
+   "pos": "Phrase N",
+   "meaning": "toàn bộ quá trình"
+  },
+  {
+   "word": "get to work",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "thời điểm đến nơi"
+  },
+  {
+   "word": "come up with st",
+   "ipa": "",
+   "pos": "Phrase V",
+   "meaning": "nảy ra ý tưởng"
+  },
+  {
+   "word": "wheat",
+   "ipa": "/wiːt/",
+   "pos": "Noun",
+   "meaning": "lúa mì"
+  },
+  {
+   "word": "until sunset",
+   "ipa": "/ənˈtɪl ˈsʌn.set/",
+   "pos": "Phrase V",
+   "meaning": "cho đến khi mặt trời lặn"
+  },
+  {
+   "word": "damage something",
+   "ipa": "/ˈdæmɪdʒ/",
+   "pos": "Verb",
+   "meaning": "làm hư hại cái gì"
+  },
+  {
+   "word": "dress (the way you want)",
+   "ipa": "/dres/",
+   "pos": "Verb",
+   "meaning": "ăn mặc (theo ý mình)"
+  },
+  {
+   "word": "learn from your mistakes",
+   "ipa": "/lɜːn frəm jɔː mɪˈsteɪks/",
+   "pos": "Phrase V",
+   "meaning": "học từ những lỗi sai của mình"
+  },
+  {
+   "word": "have a good ear for language",
+   "ipa": "/hæv ə ɡʊd ɪə fə ˈlæŋɡwɪdʒ/",
+   "pos": "Collocation",
+   "meaning": "có khả năng nghe, bắt chước và nhận biết âm thanh ngôn ngữ tốt"
+  },
+  {
+   "word": "language learner",
+   "ipa": "/ˈlæŋɡwɪdʒ ˈlɜːnə/",
+   "pos": "Phrase N",
+   "meaning": "người học ngôn ngữ"
+  },
+  {
+   "word": "get on",
+   "ipa": "/ɡet ɒn/",
+   "pos": "Phrase V",
+   "meaning": "tiến triển, học hành/làm việc thế nào"
+  },
+  {
+   "word": "take in something from",
+   "ipa": "/teɪk ɪn/",
+   "pos": "Phrasal verb",
+   "meaning": "Tiếp nhận, tiếp thu thông tin từ một nguồn nào đó"
+  },
+  {
+   "word": "make an effort (to do something)",
+   "ipa": "/meɪk ən ˈef.ət/",
+   "pos": "Verb phrase",
+   "meaning": "Cố gắng, nỗ lực để đạt được điều gì đó"
+  },
+  {
+   "word": "cram (for an exam)",
+   "ipa": "/kræm/",
+   "pos": "Verb",
+   "meaning": "Học nhồi nhét; cố học rất nhiều kiến thức ngay trước kỳ thi"
+  },
+  {
+   "word": "builder",
+   "ipa": "/ˈbɪldə/",
+   "pos": "Noun",
+   "meaning": "thợ xây (xây hoặc sửa nhà)"
+  },
+  {
+   "word": "carpenter",
+   "ipa": "/ˈkɑːpəntə/",
+   "pos": "Noun",
+   "meaning": "thợ mộc"
+  },
+  {
+   "word": "plumber",
+   "ipa": "/ˈplʌmə/",
+   "pos": "Noun",
+   "meaning": "thợ sửa ống nước"
+  },
+  {
+   "word": "electrician",
+   "ipa": "/ɪˌlekˈtrɪʃn/",
+   "pos": "Noun",
+   "meaning": "thợ điện"
+  },
+  {
+   "word": "tailor",
+   "ipa": "/ˈteɪlə/",
+   "pos": "Noun",
+   "meaning": "thợ may (may hoặc sửa quần áo)"
+  },
+  {
+   "word": "mechanic",
+   "ipa": "/məˈkænɪk/",
+   "pos": "Noun",
+   "meaning": "thợ sửa xe (ô tô, xe máy)"
+  },
+  {
+   "word": "repair something",
+   "ipa": "/rɪˈpeə/",
+   "pos": "Verb",
+   "meaning": "sửa chữa (đồ vật lớn, máy móc; hơi trang trọng)"
+  },
+  {
+   "word": "fix something",
+   "ipa": "/fɪks/",
+   "pos": "Verb",
+   "meaning": "sửa (thông dụng, dùng thay repair)"
+  },
+  {
+   "word": "mend something",
+   "ipa": "/mend/",
+   "pos": "Verb",
+   "meaning": "vá, sửa (đồ nhỏ, quần áo) - có thể có nghĩa chữa lành"
+  },
+  {
+   "word": "be damaged / be broken",
+   "ipa": "/ˈdæmɪdʒd/ /ˈbrəʊkən/",
+   "pos": "Adjective",
+   "meaning": "bị hư hỏng, bị vỡ"
+  },
+  {
+   "word": "control the financial situation of somebody/something",
+   "ipa": "/kənˈtrəʊl ðə faɪˈnænʃl ˌsɪtʃuˈeɪʃn əv/",
+   "pos": "Verb phrase",
+   "meaning": "kiểm soát tình hình tài chính của ai/cái gì"
+  },
+  {
+   "word": "give a lecture",
+   "ipa": "/ɡɪv ə ˈlektʃə/",
+   "pos": "Verb phrase",
+   "meaning": "giảng bài, thuyết giảng"
+  },
+  {
+   "word": "represent somebody",
+   "ipa": "/ˌreprɪˈzent/",
+   "pos": "Verb",
+   "meaning": "đại diện cho ai (về mặt pháp lý)"
+  },
+  {
+   "word": "plan the building of something",
+   "ipa": "/plæn ðə ˈbɪldɪŋ əv/",
+   "pos": "Verb phrase",
+   "meaning": "lên kế hoạch xây dựng cái gì (đường, cầu, máy móc)"
+  },
+  {
+   "word": "treat somebody",
+   "ipa": "/triːt/",
+   "pos": "Verb",
+   "meaning": "điều trị, chữa cho ai (người hoặc động vật)"
+  },
+  {
+   "word": "GP (general practitioner)",
+   "ipa": "/ˌdʒiː ˈpiː/",
+   "pos": "Noun",
+   "meaning": "bác sĩ đa khoa/bác sĩ gia đình (không làm ở bệnh viện)"
+  },
+  {
+   "word": "vet",
+   "ipa": "/vet/",
+   "pos": "Noun",
+   "meaning": "bác sĩ thú y"
+  },
+  {
+   "word": "operate on somebody",
+   "ipa": "/ˈɒpəreɪt ɒn/",
+   "pos": "Verb phrase",
+   "meaning": "phẫu thuật, mổ cho ai"
+  },
+  {
+   "word": "the armed forces",
+   "ipa": "/ði ɑːmd ˈfɔːsɪz/",
+   "pos": "Noun phrase",
+   "meaning": "lực lượng vũ trang (army, navy, air force)"
+  },
+  {
+   "word": "the emergency services",
+   "ipa": "/ði ɪˈmɜːdʒənsi ˈsɜːvɪsɪz/",
+   "pos": "Noun phrase",
+   "meaning": "các dịch vụ khẩn cấp (cảnh sát, cứu hỏa, cấp cứu)"
+  },
+  {
+   "word": "join the army",
+   "ipa": "/dʒɔɪn ði ˈɑːmi/",
+   "pos": "Verb phrase",
+   "meaning": "nhập ngũ, gia nhập quân đội"
+  },
+  {
+   "word": "soldier",
+   "ipa": "/ˈsəʊldʒə/",
+   "pos": "Noun",
+   "meaning": "binh sĩ (trong the army)"
+  },
+  {
+   "word": "sailor",
+   "ipa": "/ˈseɪlə/",
+   "pos": "Noun",
+   "meaning": "thủy thủ (trong the navy)"
+  },
+  {
+   "word": "police officer",
+   "ipa": "/pəˈliːs ˈɒfɪsə/",
+   "pos": "Noun",
+   "meaning": "cảnh sát (trong the police force)"
+  },
+  {
+   "word": "firefighter / fireman",
+   "ipa": "/ˈfaɪəfaɪtə/ /ˈfaɪəmən/",
+   "pos": "Noun",
+   "meaning": "lính cứu hỏa (trong the fire brigade)"
+  }
+ ],
+ "passages": [
+  {
+   "title": "Learning a Language the Hard Way",
+   "text": "Nga is a **language learner** who moved to Dublin last spring. She does not **have a good ear for language**, so she has to **make an effort** every single day. At first she could hardly **get through** a simple conversation at the bus stop, and she often **was short on time** because of her part-time job.\n\nHer teacher gave her some advice. \"**Learn from your mistakes**,\" he said, \"and don't try to memorise everything at once.\" Nga decided to **come up with** her own methods. She would **take in** new vocabulary **from** podcasts, then write the words in a notebook **one by one**. She also read a short novel **all the way through**, underlining anything unfamiliar. **Afterwards** she checked each underlined word in a dictionary.\n\nBefore her first big exam, however, Nga was tempted to **cram**. She stayed up until midnight reading lists of verbs, and the next morning she felt exhausted and remembered very little. She realised that slow, regular practice works better. These days, when friends ask how she is **getting on**, she smiles and says that her English improves a little every week, even if it is never perfect.",
+   "summary_vi": "Nga là người học ngoại ngữ không có năng khiếu nghe, nhưng cô nỗ lực, rút kinh nghiệm và nhận ra học đều đặn tốt hơn học nhồi.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase with its definition.",
+     "items": [
+      {
+       "word": "get through + N",
+       "definition": "to manage to finish or survive a difficult exam or period",
+       "explain": "'Get through' nghĩa là vượt qua một kỳ thi hoặc giai đoạn khó khăn."
+      },
+      {
+       "word": "be short on time",
+       "definition": "not having much time available",
+       "explain": "Be short on time = không có nhiều thời gian."
+      },
+      {
+       "word": "cram (for an exam)",
+       "definition": "to study a huge amount of information just before a test",
+       "explain": "Cram là học nhồi nhét ngay trước kỳ thi."
+      },
+      {
+       "word": "learn from your mistakes",
+       "definition": "to improve by thinking about the errors you have made",
+       "explain": "Nghĩa là rút kinh nghiệm từ chính lỗi sai của mình."
+      },
+      {
+       "word": "have a good ear for language",
+       "definition": "to be naturally good at hearing and copying the sounds of a language",
+       "explain": "Có tai nghe ngôn ngữ tốt = bắt chước âm thanh tốt."
+      },
+      {
+       "word": "language learner",
+       "definition": "a person who is studying a foreign language",
+       "explain": "Language learner là người đang học một ngôn ngữ."
+      },
+      {
+       "word": "get on",
+       "definition": "to make progress in work or study",
+       "explain": "'Get on' ở đây chỉ việc tiến triển trong học tập/công việc."
+      },
+      {
+       "word": "take in something from",
+       "definition": "to receive and understand information from a source",
+       "explain": "Take in = tiếp thu thông tin từ một nguồn."
+      },
+      {
+       "word": "make an effort (to do something)",
+       "definition": "to try hard to achieve something",
+       "explain": "Make an effort = nỗ lực, cố gắng."
+      },
+      {
+       "word": "come up with st",
+       "definition": "to think of an idea or a plan",
+       "explain": "Come up with = nghĩ ra, nảy ra ý tưởng."
+      },
+      {
+       "word": "one by one",
+       "definition": "separately, with one thing after another",
+       "explain": "One by one = lần lượt từng cái."
+      },
+      {
+       "word": "all the way through",
+       "definition": "from the beginning to the end",
+       "explain": "All the way through = từ đầu đến cuối."
+      },
+      {
+       "word": "afterwards",
+       "definition": "at a later time, after something has happened",
+       "explain": "Afterwards = sau đó."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the box.",
+     "wordBank": [
+      "cram",
+      "one by one",
+      "all the way through",
+      "get through",
+      "make an effort",
+      "afterwards",
+      "have a good ear for language",
+      "come up with"
+     ],
+     "items": [
+      {
+       "q": "The test is tomorrow, so I will have to ____ tonight.",
+       "answer": "cram",
+       "explain": "Học nhồi ngay trước kỳ thi nên dùng 'cram'."
+      },
+      {
+       "q": "Please ask the students to come in ____ so the corridor does not get crowded.",
+       "answer": "one by one",
+       "explain": "Vào lần lượt từng người = one by one."
+      },
+      {
+       "q": "I read the whole report ____ and found only two small errors.",
+       "answer": "all the way through",
+       "explain": "Đọc từ đầu đến cuối = all the way through."
+      },
+      {
+       "q": "It is hard to ____ the first year of university without good friends.",
+       "answer": "get through",
+       "explain": "Vượt qua giai đoạn khó khăn = get through."
+      },
+      {
+       "q": "You must ____ if you want to speak fluently by the summer.",
+       "answer": "make an effort",
+       "explain": "Cần nỗ lực để nói trôi chảy."
+      },
+      {
+       "q": "We watched the film, and ____ we went for a coffee.",
+       "answer": "afterwards",
+       "explain": "'Afterwards' = sau đó, chỉ trình tự."
+      },
+      {
+       "q": "Tom can imitate any accent because he seems to ____.",
+       "answer": "have a good ear for language",
+       "explain": "Bắt chước giọng giỏi = có tai nghe ngôn ngữ tốt."
+      },
+      {
+       "q": "Can you ____ a better title for our project?",
+       "answer": "come up with",
+       "explain": "Nghĩ ra một tiêu đề = come up with."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer.",
+     "items": [
+      {
+       "q": "Why did Nga find conversations difficult at first?",
+       "options": [
+        "She had no time to speak English",
+        "She did not have a natural ear for language",
+        "She disliked her teacher",
+        "She lived outside Dublin"
+       ],
+       "answer": 1,
+       "explain": "Bài nói cô ấy không có tai nghe ngôn ngữ tốt nên phải rất nỗ lực."
+      },
+      {
+       "q": "How did Nga learn new vocabulary?",
+       "options": [
+        "By listening to podcasts and noting words down",
+        "By copying her teacher's notes",
+        "By talking only to her friends",
+        "By watching films without sound"
+       ],
+       "answer": 0,
+       "explain": "Cô tiếp thu từ vựng từ podcast rồi ghi vào sổ."
+      },
+      {
+       "q": "What does the writer suggest about cramming?",
+       "options": [
+        "It is the best method",
+        "It is useful only for speaking",
+        "It did not work well for Nga",
+        "It is cheap"
+       ],
+       "answer": 2,
+       "explain": "Cô ấy mệt và nhớ rất ít sau khi học nhồi."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "Nga moved to Dublin in the winter.",
+       "answer": "False",
+       "explain": "Bài nói cô chuyển đến Dublin vào mùa xuân."
+      },
+      {
+       "q": "Nga read a novel from beginning to end.",
+       "answer": "True",
+       "explain": "Cô đọc cuốn tiểu thuyết 'all the way through'."
+      },
+      {
+       "q": "Nga's teacher recommended a specific textbook.",
+       "answer": "Not Given",
+       "explain": "Bài không nhắc đến sách giáo khoa cụ thể."
+      },
+      {
+       "q": "Nga thinks regular practice is better than cramming.",
+       "answer": "True",
+       "explain": "Cô nhận ra luyện tập đều đặn hiệu quả hơn."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A Morning on the Family Farm",
+   "text": "Hana's family runs a small farm near the coast. Every morning she wakes before dawn, leaves her warm **duvet** and goes out through the **front door** into the cold air. Farm life is not always easy, but she enjoys seeing where food comes from.\n\nIn the spring her father plants **wheat** in the long field. **The whole process**, from sowing the seeds to baking the bread, takes almost a year. The family also keeps animals, and the local restaurants buy their meat. Chefs serve **veal** and **lamb** with fresh vegetables, and customers often say it tastes better than anything from the supermarket. Hana's uncle collects **clams** on the beach at low tide and keeps them **alive** in buckets of sea water until the customers arrive.\n\nOn the farm Hana likes to **dress** the way she wants: old jeans, rubber boots and a big hat. Comfort matters more than fashion, and she does not mind if the mud will **damage** her clothes. Last winter a storm did **damage** the roof of the barn, and everybody had to help. Work usually continues **until sunset**. Her cousin Lan sells the produce at the village market, and when she **gets to work** at seven o'clock, the stall is already full of fresh goods.",
+   "summary_vi": "Hana kể về một buổi sáng ở nông trại ven biển, từ trồng lúa mì, nuôi cừu, bắt nghêu đến bán hàng ở chợ.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase with its definition.",
+     "items": [
+      {
+       "word": "alive",
+       "definition": "still living; not dead",
+       "explain": "Alive = còn sống."
+      },
+      {
+       "word": "front door",
+       "definition": "the main entrance to a house",
+       "explain": "Front door = cửa chính."
+      },
+      {
+       "word": "duvet",
+       "definition": "a thick, soft cover for a bed",
+       "explain": "Duvet = chăn bông/chăn dày."
+      },
+      {
+       "word": "veal",
+       "definition": "meat from a young cow",
+       "explain": "Veal = thịt bê."
+      },
+      {
+       "word": "lamb",
+       "definition": "meat from a young sheep",
+       "explain": "Lamb = thịt cừu non."
+      },
+      {
+       "word": "clam",
+       "definition": "a small sea animal with a hard shell that people eat",
+       "explain": "Clam = nghêu/ngao."
+      },
+      {
+       "word": "wheat",
+       "definition": "a plant whose grain is used to make flour",
+       "explain": "Wheat = lúa mì, dùng làm bột."
+      },
+      {
+       "word": "the whole process",
+       "definition": "all the stages of doing or making something",
+       "explain": "The whole process = toàn bộ quá trình."
+      },
+      {
+       "word": "until sunset",
+       "definition": "up to the time when the sun goes down",
+       "explain": "Until sunset = cho đến khi mặt trời lặn."
+      },
+      {
+       "word": "get to work",
+       "definition": "to arrive at one's workplace",
+       "explain": "Get to work = đến nơi làm việc."
+      },
+      {
+       "word": "dress (the way you want)",
+       "definition": "to put on clothes in a particular style",
+       "explain": "Dress = ăn mặc theo ý mình."
+      },
+      {
+       "word": "damage something",
+       "definition": "to harm or spoil something physically",
+       "explain": "Damage = làm hư hại."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the box.",
+     "wordBank": [
+      "wheat",
+      "front door",
+      "duvet",
+      "lamb",
+      "alive",
+      "damage",
+      "until sunset",
+      "the whole process"
+     ],
+     "items": [
+      {
+       "q": "Farmers grow ____ to make flour for bread.",
+       "answer": "wheat",
+       "explain": "Lúa mì dùng để làm bột."
+      },
+      {
+       "q": "Please take off your shoes at the ____.",
+       "answer": "front door",
+       "explain": "Cửa chính là nơi cởi giày."
+      },
+      {
+       "q": "On cold nights I sleep under a thick ____.",
+       "answer": "duvet",
+       "explain": "Chăn dày để ngủ khi trời lạnh."
+      },
+      {
+       "q": "The restaurant's special today is roast ____ with mint sauce.",
+       "answer": "lamb",
+       "explain": "Món ăn từ thịt cừu non."
+      },
+      {
+       "q": "The fishermen were relieved to find the whole crew ____ after the storm.",
+       "answer": "alive",
+       "explain": "Còn sống sau cơn bão."
+      },
+      {
+       "q": "Heavy rain can ____ the crops if it lasts for weeks.",
+       "answer": "damage",
+       "explain": "Mưa lớn làm hư hại mùa màng."
+      },
+      {
+       "q": "The children played on the beach ____.",
+       "answer": "until sunset",
+       "explain": "Chơi đến khi mặt trời lặn."
+      },
+      {
+       "q": "Making cheese is easy to understand once you see ____.",
+       "answer": "the whole process",
+       "explain": "Toàn bộ quá trình sản xuất."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer.",
+     "items": [
+      {
+       "q": "What does Hana's father do in the spring?",
+       "options": [
+        "He sells bread",
+        "He plants wheat",
+        "He catches clams",
+        "He repairs the barn"
+       ],
+       "answer": 1,
+       "explain": "Cha cô trồng lúa mì vào mùa xuân."
+      },
+      {
+       "q": "Where does Hana's uncle keep the clams?",
+       "options": [
+        "In buckets of sea water",
+        "In the freezer",
+        "In the barn",
+        "In the market"
+       ],
+       "answer": 0,
+       "explain": "Ông giữ chúng sống trong xô nước biển."
+      },
+      {
+       "q": "How does Hana feel about clothes on the farm?",
+       "options": [
+        "She wants to look fashionable",
+        "She prefers comfort",
+        "She wears a uniform",
+        "She hates mud"
+       ],
+       "answer": 1,
+       "explain": "Cô nói thoải mái quan trọng hơn thời trang."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "Hana wakes up after sunrise.",
+       "answer": "False",
+       "explain": "Cô thức dậy trước bình minh."
+      },
+      {
+       "q": "A storm damaged the barn roof last winter.",
+       "answer": "True",
+       "explain": "Bão mùa đông năm ngoái làm hỏng mái kho."
+      },
+      {
+       "q": "Hana's family also owns a restaurant.",
+       "answer": "Not Given",
+       "explain": "Bài chỉ nói nhà hàng địa phương mua thịt."
+      },
+      {
+       "q": "Lan works at the village market.",
+       "answer": "True",
+       "explain": "Lan bán nông sản ở chợ làng."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "After the Storm Hit Millbrook",
+   "text": "When the storm hit Millbrook last October, dozens of houses **were damaged** and several shop windows **were broken**. The next morning, the town needed skilled workers more than ever.\n\nA local **builder**, Mr Evans, arrived first with his team. He had to **plan the building of** a temporary shelter for families who could not stay at home. A **carpenter** cut new wooden frames for doors and windows, while a **plumber** found a leaking pipe under the school and had to **repair** it before the pupils could return. Nearby, an **electrician** checked the cables, because the power had been off for two days and nobody wanted a fire.\n\nNot everything needed an expert. Mrs Lopez, a retired **tailor**, sat in the community hall and offered to **mend** torn coats and curtains for free. \"Small things matter too,\" she said. A young **mechanic** brought his tools to the car park and began to **fix** the engines of old cars that would not start. Neighbours brought food and tea.\n\nBy Sunday, the town looked different. People said that the storm had been terrible, but it also showed how much a community can do when everybody uses their own skills.",
+   "summary_vi": "Sau một cơn bão, các thợ xây, thợ mộc, thợ điện, thợ may và thợ máy cùng giúp thị trấn Millbrook sửa chữa mọi thứ.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase with its definition.",
+     "items": [
+      {
+       "word": "builder",
+       "definition": "a person whose job is to build or repair houses",
+       "explain": "Builder = thợ xây, xây hoặc sửa nhà."
+      },
+      {
+       "word": "carpenter",
+       "definition": "a person who makes and repairs wooden things",
+       "explain": "Carpenter = thợ mộc."
+      },
+      {
+       "word": "plumber",
+       "definition": "a person who fits and repairs water pipes",
+       "explain": "Plumber = thợ sửa ống nước."
+      },
+      {
+       "word": "electrician",
+       "definition": "a person who installs and repairs electrical equipment",
+       "explain": "Electrician = thợ điện."
+      },
+      {
+       "word": "tailor",
+       "definition": "a person who makes or alters clothes",
+       "explain": "Tailor = thợ may."
+      },
+      {
+       "word": "mechanic",
+       "definition": "a person who repairs cars and other vehicles",
+       "explain": "Mechanic = thợ sửa xe."
+      },
+      {
+       "word": "repair something",
+       "definition": "to put right something large or complicated that is broken",
+       "explain": "Repair hơi trang trọng, dùng cho máy móc, đồ lớn."
+      },
+      {
+       "word": "fix something",
+       "definition": "to make something work again; a common word for repair",
+       "explain": "Fix thông dụng, thay cho repair."
+      },
+      {
+       "word": "mend something",
+       "definition": "to sew or repair small items such as clothes",
+       "explain": "Mend dùng cho đồ nhỏ, quần áo."
+      },
+      {
+       "word": "be damaged / be broken",
+       "definition": "to be spoiled or no longer in one piece",
+       "explain": "Bị hư hỏng, bị vỡ."
+      },
+      {
+       "word": "plan the building of something",
+       "definition": "to make a plan for constructing a road, bridge or machine",
+       "explain": "Cụm này mô tả công việc lên kế hoạch xây dựng."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the box.",
+     "wordBank": [
+      "plumber",
+      "carpenter",
+      "mechanic",
+      "mend",
+      "electrician",
+      "plan the building of",
+      "was broken",
+      "fix"
+     ],
+     "items": [
+      {
+       "q": "Our heating stopped working, so we called a ____ to check the pipes.",
+       "answer": "plumber",
+       "explain": "Ống nước = plumber."
+      },
+      {
+       "q": "The ____ made a beautiful wooden table for our kitchen.",
+       "answer": "carpenter",
+       "explain": "Đồ gỗ do thợ mộc làm."
+      },
+      {
+       "q": "My brother is a ____ and he knows a lot about car engines.",
+       "answer": "mechanic",
+       "explain": "Hiểu về động cơ = thợ máy."
+      },
+      {
+       "q": "Could you ____ this hole in my sock, please?",
+       "answer": "mend",
+       "explain": "Mend dùng cho quần áo nhỏ."
+      },
+      {
+       "q": "The lights keep flickering, so we need an ____.",
+       "answer": "electrician",
+       "explain": "Điện chập chờn cần thợ điện."
+      },
+      {
+       "q": "The company asked the engineers to ____ a new bridge over the river.",
+       "answer": "plan the building of",
+       "explain": "Lên kế hoạch xây cầu."
+      },
+      {
+       "q": "My phone screen ____ when I dropped it on the floor.",
+       "answer": "was broken",
+       "explain": "Màn hình bị vỡ khi làm rơi."
+      },
+      {
+       "q": "Can you ____ the printer before the meeting starts?",
+       "answer": "fix",
+       "explain": "Fix = sửa cho hoạt động lại."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer.",
+     "items": [
+      {
+       "q": "What was the first problem after the storm?",
+       "options": [
+        "Many buildings had been damaged",
+        "The town had no builders",
+        "Nobody offered help",
+        "The shops were closed by law"
+       ],
+       "answer": 0,
+       "explain": "Nhiều nhà bị hư hại sau cơn bão."
+      },
+      {
+       "q": "Why did the plumber repair a pipe at the school?",
+       "options": [
+        "So pupils could return",
+        "To earn extra money",
+        "Because the school was new",
+        "To help the carpenter"
+       ],
+       "answer": 0,
+       "explain": "Cần sửa trước khi học sinh quay lại."
+      },
+      {
+       "q": "What does Mrs Lopez's comment suggest?",
+       "options": [
+        "Only experts can help",
+        "Small jobs are also important",
+        "Coats are expensive",
+        "Storms are rare"
+       ],
+       "answer": 1,
+       "explain": "Cô nói 'Small things matter too'."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "The power was off for two days.",
+       "answer": "True",
+       "explain": "Bài nói điện mất hai ngày."
+      },
+      {
+       "q": "Mr Evans built a bridge for the town.",
+       "answer": "False",
+       "explain": "Ông dựng nơi trú tạm, không phải cầu."
+      },
+      {
+       "q": "The mechanic charged people a lot of money.",
+       "answer": "Not Given",
+       "explain": "Bài không nói về phí."
+      },
+      {
+       "q": "Mrs Lopez offered to mend things for free.",
+       "answer": "True",
+       "explain": "Cô sửa miễn phí áo khoác và rèm."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Careers Day at Greenfield School",
+   "text": "On Careers Day, Mr Khan invited several guests to talk to the students about their jobs.\n\nThe first guest, an accountant, explained how she has to **control the financial situation of** a large company, checking every payment carefully. Next, a lawyer described how she must **represent** clients in court and speak clearly under pressure. A university professor said that her favourite moment was when she could **give a lecture** to three hundred students and see them take notes.\n\nThen the guests who work in health spoke. A **GP** told the class that people usually see her first when they feel unwell, and she must **treat** minor illnesses and decide who needs a specialist. A **vet** talked about caring for farm animals and family pets. A surgeon explained how hard it is to **operate on** a patient for six hours without a break.\n\nThe last group worked for the public. A colonel from **the armed forces** said that many young people **join the army** to travel and learn discipline. A **soldier**, a **sailor** and a **police officer** shared funny and serious stories. A **firefighter**, representing **the emergency services**, finished with a short demonstration of his equipment. The students asked many questions, and several said they had changed their minds about their future.",
+   "summary_vi": "Trong ngày hướng nghiệp, nhiều khách mời kể về công việc của kế toán, luật sư, bác sĩ, quân nhân và lực lượng cứu hộ.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase with its definition.",
+     "items": [
+      {
+       "word": "control the financial situation of somebody/something",
+       "definition": "to manage the money matters of a person or company",
+       "explain": "Việc của kế toán: kiểm soát tình hình tài chính."
+      },
+      {
+       "word": "give a lecture",
+       "definition": "to give a formal talk to a group of students",
+       "explain": "Give a lecture = giảng bài."
+      },
+      {
+       "word": "represent somebody",
+       "definition": "to speak or act for someone, especially in a legal case",
+       "explain": "Represent = đại diện (pháp lý) cho ai."
+      },
+      {
+       "word": "treat somebody",
+       "definition": "to give medical care to a person or an animal",
+       "explain": "Treat = điều trị, chữa cho ai."
+      },
+      {
+       "word": "GP (general practitioner)",
+       "definition": "a family doctor who does not work in a hospital",
+       "explain": "GP = bác sĩ đa khoa/gia đình."
+      },
+      {
+       "word": "vet",
+       "definition": "a doctor who looks after animals",
+       "explain": "Vet = bác sĩ thú y."
+      },
+      {
+       "word": "operate on somebody",
+       "definition": "to cut open a body in order to repair or remove something",
+       "explain": "Operate on = phẫu thuật cho ai."
+      },
+      {
+       "word": "the armed forces",
+       "definition": "the army, navy and air force of a country",
+       "explain": "The armed forces = lực lượng vũ trang."
+      },
+      {
+       "word": "the emergency services",
+       "definition": "the police, fire brigade and ambulance",
+       "explain": "The emergency services = các dịch vụ khẩn cấp."
+      },
+      {
+       "word": "join the army",
+       "definition": "to become a member of the army",
+       "explain": "Join the army = nhập ngũ."
+      },
+      {
+       "word": "soldier",
+       "definition": "a person who serves in the army",
+       "explain": "Soldier = binh sĩ."
+      },
+      {
+       "word": "sailor",
+       "definition": "a person who works on a ship in the navy",
+       "explain": "Sailor = thủy thủ."
+      },
+      {
+       "word": "police officer",
+       "definition": "a member of the police force",
+       "explain": "Police officer = cảnh sát."
+      },
+      {
+       "word": "firefighter / fireman",
+       "definition": "a person whose job is to put out fires",
+       "explain": "Firefighter = lính cứu hỏa."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the box.",
+     "wordBank": [
+      "GP",
+      "vet",
+      "operate on",
+      "represent",
+      "join the army",
+      "firefighter",
+      "sailor",
+      "give a lecture"
+     ],
+     "items": [
+      {
+       "q": "My ____ gave me some medicine for my cough.",
+       "answer": "GP",
+       "explain": "Bác sĩ gia đình kê thuốc ho."
+      },
+      {
+       "q": "We took our sick dog to the ____ this morning.",
+       "answer": "vet",
+       "explain": "Chó bị ốm thì đưa đến bác sĩ thú y."
+      },
+      {
+       "q": "The surgeon will ____ him tomorrow.",
+       "answer": "operate on",
+       "explain": "Phẫu thuật cho bệnh nhân."
+      },
+      {
+       "q": "A good lawyer will ____ you fairly in court.",
+       "answer": "represent",
+       "explain": "Đại diện cho bạn trong phiên tòa."
+      },
+      {
+       "q": "Her brother decided to ____ after finishing school.",
+       "answer": "join the army",
+       "explain": "Nhập ngũ sau khi tốt nghiệp."
+      },
+      {
+       "q": "The ____ was trained to put out fires in tall buildings.",
+       "answer": "firefighter",
+       "explain": "Dập lửa là việc của lính cứu hỏa."
+      },
+      {
+       "q": "A ____ spends months at sea on a navy ship.",
+       "answer": "sailor",
+       "explain": "Làm trên tàu hải quân là thủy thủ."
+      },
+      {
+       "q": "The professor will ____ on climate change next Monday.",
+       "answer": "give a lecture",
+       "explain": "Giảng bài về một chủ đề."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer.",
+     "items": [
+      {
+       "q": "Who does the accountant work for?",
+       "options": [
+        "A large company",
+        "The police",
+        "A hospital",
+        "A school"
+       ],
+       "answer": 0,
+       "explain": "Cô kiểm soát tài chính của một công ty lớn."
+      },
+      {
+       "q": "What does a GP usually do first?",
+       "options": [
+        "Treat minor illnesses",
+        "Operate for six hours",
+        "Teach students",
+        "Fly planes"
+       ],
+       "answer": 0,
+       "explain": "GP điều trị bệnh nhẹ và quyết định ai cần chuyên khoa."
+      },
+      {
+       "q": "Why do many young people join the army, according to the colonel?",
+       "options": [
+        "To earn a lot of money",
+        "To travel and learn discipline",
+        "To meet doctors",
+        "To become lawyers"
+       ],
+       "answer": 1,
+       "explain": "Đại tá nói họ đi du lịch và học kỷ luật."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "The professor teaches three hundred students every day.",
+       "answer": "Not Given",
+       "explain": "Bài chỉ nói một lần giảng cho 300 sinh viên."
+      },
+      {
+       "q": "The vet only treats farm animals.",
+       "answer": "False",
+       "explain": "Bài nói vet chăm sóc cả vật nuôi trong nhà."
+      },
+      {
+       "q": "A firefighter showed his equipment.",
+       "answer": "True",
+       "explain": "Anh trình diễn thiết bị cuối buổi."
+      },
+      {
+       "q": "Mr Khan organised Careers Day.",
+       "answer": "True",
+       "explain": "Thầy Khan mời các khách mời."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
