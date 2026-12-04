@@ -1,0 +1,1565 @@
+{
+ "words": [
+  {
+   "word": "positive",
+   "ipa": "/ˈpɑː.zə.t̬ɪv/",
+   "pos": "Adj",
+   "meaning": "Tích cực"
+  },
+  {
+   "word": "negative",
+   "ipa": "/ˈneɡ.ə.t̬ɪv/",
+   "pos": "Adj",
+   "meaning": "Tiêu cực"
+  },
+  {
+   "word": "optimistic",
+   "ipa": "/ˌɑːp.təˈmɪs.t̬ɪk/",
+   "pos": "Adj",
+   "meaning": "Lạc quan"
+  },
+  {
+   "word": "pessimistic",
+   "ipa": "/ˌpes.əˈmɪs.t̬ɪk/",
+   "pos": "Adj",
+   "meaning": "Bi quan"
+  },
+  {
+   "word": "reliable",
+   "ipa": "/rɪˈlaɪ.ə.bəl/",
+   "pos": "Adj",
+   "meaning": "Đáng tin"
+  },
+  {
+   "word": "unreliable",
+   "ipa": "/ˌʌn.rɪˈlaɪə.bəl/",
+   "pos": "Adj",
+   "meaning": "Không đáng tin"
+  },
+  {
+   "word": "humorous",
+   "ipa": "/ˈhjuː.mə.rəs/",
+   "pos": "Adj",
+   "meaning": "Hài hước"
+  },
+  {
+   "word": "sense of humour",
+   "ipa": "",
+   "pos": "Noun",
+   "meaning": "Khiếu hài hước"
+  },
+  {
+   "word": "generous",
+   "ipa": "/ˈdʒen.ər.əs/",
+   "pos": "Adj",
+   "meaning": "Hào phóng"
+  },
+  {
+   "word": "Sometimes you’re up, sometimes you’re down.",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "Có lúc thăng, có lúc trầm"
+  },
+  {
+   "word": "We’re settled.",
+   "ipa": "/ˈset̬.əl/",
+   "pos": "Collocation",
+   "meaning": "Chúng ta đã thanh toán/xử lý xong (Sau khi trả tiền hoặc giải quyết việc)"
+  },
+  {
+   "word": "Don’t be afraid.",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "Đừng sợ (Trấn an người khác)"
+  },
+  {
+   "word": "Give me a break!",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "Thôi nào/tha cho tôi đi (Bày tỏ khó chịu hoặc không tin; rất khẩu ngữ)"
+  },
+  {
+   "word": "How much do I owe you?",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "Tôi nợ/trả bạn bao nhiêu? (Khi chia tiền hoặc thanh toán)"
+  },
+  {
+   "word": "How much will it be?",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "Hết bao nhiêu tiền? ( Hỏi giá dịch vụ/mua hàng)"
+  },
+  {
+   "word": "Reflect",
+   "ipa": "/rɪˈflekt/",
+   "pos": "Verb",
+   "meaning": "Phản ánh, thể hiện"
+  },
+  {
+   "word": "currency",
+   "ipa": "/ˈkɝː.ən.si/",
+   "pos": "Noun",
+   "meaning": "Tiền tệ"
+  },
+  {
+   "word": "good value for money",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "đáng tiền"
+  },
+  {
+   "word": "charge someone",
+   "ipa": "/tʃɑːrdʒ/",
+   "pos": "Collocation",
+   "meaning": "tính/thu tiền ai"
+  },
+  {
+   "word": "charge someone for st",
+   "ipa": "/tʃɑːrdʒ/",
+   "pos": "Collocation",
+   "meaning": "tính tiền ai cho cái gì"
+  },
+  {
+   "word": "hire",
+   "ipa": "/haɪr/",
+   "pos": "Verb",
+   "meaning": "Thuê (ngắn hạn)"
+  },
+  {
+   "word": "make sb do sth",
+   "ipa": "/meɪk ˌsʌm.bə.di duː ˌsʌm.θɪŋ/",
+   "pos": "Structure",
+   "meaning": "khiến ai làm gì"
+  },
+  {
+   "word": "stall",
+   "ipa": "/stɔːl/",
+   "pos": "Noun",
+   "meaning": "sạp/quầy hàng"
+  },
+  {
+   "word": "longer terms",
+   "ipa": "/ˈlɒŋ.ɡər tɜːmz/",
+   "pos": "Phrase N",
+   "meaning": "kỳ hạn dài hơn"
+  },
+  {
+   "word": "larger amounts",
+   "ipa": "/ˈlɑː.dʒər əˈmaʊnts/",
+   "pos": "Phrase N",
+   "meaning": "số tiền lớn hơn"
+  },
+  {
+   "word": "higher interest",
+   "ipa": "/ˈhaɪ.ər ˈɪn.trəst/",
+   "pos": "Phrase N",
+   "meaning": "tiền lãi/lãi suất cao hơn"
+  },
+  {
+   "word": "own a farm",
+   "ipa": "/əʊn ə fɑːm/",
+   "pos": "Collocation",
+   "meaning": "sở hữu một trang trại"
+  },
+  {
+   "word": "keep animals",
+   "ipa": "/kiːp ˈæn.ɪ.məlz/",
+   "pos": "Collocation",
+   "meaning": "nuôi động vật, gia súc"
+  },
+  {
+   "word": "grow crops",
+   "ipa": "/ɡrəʊ krɒps/",
+   "pos": "Collocation",
+   "meaning": "trồng cây nông nghiệp"
+  },
+  {
+   "word": "crop",
+   "ipa": "/krɒp/",
+   "pos": "Noun",
+   "meaning": "cây trồng nông nghiệp; vụ mùa"
+  },
+  {
+   "word": "farming",
+   "ipa": "/ˈfɑː.mɪŋ/",
+   "pos": "Noun",
+   "meaning": "nghề nông, việc làm nông"
+  },
+  {
+   "word": "be up at",
+   "ipa": "/bi ʌp ət /",
+   "pos": "Collocation",
+   "meaning": "đã thức dậy/ra khỏi giường lúc mấy giờ"
+  },
+  {
+   "word": "live in a village",
+   "ipa": "/lɪv ɪn ə ˈvɪl.ɪdʒ/",
+   "pos": "Collocation",
+   "meaning": "sống trong một ngôi làng"
+  },
+  {
+   "word": "brake (hard)",
+   "ipa": "/breɪk/",
+   "pos": "Verb",
+   "meaning": "phanh, thắng (xe)"
+  },
+  {
+   "word": "make progress",
+   "ipa": "/meɪk ˈprəʊɡres/",
+   "pos": "Phrase V",
+   "meaning": "tiến bộ"
+  },
+  {
+   "word": "join the police force",
+   "ipa": "/dʒɔɪn ðə pəˈliːs fɔːs/",
+   "pos": "Verb phrase",
+   "meaning": "gia nhập lực lượng cảnh sát"
+  },
+  {
+   "word": "work in something (sales / marketing / a bank)",
+   "ipa": "/wɜːk ɪn/",
+   "pos": "Verb phrase",
+   "meaning": "làm trong lĩnh vực / ngành nào"
+  },
+  {
+   "word": "work for something / somebody",
+   "ipa": "/wɜːk fɔː/",
+   "pos": "Verb phrase",
+   "meaning": "làm việc cho (công ty / người nào)"
+  },
+  {
+   "word": "do something for a living",
+   "ipa": "/duː … fɔːr ə ˈlɪvɪŋ/",
+   "pos": "Verb phrase",
+   "meaning": "làm nghề gì để kiếm sống"
+  },
+  {
+   "word": "advise somebody (on / about something)",
+   "ipa": "/ədˈvaɪz/",
+   "pos": "Verb",
+   "meaning": "tư vấn, khuyên ai (về điều gì)"
+  },
+  {
+   "word": "give somebody advice",
+   "ipa": "/ɡɪv … ədˈvaɪs/",
+   "pos": "Verb phrase",
+   "meaning": "cho ai lời khuyên (advice là danh từ không đếm được)"
+  },
+  {
+   "word": "consultant",
+   "ipa": "/kənˈsʌltənt/",
+   "pos": "Noun",
+   "meaning": "chuyên viên tư vấn"
+  },
+  {
+   "word": "set up something",
+   "ipa": "/set ʌp/",
+   "pos": "Phrasal verb",
+   "meaning": "thành lập, bắt đầu (công ty, doanh nghiệp)"
+  },
+  {
+   "word": "deal with something",
+   "ipa": "/diːl wɪð/",
+   "pos": "Phrasal verb",
+   "meaning": "giải quyết, xử lý (công việc, vấn đề)"
+  },
+  {
+   "word": "handle something",
+   "ipa": "/ˈhændl/",
+   "pos": "Verb",
+   "meaning": "xử lý, đảm nhiệm (≈ deal with)"
+  },
+  {
+   "word": "be responsible for something",
+   "ipa": "/bi rɪˈspɒnsəbl fɔː/",
+   "pos": "Adjective phrase",
+   "meaning": "chịu trách nhiệm về việc gì"
+  },
+  {
+   "word": "be in charge of something",
+   "ipa": "/bi ɪn tʃɑːdʒ əv/",
+   "pos": "Adjective phrase",
+   "meaning": "phụ trách, quản lý (≈ be responsible for)"
+  },
+  {
+   "word": "run something",
+   "ipa": "/rʌn/",
+   "pos": "Verb",
+   "meaning": "điều hành, quản lý (một nơi, doanh nghiệp)"
+  },
+  {
+   "word": "involve something / doing something",
+   "ipa": "/ɪnˈvɒlv/",
+   "pos": "Verb",
+   "meaning": "bao gồm, đòi hỏi (không dùng involve + to V)"
+  },
+  {
+   "word": "day-to-day",
+   "ipa": "/ˌdeɪ tə ˈdeɪ/",
+   "pos": "Adjective",
+   "meaning": "hằng ngày, thường nhật"
+  },
+  {
+   "word": "admin",
+   "ipa": "/ˈædmɪn/",
+   "pos": "Noun",
+   "meaning": "công việc hành chính, giấy tờ"
+  },
+  {
+   "word": "make a complaint (about something)",
+   "ipa": "/meɪk ə kəmˈpleɪnt/",
+   "pos": "Verb phrase",
+   "meaning": "khiếu nại (về điều gì)"
+  },
+  {
+   "word": "handle a complaint",
+   "ipa": "/ˈhændl ə kəmˈpleɪnt/",
+   "pos": "Verb phrase",
+   "meaning": "giải quyết khiếu nại"
+  },
+  {
+   "word": "be paid (monthly / weekly)",
+   "ipa": "/biː peɪd/",
+   "pos": "Verb phrase",
+   "meaning": "được trả lương (theo tháng/tuần)"
+  },
+  {
+   "word": "salary",
+   "ipa": "/ˈsæləri/",
+   "pos": "Noun",
+   "meaning": "lương (nhân viên văn phòng, chuyên môn; trả tháng vào tài khoản)"
+  },
+  {
+   "word": "wages",
+   "ipa": "/ˈweɪdʒɪz/",
+   "pos": "Noun (plural)",
+   "meaning": "tiền công (theo giờ/ngày/tuần, việc chân tay)"
+  },
+  {
+   "word": "income",
+   "ipa": "/ˈɪŋkʌm/",
+   "pos": "Noun",
+   "meaning": "thu nhập (tổng tiền nhận một năm)"
+  },
+  {
+   "word": "earn something",
+   "ipa": "/ɜːn/",
+   "pos": "Verb",
+   "meaning": "kiếm được (tiền)"
+  },
+  {
+   "word": "make money",
+   "ipa": "/meɪk ˈmʌni/",
+   "pos": "Verb phrase",
+   "meaning": "kiếm tiền (≈ earn)"
+  },
+  {
+   "word": "income tax",
+   "ipa": "/ˈɪŋkʌm tæks/",
+   "pos": "Noun",
+   "meaning": "thuế thu nhập"
+  },
+  {
+   "word": "fixed hours",
+   "ipa": "/fɪkst ˈaʊəz/",
+   "pos": "Noun phrase",
+   "meaning": "giờ làm cố định"
+  },
+  {
+   "word": "a nine-to-five job",
+   "ipa": "/ə ˌnaɪn tə ˈfaɪv dʒɒb/",
+   "pos": "Noun phrase",
+   "meaning": "công việc giờ hành chính"
+  },
+  {
+   "word": "do / work overtime",
+   "ipa": "/duː ˈəʊvətaɪm/",
+   "pos": "Verb phrase",
+   "meaning": "làm thêm giờ"
+  },
+  {
+   "word": "working conditions",
+   "ipa": "/ˈwɜːkɪŋ kənˈdɪʃənz/",
+   "pos": "Noun phrase",
+   "meaning": "điều kiện làm việc"
+  },
+  {
+   "word": "time off",
+   "ipa": "/taɪm ɒf/",
+   "pos": "Noun phrase",
+   "meaning": "thời gian nghỉ (không đi làm)"
+  },
+  {
+   "word": "minimum wage",
+   "ipa": "/ˌmɪnɪməm ˈweɪdʒ/",
+   "pos": "Noun phrase",
+   "meaning": "mức lương tối thiểu"
+  },
+  {
+   "word": "get a promotion",
+   "ipa": "/ɡet ə prəˈməʊʃn/",
+   "pos": "Verb phrase",
+   "meaning": "được thăng chức"
+  },
+  {
+   "word": "involve something",
+   "ipa": "/ɪnˈvɒlv/",
+   "pos": "Verb",
+   "meaning": "bao gồm, liên quan đến"
+  },
+  {
+   "word": "be involved in something",
+   "ipa": "/bi ɪnˈvɒlvd ɪn/",
+   "pos": "Verb phrase",
+   "meaning": "tham gia vào, liên quan đến"
+  },
+  {
+   "word": "This is especially the case for somebody / something.",
+   "ipa": "/ðɪs ɪz ɪˈspeʃəli ðə keɪs fə/",
+   "pos": "Sentence pattern",
+   "meaning": "Điều này đặc biệt đúng với ai / trường hợp nào"
+  },
+  {
+   "word": "be divided on something",
+   "ipa": "/bi dɪˈvaɪdɪd ɒn/",
+   "pos": "Verb phrase",
+   "meaning": "bị chia rẽ ý kiến về"
+  },
+  {
+   "word": "whether + clause",
+   "ipa": "/ˈweðə/",
+   "pos": "Conjunction",
+   "meaning": "liệu... hay không"
+  },
+  {
+   "word": "assess somebody / something",
+   "ipa": "/əˈses/",
+   "pos": "Verb",
+   "meaning": "đánh giá (năng lực, chất lượng)"
+  },
+  {
+   "word": "a complete assessment (of something)",
+   "ipa": "/ə kəmˈpliːt əˈsesmənt/",
+   "pos": "Noun phrase",
+   "meaning": "sự đánh giá đầy đủ, toàn diện"
+  },
+  {
+   "word": "be based on something",
+   "ipa": "/bi beɪst ɒn/",
+   "pos": "Verb phrase",
+   "meaning": "dựa trên"
+  },
+  {
+   "word": "reform something",
+   "ipa": "/rɪˈfɔːm/",
+   "pos": "Verb",
+   "meaning": "cải cách, cải tổ"
+  },
+  {
+   "word": "be good at doing something",
+   "ipa": "/bi ɡʊd æt/",
+   "pos": "Adjective phrase",
+   "meaning": "giỏi làm việc gì"
+  },
+  {
+   "word": "memorize facts",
+   "ipa": "/ˈmeməraɪz fækts/",
+   "pos": "Verb phrase",
+   "meaning": "học thuộc lòng các dữ kiện"
+  },
+  {
+   "word": "apply something to something",
+   "ipa": "/əˈplaɪ tuː/",
+   "pos": "Verb",
+   "meaning": "áp dụng vào"
+  },
+  {
+   "word": "achieve better results",
+   "ipa": "/əˈtʃiːv ˈbetə rɪˈzʌlts/",
+   "pos": "Verb phrase",
+   "meaning": "đạt kết quả tốt hơn"
+  },
+  {
+   "word": "a mix of something and something",
+   "ipa": "/ə mɪks əv/",
+   "pos": "Noun phrase",
+   "meaning": "sự kết hợp của... và..."
+  },
+  {
+   "word": "be capable of doing something",
+   "ipa": "/bi ˈkeɪpəbl əv/",
+   "pos": "Adjective phrase",
+   "meaning": "có khả năng làm gì"
+  },
+  {
+   "word": "a portfolio",
+   "ipa": "/pɔːtˈfəʊliəʊ/",
+   "pos": "Noun",
+   "meaning": "tập hồ sơ các bài đã làm (trong bài); danh mục đầu tư"
+  },
+  {
+   "word": "a collection of work",
+   "ipa": "/ə kəˈlekʃn əv wɜːk/",
+   "pos": "Noun phrase",
+   "meaning": "tập hợp các bài làm, sản phẩm đã hoàn thành"
+  },
+  {
+   "word": "interact with somebody",
+   "ipa": "/ˌɪntərˈækt wɪð/",
+   "pos": "Verb",
+   "meaning": "tương tác, giao tiếp với"
+  },
+  {
+   "word": "an alternative (to something)",
+   "ipa": "/ɔːlˈtɜːnətɪv/",
+   "pos": "Noun",
+   "meaning": "lựa chọn thay thế"
+  },
+  {
+   "word": "alternative educational institutions",
+   "ipa": "/ɔːlˈtɜːnətɪv ˌedjuˈkeɪʃənl ˌɪnstɪˈtjuːʃnz/",
+   "pos": "Noun phrase",
+   "meaning": "các cơ sở giáo dục phi truyền thống"
+  },
+  {
+   "word": "focus on something",
+   "ipa": "/ˈfəʊkəs ɒn/",
+   "pos": "Verb",
+   "meaning": "tập trung vào"
+  },
+  {
+   "word": "a certain subject",
+   "ipa": "/ə ˈsɜːtn ˈsʌbdʒɪkt/",
+   "pos": "Noun phrase",
+   "meaning": "một môn học / chủ đề nào đó"
+  },
+  {
+   "word": "learn by doing something",
+   "ipa": "/lɜːn baɪ/",
+   "pos": "Verb phrase",
+   "meaning": "học bằng cách làm"
+  },
+  {
+   "word": "a debate on something",
+   "ipa": "/ə dɪˈbeɪt ɒn/",
+   "pos": "Noun",
+   "meaning": "cuộc tranh luận về"
+  },
+  {
+   "word": "have yet to do something",
+   "ipa": "/hæv jet tuː/",
+   "pos": "Structure",
+   "meaning": "vẫn chưa làm gì (trang trọng)"
+  },
+  {
+   "word": "play an important part in something",
+   "ipa": "/pleɪ ən ɪmˈpɔːtnt pɑːt ɪn/",
+   "pos": "Verb phrase",
+   "meaning": "đóng vai trò quan trọng trong"
+  }
+ ],
+ "passages": [
+  {
+   "title": "Saturday at the Market",
+   "text": "Every Saturday, Lan takes her friends to the old market. Her brother Minh is **optimistic** and expects each day to go well, but their cousin Hoa is **pessimistic** and always imagines the worst. “**Sometimes you’re up, sometimes you’re down.**” Lan says. “A **positive** attitude helps, and a **negative** mood always passes.”\n\nMinh is **generous**, so he never lets anyone pay for their own drink. He is also **reliable** and arrives on time, unlike Hoa, who is **unreliable** and usually late. Still, Hoa is **humorous**. Her **sense of humour** shows in her silly stories, which **made us laugh** all morning, and her jokes **reflect** her cheerful nature.\n\nAt a **stall** selling scarves, the seller tried to **charge** Hoa double the normal price. “**Give me a break!**” she cried. Minh asked, “**How much will it be?**” The seller smiled and promised not to **charge us for** the wrapping. The scarf was **good value for money**, and Hoa paid in dong, the local **currency**. “**How much do I owe you?**” she asked. “**We’re settled.**” said Minh, waving his hand.\n\nLater, a small boy hid behind the stall. “**Don’t be afraid**,” Lan told him gently. Minh decided to **hire** a bike for the afternoon, and everyone cheered.",
+   "summary_vi": "Ba người bạn đi chợ, tính cách khác nhau và mặc cả mua khăn.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase with its definition.",
+     "items": [
+      {
+       "word": "positive",
+       "definition": "Seeing the good side of things",
+       "explain": "“positive” nghĩa là: Tích cực."
+      },
+      {
+       "word": "negative",
+       "definition": "Seeing only the bad side of things",
+       "explain": "“negative” nghĩa là: Tiêu cực."
+      },
+      {
+       "word": "optimistic",
+       "definition": "Expecting good things to happen",
+       "explain": "“optimistic” nghĩa là: Lạc quan."
+      },
+      {
+       "word": "pessimistic",
+       "definition": "Expecting bad things to happen",
+       "explain": "“pessimistic” nghĩa là: Bi quan."
+      },
+      {
+       "word": "reliable",
+       "definition": "Able to be trusted to do what is promised",
+       "explain": "“reliable” nghĩa là: Đáng tin."
+      },
+      {
+       "word": "unreliable",
+       "definition": "Not able to be trusted",
+       "explain": "“unreliable” nghĩa là: Không đáng tin."
+      },
+      {
+       "word": "humorous",
+       "definition": "Funny and amusing",
+       "explain": "“humorous” nghĩa là: Hài hước."
+      },
+      {
+       "word": "sense of humour",
+       "definition": "The ability to see and enjoy what is funny",
+       "explain": "“sense of humour” nghĩa là: Khiếu hài hước."
+      },
+      {
+       "word": "generous",
+       "definition": "Happy to give money or help freely",
+       "explain": "“generous” nghĩa là: Hào phóng."
+      },
+      {
+       "word": "Sometimes you’re up, sometimes you’re down.",
+       "definition": "Life has good times and bad times",
+       "explain": "“Sometimes you’re up, sometimes you’re down.” nghĩa là: Có lúc thăng, có lúc trầm."
+      },
+      {
+       "word": "We’re settled.",
+       "definition": "We have paid or sorted out what we owed",
+       "explain": "“We’re settled.” nghĩa là: Chúng ta đã thanh toán/xử lý xong (Sau khi trả tiền hoặc giải quyết việc)."
+      },
+      {
+       "word": "Don’t be afraid.",
+       "definition": "Said to calm someone who is scared",
+       "explain": "“Don’t be afraid.” nghĩa là: Đừng sợ (Trấn an người khác)."
+      },
+      {
+       "word": "Give me a break!",
+       "definition": "Said when you are annoyed by or do not believe someone",
+       "explain": "“Give me a break!” nghĩa là: Thôi nào/tha cho tôi đi (Bày tỏ khó chịu hoặc không tin; rất khẩu ngữ)."
+      },
+      {
+       "word": "How much do I owe you?",
+       "definition": "Asking the amount of money you must pay back to someone",
+       "explain": "“How much do I owe you?” nghĩa là: Tôi nợ/trả bạn bao nhiêu? (Khi chia tiền hoặc thanh toán)."
+      },
+      {
+       "word": "How much will it be?",
+       "definition": "Asking the price of a product or service",
+       "explain": "“How much will it be?” nghĩa là: Hết bao nhiêu tiền? ( Hỏi giá dịch vụ/mua hàng)."
+      },
+      {
+       "word": "Reflect",
+       "definition": "To show or be a sign of something",
+       "explain": "“Reflect” nghĩa là: Phản ánh, thể hiện."
+      },
+      {
+       "word": "currency",
+       "definition": "The system of money used in a country",
+       "explain": "“currency” nghĩa là: Tiền tệ."
+      },
+      {
+       "word": "good value for money",
+       "definition": "Worth the price you pay",
+       "explain": "“good value for money” nghĩa là: đáng tiền."
+      },
+      {
+       "word": "charge someone",
+       "definition": "To ask someone to pay an amount of money",
+       "explain": "“charge someone” nghĩa là: tính/thu tiền ai."
+      },
+      {
+       "word": "charge someone for st",
+       "definition": "To ask someone to pay money for a particular thing",
+       "explain": "“charge someone for st” nghĩa là: tính tiền ai cho cái gì."
+      },
+      {
+       "word": "hire",
+       "definition": "To pay to use something for a short time",
+       "explain": "“hire” nghĩa là: Thuê (ngắn hạn)."
+      },
+      {
+       "word": "make sb do sth",
+       "definition": "To force or cause someone to do something",
+       "explain": "“make sb do sth” nghĩa là: khiến ai làm gì."
+      },
+      {
+       "word": "stall",
+       "definition": "A small open table or booth where goods are sold",
+       "explain": "“stall” nghĩa là: sạp/quầy hàng."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the box.",
+     "wordBank": [
+      "generous",
+      "reliable",
+      "unreliable",
+      "currency",
+      "How much do I owe you?",
+      "optimistic",
+      "good value for money",
+      "hire"
+     ],
+     "items": [
+      {
+       "q": "My grandfather is so ____ that he gives money to every charity that asks.",
+       "answer": "generous",
+       "explain": "Hào phóng = sẵn lòng cho tiền, hợp với việc cho mọi tổ chức từ thiện."
+      },
+      {
+       "q": "You can trust Lan to keep a secret; she is very ____.",
+       "answer": "reliable",
+       "explain": "Đáng tin cậy: người luôn giữ lời hứa."
+      },
+      {
+       "q": "Don’t hire that plumber; he is ____ and often cancels at the last minute.",
+       "answer": "unreliable",
+       "explain": "Hay huỷ vào phút chót nghĩa là không đáng tin."
+      },
+      {
+       "q": "Tourists in Japan must change their money into the local ____, the yen.",
+       "answer": "currency",
+       "explain": "Yên là tiền tệ (currency) của Nhật."
+      },
+      {
+       "q": "At the end of lunch, Tom opened his wallet and asked, “____”",
+       "answer": "How much do I owe you?",
+       "explain": "Câu hỏi quen thuộc khi muốn biết phải trả bao nhiêu."
+      },
+      {
+       "q": "She is so ____ that she thinks every exam will be easy.",
+       "answer": "optimistic",
+       "explain": "Nghĩ mọi bài thi đều dễ là người lạc quan."
+      },
+      {
+       "q": "The hotel costs only 30 dollars a night with breakfast, which is ____.",
+       "answer": "good value for money",
+       "explain": "Rẻ mà tốt nghĩa là đáng tiền."
+      },
+      {
+       "q": "We can ____ a car at the airport for the weekend.",
+       "answer": "hire",
+       "explain": "Hire = thuê ngắn hạn."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer.",
+     "items": [
+      {
+       "q": "Who always imagines the worst?",
+       "options": [
+        "Lan",
+        "Minh",
+        "Hoa",
+        "The seller"
+       ],
+       "answer": 2,
+       "explain": "Bài viết nói Hoa là người bi quan, luôn tưởng tượng điều tệ nhất."
+      },
+      {
+       "q": "Why did Hoa say “Give me a break!”?",
+       "options": [
+        "She was tired",
+        "The seller wanted to charge her too much",
+        "She lost her money",
+        "The scarf was broken"
+       ],
+       "answer": 1,
+       "explain": "Người bán định tính giá gấp đôi nên Hoa phản ứng khó chịu."
+      },
+      {
+       "q": "What did Minh decide to do in the afternoon?",
+       "options": [
+        "Buy a scarf",
+        "Hire a bike",
+        "Go home",
+        "Pay the seller"
+       ],
+       "answer": 1,
+       "explain": "Cuối bài: Minh quyết định thuê một chiếc xe đạp."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "Lan and Minh are sister and brother.",
+       "answer": "True",
+       "explain": "Bài nói “her brother Minh”."
+      },
+      {
+       "q": "Hoa paid for the scarf in US dollars.",
+       "answer": "False",
+       "explain": "Hoa trả bằng đồng, tiền tệ địa phương."
+      },
+      {
+       "q": "Hoa bought two scarves.",
+       "answer": "Not Given",
+       "explain": "Bài không nói số lượng khăn."
+      },
+      {
+       "q": "Minh bought a bike for the afternoon.",
+       "answer": "False",
+       "explain": "Minh thuê (hire) xe, không mua."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "From Farm to Consultant",
+   "text": "Uncle Tam and his wife **own a farm** and **live in a village** two hours from the city. They **keep animals**, mainly pigs and chickens, and they **grow crops** such as rice and corn. Each **crop** needs daily care, so **farming** is hard work. Tam **is up at** five every morning, whatever the weather.\n\nMoney was tight for years. A friend advised Tam to put his savings in the bank, because banks pay **higher interest** on **longer terms** and **larger amounts**. He waited patiently and slowly began to **make progress**. One rainy night his truck slid on the road and he had to **brake hard**, but luckily nobody was hurt.\n\nPeople often ask what Tam’s children **do for a living**. His daughter Mai **joined the police force**, and his younger son Bao **works in** marketing. His eldest son Nam **works for** a big bank and later became a **consultant**. He **advises** small farms **on** how to sell their rice online, and he **gives his father advice** every weekend. Last year Nam helped to **set up** a cooperative for local farmers. The cooperative **deals with** the paperwork, **handles** the orders and **is responsible for** the money. Tam says he is proud of all three.",
+   "summary_vi": "Một gia đình nông dân và các con có nghề nghiệp khác nhau, trong đó người con cả làm cố vấn.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase with its definition.",
+     "items": [
+      {
+       "word": "longer terms",
+       "definition": "Periods of time for a loan or deposit that last longer",
+       "explain": "“longer terms” nghĩa là: kỳ hạn dài hơn."
+      },
+      {
+       "word": "larger amounts",
+       "definition": "Bigger sums of money",
+       "explain": "“larger amounts” nghĩa là: số tiền lớn hơn."
+      },
+      {
+       "word": "higher interest",
+       "definition": "A bigger percentage paid for money borrowed or saved",
+       "explain": "“higher interest” nghĩa là: tiền lãi/lãi suất cao hơn."
+      },
+      {
+       "word": "own a farm",
+       "definition": "To have a farm as your property",
+       "explain": "“own a farm” nghĩa là: sở hữu một trang trại."
+      },
+      {
+       "word": "keep animals",
+       "definition": "To look after cows, pigs, chickens, etc.",
+       "explain": "“keep animals” nghĩa là: nuôi động vật, gia súc."
+      },
+      {
+       "word": "grow crops",
+       "definition": "To plant and look after plants for food",
+       "explain": "“grow crops” nghĩa là: trồng cây nông nghiệp."
+      },
+      {
+       "word": "crop",
+       "definition": "A plant grown in large amounts for food, or the harvest from it",
+       "explain": "“crop” nghĩa là: cây trồng nông nghiệp; vụ mùa."
+      },
+      {
+       "word": "farming",
+       "definition": "The work of growing plants and keeping animals",
+       "explain": "“farming” nghĩa là: nghề nông, việc làm nông."
+      },
+      {
+       "word": "be up at",
+       "definition": "To be out of bed at a particular time",
+       "explain": "“be up at” nghĩa là: đã thức dậy/ra khỏi giường lúc mấy giờ."
+      },
+      {
+       "word": "live in a village",
+       "definition": "To have your home in a small rural community",
+       "explain": "“live in a village” nghĩa là: sống trong một ngôi làng."
+      },
+      {
+       "word": "brake (hard)",
+       "definition": "To press the brakes strongly to stop a vehicle",
+       "explain": "“brake (hard)” nghĩa là: phanh, thắng (xe)."
+      },
+      {
+       "word": "make progress",
+       "definition": "To improve or get nearer to a goal",
+       "explain": "“make progress” nghĩa là: tiến bộ."
+      },
+      {
+       "word": "join the police force",
+       "definition": "To become a police officer",
+       "explain": "“join the police force” nghĩa là: gia nhập lực lượng cảnh sát."
+      },
+      {
+       "word": "work in something (sales / marketing / a bank)",
+       "definition": "To have a job in a particular field",
+       "explain": "“work in something (sales / marketing / a bank)” nghĩa là: làm trong lĩnh vực / ngành nào."
+      },
+      {
+       "word": "work for something / somebody",
+       "definition": "To be employed by a particular company or person",
+       "explain": "“work for something / somebody” nghĩa là: làm việc cho (công ty / người nào)."
+      },
+      {
+       "word": "do something for a living",
+       "definition": "To have a particular job as the way you earn money",
+       "explain": "“do something for a living” nghĩa là: làm nghề gì để kiếm sống."
+      },
+      {
+       "word": "advise somebody (on / about something)",
+       "definition": "To tell someone what you think they should do",
+       "explain": "“advise somebody (on / about something)” nghĩa là: tư vấn, khuyên ai (về điều gì)."
+      },
+      {
+       "word": "give somebody advice",
+       "definition": "To tell someone what you think is best to do",
+       "explain": "“give somebody advice” nghĩa là: cho ai lời khuyên (advice là danh từ không đếm được)."
+      },
+      {
+       "word": "consultant",
+       "definition": "An expert who is paid to give professional advice",
+       "explain": "“consultant” nghĩa là: chuyên viên tư vấn."
+      },
+      {
+       "word": "set up something",
+       "definition": "To start a business or organisation",
+       "explain": "“set up something” nghĩa là: thành lập, bắt đầu (công ty, doanh nghiệp)."
+      },
+      {
+       "word": "deal with something",
+       "definition": "To take action to solve a problem or task",
+       "explain": "“deal with something” nghĩa là: giải quyết, xử lý (công việc, vấn đề)."
+      },
+      {
+       "word": "handle something",
+       "definition": "To manage or take care of a task",
+       "explain": "“handle something” nghĩa là: xử lý, đảm nhiệm (≈ deal with)."
+      },
+      {
+       "word": "be responsible for something",
+       "definition": "To have the duty of looking after something",
+       "explain": "“be responsible for something” nghĩa là: chịu trách nhiệm về việc gì."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the box.",
+     "wordBank": [
+      "crop",
+      "Farming",
+      "consultant",
+      "set up",
+      "handles",
+      "higher interest",
+      "brake hard",
+      "joined the police force"
+     ],
+     "items": [
+      {
+       "q": "Rice is the main ____ in the Mekong Delta.",
+       "answer": "crop",
+       "explain": "Crop = cây trồng nông nghiệp."
+      },
+      {
+       "q": "____ is difficult work because bad weather can ruin a whole season.",
+       "answer": "Farming",
+       "explain": "Farming = nghề nông."
+      },
+      {
+       "q": "My uncle is a ____; companies pay him to give advice on marketing.",
+       "answer": "consultant",
+       "explain": "Người được trả tiền để tư vấn là chuyên viên tư vấn."
+      },
+      {
+       "q": "Ngoc wants to ____ a small café next year.",
+       "answer": "set up",
+       "explain": "Set up = thành lập, mở (doanh nghiệp)."
+      },
+      {
+       "q": "The manager ____ customer emails every morning before the meeting.",
+       "answer": "handles",
+       "explain": "Handle = xử lý, đảm nhiệm."
+      },
+      {
+       "q": "Banks usually give ____ if you save for longer.",
+       "answer": "higher interest",
+       "explain": "Gửi lâu hơn thì lãi suất cao hơn."
+      },
+      {
+       "q": "Please ____ when you see a child run into the road.",
+       "answer": "brake hard",
+       "explain": "Brake hard = phanh gấp."
+      },
+      {
+       "q": "Her dream was to become a detective, so she ____ after university.",
+       "answer": "joined the police force",
+       "explain": "Vào làm công an = join the police force."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer.",
+     "items": [
+      {
+       "q": "Why did Tam save money in the bank?",
+       "options": [
+        "Banks pay higher interest on longer terms",
+        "He wanted to buy a car",
+        "He had no farm",
+        "A police officer told him"
+       ],
+       "answer": 0,
+       "explain": "Bạn khuyên anh gửi vì lãi cao hơn với kỳ hạn dài và số tiền lớn."
+      },
+      {
+       "q": "What does Nam do for his father?",
+       "options": [
+        "Feeds the animals",
+        "Gives him advice every weekend",
+        "Drives his truck",
+        "Sells rice"
+       ],
+       "answer": 1,
+       "explain": "Nam “gives his father advice every weekend”."
+      },
+      {
+       "q": "What happened on the rainy night?",
+       "options": [
+        "The farm flooded",
+        "Tam lost his job",
+        "His truck slid and he braked hard",
+        "Nobody was hurt by a storm"
+       ],
+       "answer": 2,
+       "explain": "Xe trượt và Tam phải phanh gấp, may mà không ai bị thương."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "Tam and his wife live in the city.",
+       "answer": "False",
+       "explain": "Họ sống trong một ngôi làng cách thành phố hai tiếng."
+      },
+      {
+       "q": "Mai joined the police force.",
+       "answer": "True",
+       "explain": "Bài nói Mai gia nhập lực lượng cảnh sát."
+      },
+      {
+       "q": "Tam keeps cows on his farm.",
+       "answer": "Not Given",
+       "explain": "Bài chỉ nói chủ yếu lợn và gà, không đề cập bò."
+      },
+      {
+       "q": "Bao works for a big bank.",
+       "answer": "False",
+       "explain": "Bao làm trong ngành marketing; Nam mới làm cho ngân hàng."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Two Jobs, Two Lives",
+   "text": "Linh **is in charge of** a small travel office in Hanoi, and she **runs** it with a team of five. Her job **involves meeting** clients, and the **day-to-day** work also includes a lot of **admin**, such as booking hotels and filing documents. Planning one trip **involves** dozens of small details. When a tourist wants to **make a complaint**, Linh listens carefully, because she must **handle a complaint** politely and quickly.\n\nLinh **is paid monthly**, and her **salary** goes straight into her bank account. Hers is **a nine-to-five job**, so she goes home on time. Her brother Duc works in a factory and gets weekly **wages**. He also has **fixed hours**, but he often **works overtime** to **earn** a little more. His total **income** is lower than hers, and it is so close to the **minimum wage** that he pays very little **income tax**. Duc complains about the hot **working conditions**, and he rarely gets **time off**.\n\nBoth of them want to **make money** for their parents. Linh hopes to **get a promotion** next year, partly because she is already **involved in** the plan to open a second office.",
+   "summary_vi": "Linh quản lý văn phòng du lịch còn Đức làm ở nhà máy; hai công việc khác nhau về lương và điều kiện.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase with its definition.",
+     "items": [
+      {
+       "word": "be in charge of something",
+       "definition": "To have control over and manage something",
+       "explain": "“be in charge of something” nghĩa là: phụ trách, quản lý (≈ be responsible for)."
+      },
+      {
+       "word": "run something",
+       "definition": "To manage a business or place",
+       "explain": "“run something” nghĩa là: điều hành, quản lý (một nơi, doanh nghiệp)."
+      },
+      {
+       "word": "involve something / doing something",
+       "definition": "To include something as a necessary part",
+       "explain": "“involve something / doing something” nghĩa là: bao gồm, đòi hỏi (không dùng involve + to V)."
+      },
+      {
+       "word": "day-to-day",
+       "definition": "Happening as part of normal daily life",
+       "explain": "“day-to-day” nghĩa là: hằng ngày, thường nhật."
+      },
+      {
+       "word": "admin",
+       "definition": "Office work such as writing letters and filing",
+       "explain": "“admin” nghĩa là: công việc hành chính, giấy tờ."
+      },
+      {
+       "word": "make a complaint (about something)",
+       "definition": "To formally say you are unhappy about something",
+       "explain": "“make a complaint (about something)” nghĩa là: khiếu nại (về điều gì)."
+      },
+      {
+       "word": "handle a complaint",
+       "definition": "To deal with a customer's formal complaint",
+       "explain": "“handle a complaint” nghĩa là: giải quyết khiếu nại."
+      },
+      {
+       "word": "be paid (monthly / weekly)",
+       "definition": "To receive a salary every month or week",
+       "explain": "“be paid (monthly / weekly)” nghĩa là: được trả lương (theo tháng/tuần)."
+      },
+      {
+       "word": "salary",
+       "definition": "A fixed regular payment to professional workers, usually monthly",
+       "explain": "“salary” nghĩa là: lương (nhân viên văn phòng, chuyên môn; trả tháng vào tài khoản)."
+      },
+      {
+       "word": "wages",
+       "definition": "Money paid for work, usually by the hour, day or week",
+       "explain": "“wages” nghĩa là: tiền công (theo giờ/ngày/tuần, việc chân tay)."
+      },
+      {
+       "word": "income",
+       "definition": "The total money a person receives over a period",
+       "explain": "“income” nghĩa là: thu nhập (tổng tiền nhận một năm)."
+      },
+      {
+       "word": "earn something",
+       "definition": "To receive money for work",
+       "explain": "“earn something” nghĩa là: kiếm được (tiền)."
+      },
+      {
+       "word": "make money",
+       "definition": "To get money by working or trading",
+       "explain": "“make money” nghĩa là: kiếm tiền (≈ earn)."
+      },
+      {
+       "word": "income tax",
+       "definition": "A government charge on the money people earn",
+       "explain": "“income tax” nghĩa là: thuế thu nhập."
+      },
+      {
+       "word": "fixed hours",
+       "definition": "Working times that do not change",
+       "explain": "“fixed hours” nghĩa là: giờ làm cố định."
+      },
+      {
+       "word": "a nine-to-five job",
+       "definition": "A job with regular office hours",
+       "explain": "“a nine-to-five job” nghĩa là: công việc giờ hành chính."
+      },
+      {
+       "word": "do / work overtime",
+       "definition": "To work more hours than normal",
+       "explain": "“do / work overtime” nghĩa là: làm thêm giờ."
+      },
+      {
+       "word": "working conditions",
+       "definition": "The physical environment and rules at work",
+       "explain": "“working conditions” nghĩa là: điều kiện làm việc."
+      },
+      {
+       "word": "time off",
+       "definition": "A period away from work",
+       "explain": "“time off” nghĩa là: thời gian nghỉ (không đi làm)."
+      },
+      {
+       "word": "minimum wage",
+       "definition": "The lowest hourly pay allowed by law",
+       "explain": "“minimum wage” nghĩa là: mức lương tối thiểu."
+      },
+      {
+       "word": "get a promotion",
+       "definition": "To be moved to a higher position at work",
+       "explain": "“get a promotion” nghĩa là: được thăng chức."
+      },
+      {
+       "word": "involve something",
+       "definition": "To have something as a necessary part",
+       "explain": "“involve something” nghĩa là: bao gồm, liên quan đến."
+      },
+      {
+       "word": "be involved in something",
+       "definition": "To take part in something",
+       "explain": "“be involved in something” nghĩa là: tham gia vào, liên quan đến."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the box.",
+     "wordBank": [
+      "a nine-to-five job",
+      "minimum wage",
+      "salary",
+      "wages",
+      "work overtime",
+      "income tax",
+      "get a promotion",
+      "working conditions"
+     ],
+     "items": [
+      {
+       "q": "My father has ____: he starts at nine and leaves at five.",
+       "answer": "a nine-to-five job",
+       "explain": "Giờ cố định 9–5 là công việc giờ hành chính."
+      },
+      {
+       "q": "In many countries, employers must pay at least the ____.",
+       "answer": "minimum wage",
+       "explain": "Mức lương tối thiểu theo luật."
+      },
+      {
+       "q": "Office staff receive a monthly ____ in their bank account.",
+       "answer": "salary",
+       "explain": "Salary = lương tháng của nhân viên văn phòng."
+      },
+      {
+       "q": "Builders usually get weekly ____, not a salary.",
+       "answer": "wages",
+       "explain": "Wages = tiền công theo tuần cho lao động chân tay."
+      },
+      {
+       "q": "He had to ____ last night because the deadline was today.",
+       "answer": "work overtime",
+       "explain": "Làm thêm giờ để kịp hạn chót."
+      },
+      {
+       "q": "You will pay ____ on everything you earn above 10,000 dollars.",
+       "answer": "income tax",
+       "explain": "Thuế đánh trên thu nhập là income tax."
+      },
+      {
+       "q": "After five years with the company, she hoped to ____.",
+       "answer": "get a promotion",
+       "explain": "Làm lâu năm thì mong được thăng chức."
+      },
+      {
+       "q": "The nurses asked for better ____ and shorter shifts.",
+       "answer": "working conditions",
+       "explain": "Điều kiện làm việc gồm ca làm và môi trường."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer.",
+     "items": [
+      {
+       "q": "What does Linh do?",
+       "options": [
+        "She works in a factory",
+        "She runs a travel office",
+        "She is a teacher",
+        "She is a tourist"
+       ],
+       "answer": 1,
+       "explain": "Linh phụ trách và điều hành một văn phòng du lịch."
+      },
+      {
+       "q": "Why does Duc pay very little income tax?",
+       "options": [
+        "He has no job",
+        "His pay is close to the minimum wage",
+        "He works at home",
+        "He earns more than Linh"
+       ],
+       "answer": 1,
+       "explain": "Lương của Duc gần mức tối thiểu nên thuế rất thấp."
+      },
+      {
+       "q": "What does Linh hope for next year?",
+       "options": [
+        "More time off",
+        "A promotion",
+        "A factory job",
+        "A higher tax"
+       ],
+       "answer": 1,
+       "explain": "Cuối bài: Linh hy vọng được thăng chức."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "Linh’s office is in Hanoi.",
+       "answer": "True",
+       "explain": "Bài nói văn phòng du lịch ở Hà Nội."
+      },
+      {
+       "q": "Duc is paid monthly.",
+       "answer": "False",
+       "explain": "Duc nhận tiền công hàng tuần."
+      },
+      {
+       "q": "Linh’s income is higher than Duc’s.",
+       "answer": "True",
+       "explain": "Thu nhập của Duc thấp hơn của Linh."
+      },
+      {
+       "q": "Duc has a university degree.",
+       "answer": "Not Given",
+       "explain": "Bài không nói về bằng cấp của Duc."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How Should We Test Students?",
+   "text": "There is a long **debate on** how schools should test students. Most traditional exams **are based on** the ability to **memorize facts**, so students who **are good at** remembering dates and formulas do well. Critics ask **whether** one test can ever give **a complete assessment** of a young person. They argue that teachers cannot **assess** creativity with a multiple-choice paper. **This is especially the case for** art students, whose talent is hard to measure. Teachers **are divided on** the question: some want to **reform** the whole system, while others fear change.\n\nOne **alternative** is the **portfolio**, **a collection of work** that students build over a year. Some **alternative educational institutions** go further. These schools **focus on** real projects, and students may spend a month on **a certain subject**, such as water or energy. Pupils **learn by doing**, **interact with** experts and **apply** theory **to** real problems. Their timetable is **a mix of** group work **and** individual research, and supporters say it helps students **achieve better results** because they **are capable of** much more than a test shows. However, researchers **have yet to** prove that these schools really work better. Whatever the model, teachers **play an important part in** a child’s success.",
+   "summary_vi": "Bài viết về cuộc tranh luận về thi cử và các trường học thay thế như hồ sơ năng lực.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase with its definition.",
+     "items": [
+      {
+       "word": "This is especially the case for somebody / something.",
+       "definition": "Used to say the same point is even more true for one group",
+       "explain": "“This is especially the case for somebody / something.” nghĩa là: Điều này đặc biệt đúng với ai / trường hợp nào."
+      },
+      {
+       "word": "be divided on something",
+       "definition": "To disagree among yourselves about something",
+       "explain": "“be divided on something” nghĩa là: bị chia rẽ ý kiến về."
+      },
+      {
+       "word": "whether + clause",
+       "definition": "Used to introduce a choice between two possibilities",
+       "explain": "“whether + clause” nghĩa là: liệu... hay không."
+      },
+      {
+       "word": "assess somebody / something",
+       "definition": "To judge the quality or ability of someone",
+       "explain": "“assess somebody / something” nghĩa là: đánh giá (năng lực, chất lượng)."
+      },
+      {
+       "word": "a complete assessment (of something)",
+       "definition": "A thorough judgement covering every part",
+       "explain": "“a complete assessment (of something)” nghĩa là: sự đánh giá đầy đủ, toàn diện."
+      },
+      {
+       "word": "be based on something",
+       "definition": "To use something as the starting point or foundation",
+       "explain": "“be based on something” nghĩa là: dựa trên."
+      },
+      {
+       "word": "reform something",
+       "definition": "To change a system in order to improve it",
+       "explain": "“reform something” nghĩa là: cải cách, cải tổ."
+      },
+      {
+       "word": "be good at doing something",
+       "definition": "To do something well",
+       "explain": "“be good at doing something” nghĩa là: giỏi làm việc gì."
+      },
+      {
+       "word": "memorize facts",
+       "definition": "To learn information so you can repeat it exactly",
+       "explain": "“memorize facts” nghĩa là: học thuộc lòng các dữ kiện."
+      },
+      {
+       "word": "apply something to something",
+       "definition": "To use an idea or skill in a new situation",
+       "explain": "“apply something to something” nghĩa là: áp dụng vào."
+      },
+      {
+       "word": "achieve better results",
+       "definition": "To get improved marks or outcomes",
+       "explain": "“achieve better results” nghĩa là: đạt kết quả tốt hơn."
+      },
+      {
+       "word": "a mix of something and something",
+       "definition": "A combination of two different things",
+       "explain": "“a mix of something and something” nghĩa là: sự kết hợp của... và...."
+      },
+      {
+       "word": "be capable of doing something",
+       "definition": "Having the ability to do something",
+       "explain": "“be capable of doing something” nghĩa là: có khả năng làm gì."
+      },
+      {
+       "word": "a portfolio",
+       "definition": "A collection of a student's or artist's work, or a set of investments",
+       "explain": "“a portfolio” nghĩa là: tập hồ sơ các bài đã làm (trong bài); danh mục đầu tư."
+      },
+      {
+       "word": "a collection of work",
+       "definition": "A group of pieces of work gathered together",
+       "explain": "“a collection of work” nghĩa là: tập hợp các bài làm, sản phẩm đã hoàn thành."
+      },
+      {
+       "word": "interact with somebody",
+       "definition": "To communicate or work together with someone",
+       "explain": "“interact with somebody” nghĩa là: tương tác, giao tiếp với."
+      },
+      {
+       "word": "an alternative (to something)",
+       "definition": "A different choice you can pick instead",
+       "explain": "“an alternative (to something)” nghĩa là: lựa chọn thay thế."
+      },
+      {
+       "word": "alternative educational institutions",
+       "definition": "Schools that are different from traditional state schools",
+       "explain": "“alternative educational institutions” nghĩa là: các cơ sở giáo dục phi truyền thống."
+      },
+      {
+       "word": "focus on something",
+       "definition": "To concentrate attention on one thing",
+       "explain": "“focus on something” nghĩa là: tập trung vào."
+      },
+      {
+       "word": "a certain subject",
+       "definition": "A particular school topic",
+       "explain": "“a certain subject” nghĩa là: một môn học / chủ đề nào đó."
+      },
+      {
+       "word": "learn by doing something",
+       "definition": "To learn through practical experience",
+       "explain": "“learn by doing something” nghĩa là: học bằng cách làm."
+      },
+      {
+       "word": "a debate on something",
+       "definition": "A formal discussion in which people give opposing views",
+       "explain": "“a debate on something” nghĩa là: cuộc tranh luận về."
+      },
+      {
+       "word": "have yet to do something",
+       "definition": "Not to have done something up to now",
+       "explain": "“have yet to do something” nghĩa là: vẫn chưa làm gì (trang trọng)."
+      },
+      {
+       "word": "play an important part in something",
+       "definition": "To have a big effect on something",
+       "explain": "“play an important part in something” nghĩa là: đóng vai trò quan trọng trong."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the box.",
+     "wordBank": [
+      "divided on",
+      "portfolio",
+      "reform",
+      "assess",
+      "learn by doing",
+      "based on",
+      "a mix of",
+      "alternative"
+     ],
+     "items": [
+      {
+       "q": "Voters are ____ the new law.",
+       "answer": "divided on",
+       "explain": "Be divided on = chia rẽ ý kiến về điều gì."
+      },
+      {
+       "q": "Artists show a ____ of their paintings when they apply to art school.",
+       "answer": "portfolio",
+       "explain": "Portfolio = tập hồ sơ tác phẩm."
+      },
+      {
+       "q": "The government plans to ____ the tax system next year.",
+       "answer": "reform",
+       "explain": "Reform = cải cách."
+      },
+      {
+       "q": "Teachers ____ students’ essays carefully before giving marks.",
+       "answer": "assess",
+       "explain": "Assess = đánh giá chất lượng bài làm."
+      },
+      {
+       "q": "Many chefs believe in ____, not just reading recipes.",
+       "answer": "learn by doing",
+       "explain": "Học bằng cách thực hành."
+      },
+      {
+       "q": "The report was ____ careful research.",
+       "answer": "based on",
+       "explain": "Be based on = dựa trên."
+      },
+      {
+       "q": "The festival is ____ music and dance.",
+       "answer": "a mix of",
+       "explain": "A mix of A and B = sự kết hợp."
+      },
+      {
+       "q": "Cycling is a cheaper ____ to taking the bus.",
+       "answer": "alternative",
+       "explain": "Alternative = lựa chọn thay thế."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer.",
+     "items": [
+      {
+       "q": "What are most traditional exams based on?",
+       "options": [
+        "Group work",
+        "Memorizing facts",
+        "Portfolios",
+        "Sports"
+       ],
+       "answer": 1,
+       "explain": "Bài viết nói kỳ thi truyền thống dựa trên khả năng học thuộc dữ kiện."
+      },
+      {
+       "q": "What is a portfolio, according to the text?",
+       "options": [
+        "A kind of exam",
+        "A collection of work built over a year",
+        "A school building",
+        "A debate"
+       ],
+       "answer": 1,
+       "explain": "Portfolio là tập hợp bài làm của học sinh trong một năm."
+      },
+      {
+       "q": "What have researchers yet to do?",
+       "options": [
+        "Visit schools",
+        "Prove alternative schools work better",
+        "Write exams",
+        "Test teachers"
+       ],
+       "answer": 1,
+       "explain": "Họ chưa chứng minh được các trường này thực sự hiệu quả hơn."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "All experts agree on how to test students.",
+       "answer": "False",
+       "explain": "Các giáo viên và chuyên gia bị chia rẽ ý kiến."
+      },
+      {
+       "q": "Students build a portfolio over a year.",
+       "answer": "True",
+       "explain": "Bài nói rõ portfolio được xây dựng trong một năm."
+      },
+      {
+       "q": "Alternative schools are free for everyone.",
+       "answer": "Not Given",
+       "explain": "Bài không nhắc đến học phí."
+      },
+      {
+       "q": "Teachers play an important part in a child’s success.",
+       "answer": "True",
+       "explain": "Câu cuối bài khẳng định điều này."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
