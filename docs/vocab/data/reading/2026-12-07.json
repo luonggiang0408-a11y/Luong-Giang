@@ -1,0 +1,1224 @@
+{
+ "words": [
+  {
+   "word": "energetic = be full of energy",
+   "ipa": "/ˌen.ɚˈdʒet̬.ɪk/",
+   "pos": "Adj",
+   "meaning": "tràn đầy năng lượng, năng động, đầy sức sống"
+  },
+  {
+   "word": "energy",
+   "ipa": "/ˈen.ɚ.dʒi/",
+   "pos": "Noun",
+   "meaning": "năng lượng"
+  },
+  {
+   "word": "anger",
+   "ipa": "/ˈæŋ.ɡɚ/",
+   "pos": "Noun",
+   "meaning": "sự tức giận, cơn giận."
+  },
+  {
+   "word": "angry",
+   "ipa": "/ˈæŋ.ɡri/",
+   "pos": "Adj",
+   "meaning": "tức giận"
+  },
+  {
+   "word": "angrily",
+   "ipa": "/ˈæŋ.ɡrəl.i/",
+   "pos": "Adv",
+   "meaning": "một cách tức giận"
+  },
+  {
+   "word": "maternal love",
+   "ipa": "/məˈtɝː.nəl/",
+   "pos": "Pharse V",
+   "meaning": "tình mẹ/ tình mẫu tử"
+  },
+  {
+   "word": "maternal",
+   "ipa": "/məˈtɝː.nəl/",
+   "pos": "Adj",
+   "meaning": "thuộc về mẹ"
+  },
+  {
+   "word": "maternal grandmother",
+   "ipa": "",
+   "pos": "Noun",
+   "meaning": "bà ngoại"
+  },
+  {
+   "word": "maternal grandparents",
+   "ipa": "",
+   "pos": "Noun",
+   "meaning": "ông bà ngoại"
+  },
+  {
+   "word": "paternal",
+   "ipa": "/pəˈtɝː.nəl/",
+   "pos": "Adj",
+   "meaning": "thuộc về bố"
+  },
+  {
+   "word": "paternal grandmother",
+   "ipa": "",
+   "pos": "Noun",
+   "meaning": "bà nội"
+  },
+  {
+   "word": "paternal grandparents",
+   "ipa": "",
+   "pos": "Noun",
+   "meaning": "ông bà nội"
+  },
+  {
+   "word": "be associated with",
+   "ipa": "/əˈsəʊ.si.eɪt/",
+   "pos": "Collocation",
+   "meaning": "có liên quan đến"
+  },
+  {
+   "word": "assurance",
+   "ipa": "/əˈʃʊərəns/",
+   "pos": "Noun",
+   "meaning": "Sự đảm bảo, sự cam đoan, lời cam đoan"
+  },
+  {
+   "word": "assure",
+   "ipa": "/əˈʃɔːr/",
+   "pos": "Verb",
+   "meaning": "Cam đoan"
+  },
+  {
+   "word": "assuredly",
+   "ipa": "/əˈʃɔː.rɪd.li/",
+   "pos": "Adv",
+   "meaning": "Một cách chắc chắn"
+  },
+  {
+   "word": "insurance",
+   "ipa": "/ɪnˈʃɔː.rəns",
+   "pos": "Noun",
+   "meaning": "Bảo hiểm - Dùng cho những việc NẾU xảy ra thì mới được đền bù"
+  },
+  {
+   "word": "go wrong",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "Bất ổn, trục trặc"
+  },
+  {
+   "word": "on my own",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "tự một mình = by myself"
+  },
+  {
+   "word": "get on with st",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "tiếp tục làm việc đó / bắt tay vào làm đi (đừng trì hoãn nữa)"
+  },
+  {
+   "word": "linger",
+   "ipa": "/ˈlɪŋgər/",
+   "pos": "Verb",
+   "meaning": "nán lại, ở lại lâu hơn dự kiến hoặc kéo dài, vẫn còn dai dẳng."
+  },
+  {
+   "word": "Rectum",
+   "ipa": "/ˈrek.təm/",
+   "pos": "Noun",
+   "meaning": "Trực tràng"
+  },
+  {
+   "word": "duvet",
+   "ipa": "/duːˈveɪ/",
+   "pos": "",
+   "meaning": "chăn bông/chăn dày"
+  },
+  {
+   "word": "asparagus",
+   "ipa": "/əˈsper.ə.ɡəs/",
+   "pos": "Noun",
+   "meaning": "Măng tây"
+  },
+  {
+   "word": "something wrong with sth",
+   "ipa": "/ˌsʌm.θɪŋ rɑːŋ wɪð ˌsʌm.θɪŋ/",
+   "pos": "Structure",
+   "meaning": "có vấn đề gì đó với cái gì"
+  },
+  {
+   "word": "clam",
+   "ipa": "/klæm/",
+   "pos": "Noun",
+   "meaning": "nghêu/ngao"
+  },
+  {
+   "word": "pay interest on sth",
+   "ipa": "/peɪ ˈɪn.trəst ɒn/",
+   "pos": "Collocation",
+   "meaning": "trả lãi cho khoản tiền nào đó"
+  },
+  {
+   "word": "larger amounts of money",
+   "ipa": "/ˈlɑː.dʒər əˈmaʊnts/",
+   "pos": "Phrase N",
+   "meaning": "số tiền lớn hơn"
+  },
+  {
+   "word": "in the right spot",
+   "ipa": "/ɪn ðə raɪt spɒt/",
+   "pos": "Collocation",
+   "meaning": "ở đúng vị trí"
+  },
+  {
+   "word": "parking space",
+   "ipa": "/ˈkɑː pɑːk/",
+   "pos": "Phrase N",
+   "meaning": "chỗ đỗ xe"
+  },
+  {
+   "word": "come up with st",
+   "ipa": "",
+   "pos": "Phrase V",
+   "meaning": "nảy ra ý tưởng"
+  },
+  {
+   "word": "be khoảng cách + away",
+   "ipa": "/əˈweɪ/",
+   "pos": "Phrase",
+   "meaning": "cách đó bao xa"
+  },
+  {
+   "word": "hopeless",
+   "ipa": "/ˈhəʊp.ləs/",
+   "pos": "Adj",
+   "meaning": "rất tệ, không hiệu quả; vô vọng"
+  },
+  {
+   "word": "you don't get many...",
+   "ipa": "/ju dəʊnt ɡet ˈmen.i/",
+   "pos": "Collocation",
+   "meaning": "không có/không tìm thấy nhiều..."
+  },
+  {
+   "word": "valley",
+   "ipa": "/ˈvæl.i/",
+   "pos": "Noun",
+   "meaning": "thung lũng"
+  },
+  {
+   "word": "field",
+   "ipa": "/fiːld/",
+   "pos": "Noun",
+   "meaning": "cánh đồng"
+  },
+  {
+   "word": "farmhouse",
+   "ipa": "/ˈfɑːm.haʊs/",
+   "pos": "Noun",
+   "meaning": "nhà ở trong trang trại"
+  },
+  {
+   "word": "fence",
+   "ipa": "/fens/",
+   "pos": "Noun",
+   "meaning": "hàng rào"
+  },
+  {
+   "word": "send somebody to school",
+   "ipa": "/send/",
+   "pos": "Verb phrase",
+   "meaning": "cho ai đi học (ở trường nào)"
+  },
+  {
+   "word": "leave school",
+   "ipa": "/liːv skuːl/",
+   "pos": "Verb phrase",
+   "meaning": "nghỉ học, rời trường"
+  },
+  {
+   "word": "go on to something",
+   "ipa": "/ɡəʊ ɒn tuː/",
+   "pos": "Phrasal verb",
+   "meaning": "học tiếp lên (đại học…)"
+  },
+  {
+   "word": "further education",
+   "ipa": "/ˌfɜːðər ˌedjuˈkeɪʃn/",
+   "pos": "Noun",
+   "meaning": "giáo dục tiếp tục (học nghề, cao đẳng sau phổ thông)"
+  },
+  {
+   "word": "make yourself understood",
+   "ipa": "/meɪk jɔːˈself ˌʌndəˈstʊd/",
+   "pos": "Collocation",
+   "meaning": "diễn đạt để người khác hiểu mình"
+  },
+  {
+   "word": "hard work",
+   "ipa": "/hɑːd wɜːk/",
+   "pos": "Noun phrase",
+   "meaning": "việc đòi hỏi nhiều nỗ lực"
+  },
+  {
+   "word": "short-term memory",
+   "ipa": "/ˌʃɔːt tɜːm ˈmem.ər.i/",
+   "pos": "Noun phrase",
+   "meaning": "Trí nhớ ngắn hạn; khả năng lưu giữ một lượng nhỏ thông tin trong thời gian ngắn"
+  },
+  {
+   "word": "long-term memory",
+   "ipa": "/ˌlɒŋ tɜːm ˈmem.ər.i/",
+   "pos": "Noun phrase",
+   "meaning": "Trí nhớ dài hạn; nơi lưu giữ kiến thức và trải nghiệm trong thời gian dài"
+  },
+  {
+   "word": "material",
+   "ipa": "/məˈtɪə.ri.əl/",
+   "pos": "Noun (uncountable, trong nghĩa này)",
+   "meaning": "Tài liệu học tập; nội dung hoặc kiến thức cần học"
+  },
+  {
+   "word": "academic year",
+   "ipa": "/ˌæk.əˈdem.ɪk ˈjɪə/",
+   "pos": "Phrase N",
+   "meaning": "Năm học"
+  },
+  {
+   "word": "get good grades (in something)",
+   "ipa": "/ɡet ɡʊd ɡreɪdz/",
+   "pos": "Verb phrase",
+   "meaning": "đạt điểm tốt (ở môn gì)"
+  },
+  {
+   "word": "last (+ thời gian)",
+   "ipa": "/lɑːst/",
+   "pos": "Verb",
+   "meaning": "kéo dài (bao lâu)"
+  },
+  {
+   "word": "write an essay (about something)",
+   "ipa": "/raɪt ən ˈeseɪ/",
+   "pos": "Verb phrase",
+   "meaning": "viết tiểu luận"
+  },
+  {
+   "word": "work in the library",
+   "ipa": "/wɜːk ɪn ðə ˈlaɪbrəri/",
+   "pos": "Verb phrase",
+   "meaning": "làm việc / học ở thư viện"
+  },
+  {
+   "word": "work in a laboratory (lab)",
+   "ipa": "/wɜːk ɪn ə ləˈbɒrətri/",
+   "pos": "Verb phrase",
+   "meaning": "làm việc trong phòng thí nghiệm"
+  },
+  {
+   "word": "Professor",
+   "ipa": "/prəˈfesə/",
+   "pos": "Noun",
+   "meaning": "giáo sư (chức danh cao nhất)"
+  },
+  {
+   "word": "arts subjects",
+   "ipa": "/ɑːts ˈsʌbdʒɪkts/",
+   "pos": "Noun",
+   "meaning": "các môn khối nghệ thuật / xã hội"
+  },
+  {
+   "word": "a science degree",
+   "ipa": "/ə ˈsaɪəns dɪˈɡriː/",
+   "pos": "Noun",
+   "meaning": "bằng khoa học tự nhiên"
+  },
+  {
+   "word": "(un)successful",
+   "ipa": "/(ʌn)səkˈsesfl/",
+   "pos": "Adjective",
+   "meaning": "(không) thành công"
+  },
+  {
+   "word": "GP (general practitioner)",
+   "ipa": "/ˌdʒiː ˈpiː/",
+   "pos": "Noun",
+   "meaning": "bác sĩ đa khoa/bác sĩ gia đình (không làm ở bệnh viện)"
+  },
+  {
+   "word": "the armed forces",
+   "ipa": "/ði ɑːmd ˈfɔːsɪz/",
+   "pos": "Noun phrase",
+   "meaning": "lực lượng vũ trang (army, navy, air force)"
+  },
+  {
+   "word": "time off",
+   "ipa": "/taɪm ɒf/",
+   "pos": "Noun phrase",
+   "meaning": "thời gian nghỉ (không đi làm)"
+  },
+  {
+   "word": "take time off",
+   "ipa": "",
+   "pos": "Verb",
+   "meaning": "Nghỉ làm/nghỉ học"
+  },
+  {
+   "word": "take a day off",
+   "ipa": "",
+   "pos": "Verb",
+   "meaning": "Nghỉ một ngày"
+  }
+ ],
+ "passages": [
+  {
+   "title": "A Summer with Both Grandparents",
+   "text": "Every summer I spend two weeks with my grandparents, and I look forward to it for months. My **maternal grandparents** live in a small village, while my **paternal grandparents** run a shop in town. I love both sides of the family, but the two weeks could not be more different.\n\nMy **maternal grandmother** is **energetic**. She gets up at five, feeds the chickens and still has enough **energy** left to dance in the evening. I always feel her **maternal love** when she cooks my favourite soup without being asked. On my **maternal** side, everyone is warm, loud and generous with hugs.\n\nThe **paternal** side of the family is much quieter. My **paternal grandmother** reads for hours, and my **paternal grandparents** rarely raise their voices. Last year, however, my cousin broke an old vase, and my grandfather's **anger** surprised everyone. He stayed **angry** for the whole afternoon and spoke **angrily** about carelessness, then fell silent.\n\nThat evening I went for a walk **on my own**. At first I felt **hopeless**, because I did not know how to make things right. The smell of rain after the storm seemed to **linger** in the garden, and I slowly realised that my grandfather was not really upset about the vase. He simply missed my grandmother's old stories. So I went back, sat beside him, and asked him to tell me one. He smiled for the first time that day, and we talked until the stars came out over the quiet garden.",
+   "summary_vi": "Một cô/cậu bé kể về hai tuần hè bên ông bà nội và ông bà ngoại, với hai không khí gia đình rất khác nhau.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase with its English definition.",
+     "items": [
+      {
+       "word": "energetic = be full of energy",
+       "definition": "full of life and activity",
+       "explain": "Energetic nghĩa là tràn đầy năng lượng, luôn hoạt động."
+      },
+      {
+       "word": "energy",
+       "definition": "the power and strength to be active",
+       "explain": "Energy là sức lực để làm việc, vận động."
+      },
+      {
+       "word": "anger",
+       "definition": "a strong feeling of being very annoyed",
+       "explain": "Anger là danh từ chỉ cơn giận."
+      },
+      {
+       "word": "angry",
+       "definition": "feeling strong displeasure toward someone",
+       "explain": "Angry là tính từ chỉ trạng thái tức giận."
+      },
+      {
+       "word": "angrily",
+       "definition": "in a way that shows you are annoyed",
+       "explain": "Angrily là trạng từ, mô tả cách nói/làm một cách giận dữ."
+      },
+      {
+       "word": "maternal love",
+       "definition": "the deep affection a mother feels for her child",
+       "explain": "Maternal love là tình mẫu tử."
+      },
+      {
+       "word": "maternal",
+       "definition": "relating to a mother",
+       "explain": "Maternal nghĩa là thuộc về mẹ."
+      },
+      {
+       "word": "maternal grandmother",
+       "definition": "your mother's mother",
+       "explain": "Bà ngoại là mẹ của mẹ."
+      },
+      {
+       "word": "maternal grandparents",
+       "definition": "your mother's parents",
+       "explain": "Ông bà ngoại là bố mẹ của mẹ."
+      },
+      {
+       "word": "paternal",
+       "definition": "relating to a father",
+       "explain": "Paternal nghĩa là thuộc về bố."
+      },
+      {
+       "word": "paternal grandmother",
+       "definition": "your father's mother",
+       "explain": "Bà nội là mẹ của bố."
+      },
+      {
+       "word": "paternal grandparents",
+       "definition": "your father's parents",
+       "explain": "Ông bà nội là bố mẹ của bố."
+      },
+      {
+       "word": "linger",
+       "definition": "to stay for longer than expected",
+       "explain": "Linger là nán lại, kéo dài hơn dự kiến."
+      },
+      {
+       "word": "on my own",
+       "definition": "without anyone else with me",
+       "explain": "On my own = một mình."
+      },
+      {
+       "word": "hopeless",
+       "definition": "having no hope; very bad at something",
+       "explain": "Hopeless là vô vọng hoặc rất tệ."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the word bank.",
+     "wordBank": [
+      "maternal love",
+      "energetic",
+      "hopeless",
+      "angrily",
+      "paternal grandmother",
+      "linger",
+      "anger",
+      "on my own"
+     ],
+     "items": [
+      {
+       "q": "The old photos on the wall made me feel the warmth of ____ every time I looked at them.",
+       "answer": "maternal love",
+       "explain": "Tình cảm của mẹ dành cho con là maternal love."
+      },
+      {
+       "q": "My brother is so ____ that he runs to school every morning and still plays football after lessons.",
+       "answer": "energetic",
+       "explain": "Người luôn hoạt động nhiều thì energetic."
+      },
+      {
+       "q": "I spent a whole hour trying to fix the printer, but it was ____, so I called a technician.",
+       "answer": "hopeless",
+       "explain": "Máy hỏng không sửa nổi là hopeless."
+      },
+      {
+       "q": "When the referee made a wrong decision, the coach shouted ____ at him.",
+       "answer": "angrily",
+       "explain": "Cần trạng từ chỉ cách nói giận dữ: angrily."
+      },
+      {
+       "q": "Her ____ is my father's mother, and she always sends us sweets from the north.",
+       "answer": "paternal grandmother",
+       "explain": "Mẹ của bố là paternal grandmother."
+      },
+      {
+       "q": "The smell of coffee seemed to ____ in the kitchen long after everyone left.",
+       "answer": "linger",
+       "explain": "Mùi hương nán lại lâu là linger."
+      },
+      {
+       "q": "He is not a violent man, but his ____ at the unfair result was easy to see.",
+       "answer": "anger",
+       "explain": "Sau his cần danh từ: anger."
+      },
+      {
+       "q": "I enjoy travelling ____ because I can choose my own schedule.",
+       "answer": "on my own",
+       "explain": "Đi một mình là on my own."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer.",
+     "items": [
+      {
+       "q": "Why is the writer's grandfather really upset?",
+       "options": [
+        "He is angry about the broken vase.",
+        "He misses his wife's stories.",
+        "He dislikes the cousin.",
+        "He is tired after work."
+       ],
+       "answer": 1,
+       "explain": "Cuối bài: ông chỉ nhớ những câu chuyện của bà, không thật sự giận vì chiếc bình."
+      },
+      {
+       "q": "How does the writer describe the maternal side of the family?",
+       "options": [
+        "Quiet and serious",
+        "Warm, loud and generous",
+        "Strict and formal",
+        "Busy and distant"
+       ],
+       "answer": 1,
+       "explain": "Bài viết: everyone is warm, loud and generous with hugs."
+      },
+      {
+       "q": "What does the writer do at the end?",
+       "options": [
+        "Leaves the house",
+        "Argues with the cousin",
+        "Sits beside the grandfather and asks for a story",
+        "Buys a new vase"
+       ],
+       "answer": 2,
+       "explain": "Người viết quay lại ngồi cạnh ông và xin ông kể chuyện."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "The writer's maternal grandparents live in a village.",
+       "answer": "True",
+       "explain": "Đoạn 1 nói ông bà ngoại sống ở một ngôi làng nhỏ."
+      },
+      {
+       "q": "The paternal grandparents often shout at the children.",
+       "answer": "False",
+       "explain": "Họ rarely raise their voices - hiếm khi to tiếng."
+      },
+      {
+       "q": "The cousin was punished for breaking the vase.",
+       "answer": "Not Given",
+       "explain": "Bài không nói người em họ bị phạt."
+      },
+      {
+       "q": "The writer went for a walk with the cousin.",
+       "answer": "False",
+       "explain": "Người viết đi dạo on my own - một mình."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "My Brother's First Car",
+   "text": "My brother Nam finally decided to buy his first car. Many young people want a car, because owning one **is associated with** freedom and success. However, buying a car is also stressful, and a lot of things can **go wrong**.\n\nHe could not afford to pay everything at once, so he asked the bank for a loan. Normally people who borrow **larger amounts of money** must **pay interest on** the loan every month. The bank manager gave him an **assurance** that the rate would not change for two years. \"I **assure** you, the conditions are fair,\" she said, and she smiled **assuredly**.\n\nNext came the search. A shop only ten minutes' drive **away** had a small blue hatchback. Nam was excited, but I noticed there was **something wrong with** the left door; it would not close properly. The seller offered a discount, and Nam laughed. \"**You don't get many** offers like this,\" he told me, though I was not sure.\n\nIn the end, he walked away and found a better one. He also had to buy **insurance** in case of an accident. After the paperwork, we had to **get on with** the practical problems. Our street is crowded, and finding a **parking space** was difficult. Finally, we **came up with** a clever idea: he rents a place behind the bakery. The car sits **in the right spot**, safe and close to home, and Nam is proud.",
+   "summary_vi": "Một người anh trai mua chiếc xe đầu tiên và gặp những vấn đề về vay vốn, bảo hiểm và chỗ đậu xe.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase with its English definition.",
+     "items": [
+      {
+       "word": "be associated with",
+       "definition": "to be connected with something in people's minds",
+       "explain": "Be associated with = có liên quan đến."
+      },
+      {
+       "word": "assurance",
+       "definition": "a promise that something will be true or will happen",
+       "explain": "Assurance là lời cam đoan."
+      },
+      {
+       "word": "assure",
+       "definition": "to tell someone confidently that something is true",
+       "explain": "Assure là động từ: cam đoan."
+      },
+      {
+       "word": "assuredly",
+       "definition": "in a confident and certain way",
+       "explain": "Assuredly là trạng từ: một cách chắc chắn."
+      },
+      {
+       "word": "insurance",
+       "definition": "an arrangement where you pay money so you are paid if something bad happens",
+       "explain": "Insurance là bảo hiểm - đền bù nếu sự cố xảy ra."
+      },
+      {
+       "word": "go wrong",
+       "definition": "to stop working properly or to fail",
+       "explain": "Go wrong = trục trặc, hỏng việc."
+      },
+      {
+       "word": "get on with st",
+       "definition": "to continue doing something, especially work",
+       "explain": "Get on with st = tiếp tục/bắt tay làm việc."
+      },
+      {
+       "word": "pay interest on sth",
+       "definition": "to pay extra money to a lender for borrowed money",
+       "explain": "Pay interest on sth = trả lãi."
+      },
+      {
+       "word": "larger amounts of money",
+       "definition": "bigger sums of cash",
+       "explain": "Larger amounts of money = số tiền lớn hơn."
+      },
+      {
+       "word": "in the right spot",
+       "definition": "in the correct place",
+       "explain": "In the right spot = ở đúng vị trí."
+      },
+      {
+       "word": "parking space",
+       "definition": "an area where a vehicle can be left",
+       "explain": "Parking space = chỗ đỗ xe."
+      },
+      {
+       "word": "come up with st",
+       "definition": "to think of an idea or plan",
+       "explain": "Come up with st = nảy ra ý tưởng."
+      },
+      {
+       "word": "be khoảng cách + away",
+       "definition": "to be a stated distance from a place",
+       "explain": "Cấu trúc be + distance + away = cách bao xa."
+      },
+      {
+       "word": "you don't get many...",
+       "definition": "such things are rare",
+       "explain": "You don't get many... = hiếm có nhiều ..."
+      },
+      {
+       "word": "something wrong with sth",
+       "definition": "a problem with a thing",
+       "explain": "Something wrong with sth = có vấn đề với vật gì."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the word bank.",
+     "wordBank": [
+      "assurance",
+      "assure",
+      "pay interest on",
+      "assuredly",
+      "get on with",
+      "away",
+      "insurance",
+      "parking space"
+     ],
+     "items": [
+      {
+       "q": "The company gave us an ____ that the delivery would arrive before Friday.",
+       "answer": "assurance",
+       "explain": "Lời cam đoan là assurance."
+      },
+      {
+       "q": "Please ____ me that the documents are safe before I sign them.",
+       "answer": "assure",
+       "explain": "Sau please cần động từ nguyên mẫu: assure."
+      },
+      {
+       "q": "If you take out a loan, you will have to ____ it every month.",
+       "answer": "pay interest on",
+       "explain": "Vay tiền thì phải pay interest on khoản vay."
+      },
+      {
+       "q": "She nodded ____ and said she would finish the report on time.",
+       "answer": "assuredly",
+       "explain": "Cần trạng từ: assuredly."
+      },
+      {
+       "q": "Do not worry about the schedule; we will ____ the work and finish by noon.",
+       "answer": "get on with",
+       "explain": "Get on with = bắt tay vào việc."
+      },
+      {
+       "q": "The hotel is two kilometres ____ from the beach.",
+       "answer": "away",
+       "explain": "Cấu trúc be + distance + away."
+      },
+      {
+       "q": "A good ____ covers the cost if your phone is stolen.",
+       "answer": "insurance",
+       "explain": "Chi phí đền bù khi mất đồ = insurance."
+      },
+      {
+       "q": "It is hard to find a ____ near the city centre on weekends.",
+       "answer": "parking space",
+       "explain": "Chỗ đỗ xe là parking space."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer.",
+     "items": [
+      {
+       "q": "Why did Nam walk away from the first car?",
+       "options": [
+        "It was too expensive.",
+        "There was a problem with the door.",
+        "The seller was rude.",
+        "The bank refused his loan."
+       ],
+       "answer": 1,
+       "explain": "Nam nhận ra something wrong with cái cửa trái."
+      },
+      {
+       "q": "What did the bank manager promise?",
+       "options": [
+        "The rate would not change for two years.",
+        "He would get a free car.",
+        "The loan was interest-free.",
+        "He would receive insurance for free."
+       ],
+       "answer": 0,
+       "explain": "Cô ấy đảm bảo lãi suất không đổi trong hai năm."
+      },
+      {
+       "q": "How did they solve the parking problem?",
+       "options": [
+        "They sold the car.",
+        "They parked in the street.",
+        "They rented a place behind the bakery.",
+        "They asked the neighbours."
+       ],
+       "answer": 2,
+       "explain": "Họ nảy ra ý tưởng thuê chỗ sau tiệm bánh."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "Nam paid for the car in cash.",
+       "answer": "False",
+       "explain": "Anh ta không đủ tiền nên vay ngân hàng."
+      },
+      {
+       "q": "The blue hatchback was ten minutes' drive away.",
+       "answer": "True",
+       "explain": "Cửa hàng chỉ cách mười phút lái xe."
+      },
+      {
+       "q": "Nam bought the blue hatchback.",
+       "answer": "False",
+       "explain": "Anh bỏ đi và tìm chiếc tốt hơn."
+      },
+      {
+       "q": "The writer's brother is older than the writer.",
+       "answer": "Not Given",
+       "explain": "Bài không nói rõ tuổi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "From the Army to the Farm",
+   "text": "After fifteen years in **the armed forces**, Tom decided he wanted a quieter life. He bought an old **farmhouse** in a green **valley**, with a wooden **fence** around a small **field**. The house was cold, but he bought a thick **duvet** and soon felt at home.\n\nHe soon learned that farming is **hard work**. He grew **asparagus** in the field and, on trips to the coast, he gathered **clam** shells to cook with garlic. For months he never managed to **take time off**, because the crops needed him every day. His neighbours were worried and told him to **take a day off** and rest.\n\nTom ignored them until one morning he felt a sharp pain and could hardly stand. His neighbour drove him to see a **GP**. The doctor asked about his diet and mentioned that problems of the **rectum** are common when people eat badly and work too hard. She explained that the illness was not serious, but she told him he needed some **time off**.\n\nTom listened this time, because he knew the doctor was right. He spent a week in bed under the **duvet**, drinking soup and reading old books. When he returned to the **field**, he felt stronger. Now, every Sunday, he **takes a day off**, walks along the **fence** with his dog and enjoys the view of the **valley**. He often tells visitors that a peaceful life is the best reward after so many years of discipline and noise.",
+   "summary_vi": "Một cựu quân nhân chuyển về sống ở nông trại, làm việc quá sức rồi phải đi khám bác sĩ và học cách nghỉ ngơi.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase with its English definition.",
+     "items": [
+      {
+       "word": "Rectum",
+       "definition": "the final part of the large intestine",
+       "explain": "Rectum là trực tràng."
+      },
+      {
+       "word": "duvet",
+       "definition": "a thick soft cover for a bed",
+       "explain": "Duvet là chăn bông."
+      },
+      {
+       "word": "asparagus",
+       "definition": "a green vegetable with thin stems",
+       "explain": "Asparagus là măng tây."
+      },
+      {
+       "word": "clam",
+       "definition": "a shellfish that lives in sand and can be eaten",
+       "explain": "Clam là nghêu/ngao."
+      },
+      {
+       "word": "valley",
+       "definition": "a low area of land between hills",
+       "explain": "Valley là thung lũng."
+      },
+      {
+       "word": "field",
+       "definition": "an area of land used for crops or animals",
+       "explain": "Field là cánh đồng."
+      },
+      {
+       "word": "farmhouse",
+       "definition": "the main house on a farm",
+       "explain": "Farmhouse là nhà trong trang trại."
+      },
+      {
+       "word": "fence",
+       "definition": "a barrier around an area made of wood or wire",
+       "explain": "Fence là hàng rào."
+      },
+      {
+       "word": "GP (general practitioner)",
+       "definition": "a doctor who treats common illnesses and works in the community",
+       "explain": "GP là bác sĩ đa khoa."
+      },
+      {
+       "word": "the armed forces",
+       "definition": "a country's army, navy and air force",
+       "explain": "The armed forces là lực lượng vũ trang."
+      },
+      {
+       "word": "time off",
+       "definition": "a period when you are away from work",
+       "explain": "Time off là thời gian nghỉ làm."
+      },
+      {
+       "word": "take time off",
+       "definition": "to stop working for a period",
+       "explain": "Take time off = nghỉ làm."
+      },
+      {
+       "word": "take a day off",
+       "definition": "to not work for one day",
+       "explain": "Take a day off = nghỉ một ngày."
+      },
+      {
+       "word": "hard work",
+       "definition": "something that needs a lot of effort",
+       "explain": "Hard work là việc đòi hỏi nhiều nỗ lực."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the word bank.",
+     "wordBank": [
+      "duvet",
+      "asparagus",
+      "fence",
+      "take a day off",
+      "the armed forces",
+      "GP",
+      "valley",
+      "hard work"
+     ],
+     "items": [
+      {
+       "q": "During the winter, I always sleep under a warm ____.",
+       "answer": "duvet",
+       "explain": "Chăn bông trên giường là duvet."
+      },
+      {
+       "q": "We had grilled ____ with butter and lemon for dinner.",
+       "answer": "asparagus",
+       "explain": "Món rau xanh thân mảnh là asparagus."
+      },
+      {
+       "q": "The cow escaped because someone left a hole in the ____.",
+       "answer": "fence",
+       "explain": "Hàng rào là fence."
+      },
+      {
+       "q": "You look exhausted. You should ____ and relax at home tomorrow.",
+       "answer": "take a day off",
+       "explain": "Nghỉ một ngày = take a day off."
+      },
+      {
+       "q": "After school, he joined ____ because he wanted to serve his country.",
+       "answer": "the armed forces",
+       "explain": "Gia nhập lực lượng vũ trang = the armed forces."
+      },
+      {
+       "q": "She went to the ____ because she had a fever and a cough.",
+       "answer": "GP",
+       "explain": "Bệnh thông thường đi khám GP."
+      },
+      {
+       "q": "The cottage stands in a beautiful ____ surrounded by mountains.",
+       "answer": "valley",
+       "explain": "Khu vực giữa núi là valley."
+      },
+      {
+       "q": "Renovating the old house was ____, but it was worth it.",
+       "answer": "hard work",
+       "explain": "Việc cần nhiều nỗ lực là hard work."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer.",
+     "items": [
+      {
+       "q": "Why did the neighbours worry about Tom?",
+       "options": [
+        "He never took time off.",
+        "He was too lazy.",
+        "He lost his dog.",
+        "He sold the farm."
+       ],
+       "answer": 0,
+       "explain": "Họ lo vì Tom không bao giờ nghỉ ngơi."
+      },
+      {
+       "q": "What did the doctor tell Tom?",
+       "options": [
+        "The illness was serious.",
+        "He should sell the field.",
+        "He needed some time off.",
+        "He should join the army."
+       ],
+       "answer": 2,
+       "explain": "Bác sĩ nói bệnh không nặng nhưng cần nghỉ ngơi."
+      },
+      {
+       "q": "What does Tom do every Sunday now?",
+       "options": [
+        "Gathers clams",
+        "Takes a day off and walks along the fence",
+        "Visits the GP",
+        "Plants asparagus"
+       ],
+       "answer": 1,
+       "explain": "Cuối bài: mỗi Chủ nhật anh nghỉ một ngày và đi dọc hàng rào."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "Tom worked in the armed forces for fifteen years.",
+       "answer": "True",
+       "explain": "Bài nói rõ fifteen years in the armed forces."
+      },
+      {
+       "q": "The farmhouse was warm when Tom bought it.",
+       "answer": "False",
+       "explain": "Ngôi nhà lạnh."
+      },
+      {
+       "q": "Tom's doctor was a man.",
+       "answer": "False",
+       "explain": "Bài dùng 'she' cho bác sĩ."
+      },
+      {
+       "q": "Tom has a wife and children.",
+       "answer": "Not Given",
+       "explain": "Bài không nhắc đến gia đình."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "My Sister's Road to University",
+   "text": "My parents did not have much money, but they worked hard to **send** my sister Lan **to school**. At sixteen, many of her friends chose to **leave school** and look for jobs, but Lan wanted to **go on to** university. First, she took a course in **further education** to improve her English, because she knew she had to **make herself understood** in lectures and seminars.\n\nShe soon discovered that learning at university is different. Her **short-term memory** could only hold a few facts at a time, so she reviewed the **material** every evening until it moved into her **long-term memory**. At the start of the **academic year**, she set a goal to **get good grades** in every subject. Each lecture **lasted** two hours, and each week she had to **write an essay** about a different topic.\n\nShe tried different places to study. Her friends who chose **arts subjects** often liked to **work in the library**, where it was quiet and the shelves were full of books. Lan, however, preferred to **work in a laboratory**, because she was studying for **a science degree** and enjoyed experiments. One **Professor** noticed her enthusiasm and invited her to join a research project.\n\nIt was not always easy. Her first experiment was **unsuccessful**, and she nearly gave up. But she tried again, found her mistake, and the second attempt was **successful**. Today she says that patience mattered more than talent, and she hopes to teach young students one day.",
+   "summary_vi": "Câu chuyện về cô chị gái học lên đại học, vượt qua khó khăn học tập và theo ngành khoa học.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase with its English definition.",
+     "items": [
+      {
+       "word": "send somebody to school",
+       "definition": "to let a child attend a school",
+       "explain": "Send somebody to school = cho ai đi học."
+      },
+      {
+       "word": "leave school",
+       "definition": "to stop attending school",
+       "explain": "Leave school = nghỉ học, rời trường."
+      },
+      {
+       "word": "go on to something",
+       "definition": "to continue to a higher level of study",
+       "explain": "Go on to something = học tiếp lên."
+      },
+      {
+       "word": "further education",
+       "definition": "study after school such as college or training courses",
+       "explain": "Further education = giáo dục tiếp tục sau phổ thông."
+      },
+      {
+       "word": "make yourself understood",
+       "definition": "to express your ideas so others understand",
+       "explain": "Make yourself understood = diễn đạt cho người khác hiểu."
+      },
+      {
+       "word": "short-term memory",
+       "definition": "the ability to keep a little information for a short time",
+       "explain": "Short-term memory = trí nhớ ngắn hạn."
+      },
+      {
+       "word": "long-term memory",
+       "definition": "the part of memory that stores knowledge for a long time",
+       "explain": "Long-term memory = trí nhớ dài hạn."
+      },
+      {
+       "word": "material",
+       "definition": "information or content you need to study",
+       "explain": "Material = tài liệu học tập."
+      },
+      {
+       "word": "academic year",
+       "definition": "the period of the year when students attend school or university",
+       "explain": "Academic year = năm học."
+      },
+      {
+       "word": "get good grades (in something)",
+       "definition": "to receive high marks in a subject",
+       "explain": "Get good grades = đạt điểm tốt."
+      },
+      {
+       "word": "last (+ thời gian)",
+       "definition": "to continue for a period of time",
+       "explain": "Last + thời gian = kéo dài bao lâu."
+      },
+      {
+       "word": "write an essay (about something)",
+       "definition": "to compose a piece of writing on a topic",
+       "explain": "Write an essay = viết tiểu luận."
+      },
+      {
+       "word": "work in the library",
+       "definition": "to study or do tasks among books",
+       "explain": "Work in the library = làm việc/học ở thư viện."
+      },
+      {
+       "word": "work in a laboratory (lab)",
+       "definition": "to do experiments in a science room",
+       "explain": "Work in a lab = làm việc trong phòng thí nghiệm."
+      },
+      {
+       "word": "Professor",
+       "definition": "a university teacher of the highest rank",
+       "explain": "Professor = giáo sư."
+      },
+      {
+       "word": "arts subjects",
+       "definition": "courses such as history, literature or languages",
+       "explain": "Arts subjects = các môn khối nghệ thuật/xã hội."
+      },
+      {
+       "word": "a science degree",
+       "definition": "a university qualification in natural science",
+       "explain": "A science degree = bằng khoa học tự nhiên."
+      },
+      {
+       "word": "(un)successful",
+       "definition": "achieving or not achieving the planned result",
+       "explain": "(Un)successful = (không) thành công."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the word bank.",
+     "wordBank": [
+      "leave school",
+      "go on to",
+      "make yourself understood",
+      "lasted",
+      "write an essay about",
+      "short-term memory",
+      "academic year",
+      "Professor"
+     ],
+     "items": [
+      {
+       "q": "Many students ____ and start working to earn money for their families.",
+       "answer": "leave school",
+       "explain": "Rời trường sớm là leave school."
+      },
+      {
+       "q": "After finishing high school, he hopes to ____ a famous university.",
+       "answer": "go on to",
+       "explain": "Học tiếp lên = go on to."
+      },
+      {
+       "q": "Pronunciation is important if you want to ____ when you travel abroad.",
+       "answer": "make yourself understood",
+       "explain": "Diễn đạt để người khác hiểu = make yourself understood."
+      },
+      {
+       "q": "The film was so long that it ____ almost three hours.",
+       "answer": "lasted",
+       "explain": "Kéo dài bao lâu = last (quá khứ: lasted)."
+      },
+      {
+       "q": "Our history teacher asked us to ____ the French Revolution.",
+       "answer": "write an essay about",
+       "explain": "Viết tiểu luận về = write an essay about."
+      },
+      {
+       "q": "My ____ is weak, so I forget a phone number after a minute.",
+       "answer": "short-term memory",
+       "explain": "Quên nhanh là do trí nhớ ngắn hạn."
+      },
+      {
+       "q": "Every ____, the university welcomes new students in September.",
+       "answer": "academic year",
+       "explain": "Năm học là academic year."
+      },
+      {
+       "q": "The ____ gave an interesting lecture on climate change.",
+       "answer": "Professor",
+       "explain": "Giảng viên cấp cao là Professor."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer.",
+     "items": [
+      {
+       "q": "Why did Lan take a further education course?",
+       "options": [
+        "To find a job quickly",
+        "To improve her English",
+        "To meet a Professor",
+        "To study arts subjects"
+       ],
+       "answer": 1,
+       "explain": "Bài nói cô học để cải thiện tiếng Anh nhằm theo kịp bài giảng."
+      },
+      {
+       "q": "What did Lan prefer to do?",
+       "options": [
+        "Work in the library",
+        "Work in a laboratory",
+        "Write novels",
+        "Teach classes"
+       ],
+       "answer": 1,
+       "explain": "Cô thích work in a laboratory vì học ngành khoa học."
+      },
+      {
+       "q": "What does Lan believe was most important for her success?",
+       "options": [
+        "Talent",
+        "Money",
+        "Patience",
+        "Luck"
+       ],
+       "answer": 2,
+       "explain": "Câu cuối: patience mattered more than talent."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "Lan's parents were rich.",
+       "answer": "False",
+       "explain": "Bố mẹ không có nhiều tiền."
+      },
+      {
+       "q": "Lan's first experiment was successful.",
+       "answer": "False",
+       "explain": "Thí nghiệm đầu tiên unsuccessful."
+      },
+      {
+       "q": "Lan won a scholarship.",
+       "answer": "Not Given",
+       "explain": "Bài không nhắc đến học bổng."
+      },
+      {
+       "q": "A Professor invited Lan to join a research project.",
+       "answer": "True",
+       "explain": "Giáo sư mời cô tham gia dự án nghiên cứu."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
