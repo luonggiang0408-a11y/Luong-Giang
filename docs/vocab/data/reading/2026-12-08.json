@@ -1,0 +1,1763 @@
+{
+ "words": [
+  {
+   "word": "remarry",
+   "ipa": "/ˌriːˈmer.i/",
+   "pos": "Verb",
+   "meaning": "Tái hôn, kết hôn lần nữa"
+  },
+  {
+   "word": "elder",
+   "ipa": "/ˈel.dər/",
+   "pos": "Adj",
+   "meaning": "Lớn tuổi hơn (thường dùng cho anh/chị trong gia đình)"
+  },
+  {
+   "word": "the elderly",
+   "ipa": "/ˈel.də.li/",
+   "pos": "Noun",
+   "meaning": "Người cao tuổi, người già (nói chung)"
+  },
+  {
+   "word": "close family",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "Gia đình gắn bó, các thành viên thân thiết với nhau"
+  },
+  {
+   "word": "only child",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "Con một"
+  },
+  {
+   "word": "first-born child",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "Con đầu lòng"
+  },
+  {
+   "word": "on my father’s side",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "Bên nội, phía gia đình bố"
+  },
+  {
+   "word": "altogether",
+   "ipa": "/ˌɑːl.təˈɡeð.ɚ/",
+   "pos": "Adv",
+   "meaning": "Tổng cộng, tất cả"
+  },
+  {
+   "word": "cousin",
+   "ipa": "/ˈkʌz.ən/",
+   "pos": "Noun",
+   "meaning": "Anh/chị/em họ"
+  },
+  {
+   "word": "nephew",
+   "ipa": "/ˈnef.juː/",
+   "pos": "Noun",
+   "meaning": "Cháu trai (con của anh/chị/em ruột)"
+  },
+  {
+   "word": "niece",
+   "ipa": "/niːs/",
+   "pos": "Noun",
+   "meaning": "Cháu gái (con của anh/chị/em ruột)"
+  },
+  {
+   "word": "sibling",
+   "ipa": "/ˈsɪb.lɪŋ/",
+   "pos": "Noun",
+   "meaning": "Anh/chị/em ruột (không phân biệt giới tính)"
+  },
+  {
+   "word": "Sometimes you’re up, sometimes you’re down.",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "Có lúc thăng, có lúc trầm"
+  },
+  {
+   "word": "What's the matter?",
+   "ipa": "",
+   "pos": "Phrase",
+   "meaning": "Có chuyện gì vậy?/Bạn bị sao vậy?"
+  },
+  {
+   "word": "cough medicine",
+   "ipa": "/kɑːf/ /ˈmed.ɪ.sən/",
+   "pos": "Noun phrase",
+   "meaning": "thuốc ho"
+  },
+  {
+   "word": "give someone some medicine",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "cho ai uống/dùng thuốc"
+  },
+  {
+   "word": "pill",
+   "ipa": "/pɪl/",
+   "pos": "Noun",
+   "meaning": "viên thuốc"
+  },
+  {
+   "word": "have a pain in + body part",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "bị đau ở…"
+  },
+  {
+   "word": "serious illness",
+   "ipa": "/ˈɪl.nəs/",
+   "pos": "Noun phrase",
+   "meaning": "bệnh nghiêm trọng"
+  },
+  {
+   "word": "operation",
+   "ipa": "/ˌɑː.pəˈreɪ.ʃən/",
+   "pos": "Noun",
+   "meaning": "ca phẫu thuật"
+  },
+  {
+   "word": "surgeon",
+   "ipa": "/ˈsɝː.dʒən/",
+   "pos": "Noun",
+   "meaning": "bác sĩ phẫu thuật"
+  },
+  {
+   "word": "surgery",
+   "ipa": "/ˈsɝː.dʒər.i/",
+   "pos": "Verb",
+   "meaning": "phẫu thuật"
+  },
+  {
+   "word": "disease",
+   "ipa": "/dɪˈziːz/",
+   "pos": "Noun",
+   "meaning": "bệnh/bệnh lý"
+  },
+  {
+   "word": "illness",
+   "ipa": "/ˈɪl.nəs/",
+   "pos": "Noun",
+   "meaning": "tình trạng/bệnh tật"
+  },
+  {
+   "word": "treat",
+   "ipa": "/triːt/",
+   "pos": "Verb",
+   "meaning": "điều trị"
+  },
+  {
+   "word": "treatment",
+   "ipa": "/ˈtriːt.mənt/",
+   "pos": "Noun",
+   "meaning": "phương pháp điều trị"
+  },
+  {
+   "word": "liver",
+   "ipa": "/ˈlɪv.ɚ/",
+   "pos": "Noun",
+   "meaning": "gan"
+  },
+  {
+   "word": "haggle",
+   "ipa": "/ˈhæɡ.əl/",
+   "pos": "Verb",
+   "meaning": "mặc cả, trả giá"
+  },
+  {
+   "word": "haggle over the price",
+   "ipa": "/ˈhæɡ.əl ˈoʊ.vɚ ðə praɪs/",
+   "pos": "Collocation",
+   "meaning": "mặc cả về giá"
+  },
+  {
+   "word": "work-related connection",
+   "ipa": "/ˈwɜːk rɪˌleɪ.tɪd kəˈnek.ʃən/",
+   "pos": "Phrase N",
+   "meaning": "mối quan hệ/mối liên hệ liên quan đến công việc"
+  },
+  {
+   "word": "lively",
+   "ipa": "/ˈlaɪvli/",
+   "pos": "Adj",
+   "meaning": "sôi động, náo nhiệt"
+  },
+  {
+   "word": "dull",
+   "ipa": "/dʌl/",
+   "pos": "Adj",
+   "meaning": "buồn tẻ"
+  },
+  {
+   "word": "be surrounded by nature",
+   "ipa": "/bi səˈraʊn.dɪd baɪ ˈneɪ.tʃər/",
+   "pos": "Collocation",
+   "meaning": "được bao quanh bởi thiên nhiên"
+  },
+  {
+   "word": "crop",
+   "ipa": "/krɒp/",
+   "pos": "Noun",
+   "meaning": "cây trồng nông nghiệp; vụ mùa"
+  },
+  {
+   "word": "be khoảng cách + away",
+   "ipa": "/əˈweɪ/",
+   "pos": "Phrase",
+   "meaning": "cách đó bao xa"
+  },
+  {
+   "word": "tractor",
+   "ipa": "/ˈtræk.tər/",
+   "pos": "Noun",
+   "meaning": "máy kéo"
+  },
+  {
+   "word": "no overtaking",
+   "ipa": "/ˌnəʊ ˌəʊvəˈteɪkɪŋ/",
+   "pos": "Phrase N",
+   "meaning": "cấm vượt"
+  },
+  {
+   "word": "speed limit",
+   "ipa": "/ˈspiːd ˌlɪmɪt/",
+   "pos": "Phrase N",
+   "meaning": "giới hạn tốc độ"
+  },
+  {
+   "word": "end up (in/at somewhere)",
+   "ipa": "/ˌend ˈʌp/",
+   "pos": "Collocation",
+   "meaning": "rốt cuộc lại ở (nơi không định đến)"
+  },
+  {
+   "word": "send somebody to school",
+   "ipa": "/send/",
+   "pos": "Verb phrase",
+   "meaning": "cho ai đi học (ở trường nào)"
+  },
+  {
+   "word": "further education",
+   "ipa": "/ˌfɜːðər ˌedjuˈkeɪʃn/",
+   "pos": "Noun",
+   "meaning": "giáo dục tiếp tục (học nghề, cao đẳng sau phổ thông)"
+  },
+  {
+   "word": "make progress",
+   "ipa": "/meɪk ˈprəʊɡres/",
+   "pos": "Phrase V",
+   "meaning": "tiến bộ"
+  },
+  {
+   "word": "keep your resolution",
+   "ipa": "/kiːp jɔː ˌrez.əˈluː.ʃən/",
+   "pos": "Phrase V",
+   "meaning": "Giữ vững quyết tâm; thực hiện điều đã đặt ra"
+  },
+  {
+   "word": "put something into something",
+   "ipa": "/pʊt ˈɪn.tuː/",
+   "pos": "Verb phrase",
+   "meaning": "Đưa, đặt hoặc lưu trữ thứ gì vào một nơi hay hệ thống"
+  },
+  {
+   "word": "transfer something into something",
+   "ipa": "/trænsˈfɜːr ˈɪn.tuː/",
+   "pos": "Verb phrase",
+   "meaning": "Chuyển thông tin hoặc một thứ gì đó vào nơi khác"
+  },
+  {
+   "word": "key points for effective study",
+   "ipa": "/kiː pɔɪnts fər ɪˈfek.tɪv ˈstʌd.i/",
+   "pos": "Noun phrase",
+   "meaning": "Những nguyên tắc hoặc điểm quan trọng để học tập hiệu quả"
+  },
+  {
+   "word": "recite",
+   "ipa": "/rɪˈsaɪt/",
+   "pos": "Verb",
+   "meaning": "Đọc thuộc lòng; đọc lại một nội dung từ trí nhớ"
+  },
+  {
+   "word": "material",
+   "ipa": "/məˈtɪə.ri.əl/",
+   "pos": "Noun (uncountable, trong nghĩa này)",
+   "meaning": "Tài liệu học tập; nội dung hoặc kiến thức cần học"
+  },
+  {
+   "word": "get a place (at somewhere)",
+   "ipa": "/ɡet ə pleɪs/",
+   "pos": "Verb phrase",
+   "meaning": "đỗ / có suất học (ở trường nào)"
+  },
+  {
+   "word": "study for / do a degree (in something)",
+   "ipa": "/ˈstʌdi fər ə dɪˈɡriː/",
+   "pos": "Verb phrase",
+   "meaning": "học lấy bằng đại học (ngành gì)"
+  },
+  {
+   "word": "have / get a degree (in something)",
+   "ipa": "/hæv ə dɪˈɡriː/",
+   "pos": "Verb phrase",
+   "meaning": "có bằng (ngành gì)"
+  },
+  {
+   "word": "complete a course successfully",
+   "ipa": "/kəmˈpliːt ə kɔːs səkˈsesfəli/",
+   "pos": "Verb phrase",
+   "meaning": "hoàn thành khóa học thành công"
+  },
+  {
+   "word": "receive a certificate",
+   "ipa": "/rɪˈsiːv ə səˈtɪfɪkət/",
+   "pos": "Verb phrase",
+   "meaning": "nhận chứng chỉ"
+  },
+  {
+   "word": "attend a lecture",
+   "ipa": "/əˈtend ə ˈlektʃə/",
+   "pos": "Verb phrase",
+   "meaning": "dự một bài giảng"
+  },
+  {
+   "word": "qualification (in something)",
+   "ipa": "/ˌkwɒlɪfɪˈkeɪʃn/",
+   "pos": "Noun",
+   "meaning": "bằng cấp, trình độ"
+  },
+  {
+   "word": "qualify as something",
+   "ipa": "/ˈkwɒlɪfaɪ əz/",
+   "pos": "Verb",
+   "meaning": "đủ điều kiện hành nghề"
+  },
+  {
+   "word": "succeed in doing something",
+   "ipa": "/səkˈsiːd ɪn ˈduːɪŋ/",
+   "pos": "Verb",
+   "meaning": "thành công trong việc gì"
+  },
+  {
+   "word": "qualified",
+   "ipa": "/ˈkwɒlɪfaɪd/",
+   "pos": "Adjective",
+   "meaning": "có đủ trình độ / đủ điều kiện"
+  },
+  {
+   "word": "get a promotion",
+   "ipa": "/ɡet ə prəˈməʊʃn/",
+   "pos": "Verb phrase",
+   "meaning": "được thăng chức"
+  },
+  {
+   "word": "involve something",
+   "ipa": "/ɪnˈvɒlv/",
+   "pos": "Verb",
+   "meaning": "bao gồm, liên quan đến"
+  },
+  {
+   "word": "This is especially the case for somebody / something.",
+   "ipa": "/ðɪs ɪz ɪˈspeʃəli ðə keɪs fə/",
+   "pos": "Sentence pattern",
+   "meaning": "Điều này đặc biệt đúng với ai / trường hợp nào"
+  },
+  {
+   "word": "be divided on something",
+   "ipa": "/bi dɪˈvaɪdɪd ɒn/",
+   "pos": "Verb phrase",
+   "meaning": "bị chia rẽ ý kiến về"
+  },
+  {
+   "word": "whether + clause",
+   "ipa": "/ˈweðə/",
+   "pos": "Conjunction",
+   "meaning": "liệu... hay không"
+  },
+  {
+   "word": "assess somebody / something",
+   "ipa": "/əˈses/",
+   "pos": "Verb",
+   "meaning": "đánh giá (năng lực, chất lượng)"
+  },
+  {
+   "word": "a complete assessment (of something)",
+   "ipa": "/ə kəmˈpliːt əˈsesmənt/",
+   "pos": "Noun phrase",
+   "meaning": "sự đánh giá đầy đủ, toàn diện"
+  },
+  {
+   "word": "be based on something",
+   "ipa": "/bi beɪst ɒn/",
+   "pos": "Verb phrase",
+   "meaning": "dựa trên"
+  },
+  {
+   "word": "reform something",
+   "ipa": "/rɪˈfɔːm/",
+   "pos": "Verb",
+   "meaning": "cải cách, cải tổ"
+  },
+  {
+   "word": "be good at doing something",
+   "ipa": "/bi ɡʊd æt/",
+   "pos": "Adjective phrase",
+   "meaning": "giỏi làm việc gì"
+  },
+  {
+   "word": "memorize facts",
+   "ipa": "/ˈmeməraɪz fækts/",
+   "pos": "Verb phrase",
+   "meaning": "học thuộc lòng các dữ kiện"
+  },
+  {
+   "word": "apply something to something",
+   "ipa": "/əˈplaɪ tuː/",
+   "pos": "Verb",
+   "meaning": "áp dụng vào"
+  },
+  {
+   "word": "achieve better results",
+   "ipa": "/əˈtʃiːv ˈbetə rɪˈzʌlts/",
+   "pos": "Verb phrase",
+   "meaning": "đạt kết quả tốt hơn"
+  },
+  {
+   "word": "a mix of something and something",
+   "ipa": "/ə mɪks əv/",
+   "pos": "Noun phrase",
+   "meaning": "sự kết hợp của... và..."
+  },
+  {
+   "word": "be capable of doing something",
+   "ipa": "/bi ˈkeɪpəbl əv/",
+   "pos": "Adjective phrase",
+   "meaning": "có khả năng làm gì"
+  },
+  {
+   "word": "a portfolio",
+   "ipa": "/pɔːtˈfəʊliəʊ/",
+   "pos": "Noun",
+   "meaning": "tập hồ sơ các bài đã làm (trong bài); danh mục đầu tư"
+  },
+  {
+   "word": "a collection of work",
+   "ipa": "/ə kəˈlekʃn əv wɜːk/",
+   "pos": "Noun phrase",
+   "meaning": "tập hợp các bài làm, sản phẩm đã hoàn thành"
+  },
+  {
+   "word": "interact with somebody",
+   "ipa": "/ˌɪntərˈækt wɪð/",
+   "pos": "Verb",
+   "meaning": "tương tác, giao tiếp với"
+  },
+  {
+   "word": "an alternative (to something)",
+   "ipa": "/ɔːlˈtɜːnətɪv/",
+   "pos": "Noun",
+   "meaning": "lựa chọn thay thế"
+  },
+  {
+   "word": "alternative educational institutions",
+   "ipa": "/ɔːlˈtɜːnətɪv ˌedjuˈkeɪʃənl ˌɪnstɪˈtjuːʃnz/",
+   "pos": "Noun phrase",
+   "meaning": "các cơ sở giáo dục phi truyền thống"
+  },
+  {
+   "word": "focus on something",
+   "ipa": "/ˈfəʊkəs ɒn/",
+   "pos": "Verb",
+   "meaning": "tập trung vào"
+  },
+  {
+   "word": "a certain subject",
+   "ipa": "/ə ˈsɜːtn ˈsʌbdʒɪkt/",
+   "pos": "Noun phrase",
+   "meaning": "một môn học / chủ đề nào đó"
+  },
+  {
+   "word": "learn by doing something",
+   "ipa": "/lɜːn baɪ/",
+   "pos": "Verb phrase",
+   "meaning": "học bằng cách làm"
+  },
+  {
+   "word": "a debate on something",
+   "ipa": "/ə dɪˈbeɪt ɒn/",
+   "pos": "Noun",
+   "meaning": "cuộc tranh luận về"
+  },
+  {
+   "word": "have yet to do something",
+   "ipa": "/hæv jet tuː/",
+   "pos": "Structure",
+   "meaning": "vẫn chưa làm gì (trang trọng)"
+  },
+  {
+   "word": "play an important part in something",
+   "ipa": "/pleɪ ən ɪmˈpɔːtnt pɑːt ɪn/",
+   "pos": "Verb phrase",
+   "meaning": "đóng vai trò quan trọng trong"
+  },
+  {
+   "word": "a job application",
+   "ipa": "/ə dʒɒb ˌæplɪˈkeɪʃn/",
+   "pos": "Noun phrase",
+   "meaning": "đơn xin việc, hồ sơ ứng tuyển"
+  },
+  {
+   "word": "apply for something",
+   "ipa": "/əˈplaɪ fɔː/",
+   "pos": "Verb",
+   "meaning": "nộp đơn xin (việc, học bổng, visa)"
+  },
+  {
+   "word": "apply to somebody / something",
+   "ipa": "/əˈplaɪ tuː/",
+   "pos": "Verb",
+   "meaning": "nộp đơn vào (công ty, trường, tổ chức)"
+  },
+  {
+   "word": "hire somebody as something",
+   "ipa": "/ˈhaɪə ˈsʌmbədi æz/",
+   "pos": "Verb phrase",
+   "meaning": "thuê, tuyển ai vào vị trí gì"
+  },
+  {
+   "word": "a starting salary",
+   "ipa": "/ə ˈstɑːtɪŋ ˈsæləri/",
+   "pos": "Noun phrase",
+   "meaning": "mức lương khởi điểm"
+  },
+  {
+   "word": "go on a training course",
+   "ipa": "/ɡəʊ ɒn ə ˈtreɪnɪŋ kɔːs/",
+   "pos": "Verb phrase",
+   "meaning": "tham gia một khóa đào tạo"
+  },
+  {
+   "word": "professional skills",
+   "ipa": "/prəˈfeʃənl skɪlz/",
+   "pos": "Noun phrase",
+   "meaning": "kỹ năng chuyên môn, kỹ năng nghề nghiệp"
+  },
+  {
+   "word": "practical experience",
+   "ipa": "/ˈpræktɪkl ɪkˈspɪəriəns/",
+   "pos": "Noun phrase",
+   "meaning": "kinh nghiệm thực tế"
+  },
+  {
+   "word": "promote somebody (to something)",
+   "ipa": "/prəˈməʊt/",
+   "pos": "Verb",
+   "meaning": "thăng chức cho ai (lên vị trí gì)"
+  },
+  {
+   "word": "a pay rise",
+   "ipa": "/ə peɪ raɪz/",
+   "pos": "Noun phrase",
+   "meaning": "sự tăng lương"
+  },
+  {
+   "word": "take on more responsibilities",
+   "ipa": "/teɪk ɒn mɔː rɪˌspɒnsəˈbɪlətiz/",
+   "pos": "Verb phrase",
+   "meaning": "nhận thêm trách nhiệm"
+  },
+  {
+   "word": "sack somebody",
+   "ipa": "/sæk/",
+   "pos": "Verb",
+   "meaning": "sa thải ai (thân mật)"
+  },
+  {
+   "word": "lay somebody off",
+   "ipa": "/leɪ ˈsʌmbədi ɒf/",
+   "pos": "Verb phrase",
+   "meaning": "cho ai nghỉ việc (do cắt giảm nhân sự)"
+  },
+  {
+   "word": "be given the sack",
+   "ipa": "/bi ˈɡɪvn ðə sæk/",
+   "pos": "Verb phrase",
+   "meaning": "bị sa thải"
+  },
+  {
+   "word": "unemployed",
+   "ipa": "/ˌʌnɪmˈplɔɪd/",
+   "pos": "Adjective",
+   "meaning": "thất nghiệp"
+  },
+  {
+   "word": "be out of work",
+   "ipa": "/bi aʊt əv wɜːk/",
+   "pos": "Adjective phrase",
+   "meaning": "không có việc làm"
+  },
+  {
+   "word": "gain international experience",
+   "ipa": "/ɡeɪn ˌɪntəˈnæʃnəl ɪkˈspɪəriəns/",
+   "pos": "Verb phrase",
+   "meaning": "tích lũy kinh nghiệm quốc tế"
+  },
+  {
+   "word": "resign (from something)",
+   "ipa": "/rɪˈzaɪn/",
+   "pos": "Verb",
+   "meaning": "từ chức, xin nghỉ việc"
+  },
+  {
+   "word": "a letter of resignation",
+   "ipa": "/ə ˈletər əv ˌrezɪɡˈneɪʃn/",
+   "pos": "Noun phrase",
+   "meaning": "đơn xin thôi việc"
+  },
+  {
+   "word": "dream of doing something",
+   "ipa": "/driːm əv/",
+   "pos": "Verb phrase",
+   "meaning": "mơ ước được làm gì"
+  },
+  {
+   "word": "an accounting consultancy",
+   "ipa": "/ən əˈkaʊntɪŋ kənˈsʌltənsi/",
+   "pos": "Noun phrase",
+   "meaning": "công ty tư vấn kế toán"
+  },
+  {
+   "word": "gradually employ somebody",
+   "ipa": "/ˈɡrædʒuəli ɪmˈplɔɪ/",
+   "pos": "Verb phrase",
+   "meaning": "từng bước tuyển dụng ai"
+  },
+  {
+   "word": "be willing to face difficulties",
+   "ipa": "/bi ˈwɪlɪŋ tuː feɪs ˈdɪfɪkltiz/",
+   "pos": "Verb phrase",
+   "meaning": "sẵn sàng đối mặt với khó khăn"
+  },
+  {
+   "word": "happen overnight",
+   "ipa": "/ˈhæpən ˌəʊvəˈnaɪt/",
+   "pos": "Verb phrase",
+   "meaning": "xảy ra chỉ sau một đêm, xảy ra nhanh chóng"
+  },
+  {
+   "word": "at the age of + number",
+   "ipa": "/æt ði eɪdʒ əv/",
+   "pos": "Phrase",
+   "meaning": "ở tuổi..."
+  },
+  {
+   "word": "eventually",
+   "ipa": "/ɪˈventʃuəli/",
+   "pos": "Adverb",
+   "meaning": "cuối cùng, rốt cuộc (sau một thời gian dài)"
+  },
+  {
+   "word": "meaningful",
+   "ipa": "/ˈmiːnɪŋfl/",
+   "pos": "Adjective",
+   "meaning": "có ý nghĩa"
+  }
+ ],
+ "passages": [
+  {
+   "title": "A Family Party and a Hospital Visit",
+   "text": "Last month about thirty relatives gathered for my grandmother's eightieth birthday. Ours is a **close family**, so nobody wanted to miss it. **On my father’s side** there are five brothers and sisters, and **altogether** thirty-two of us filled the house. My uncle Tuan, the **first-born child**, flew in from Da Nang. My aunt, who decided to **remarry** last year, introduced her new husband. My **cousin** Hoa, an **only child**, was thrilled to find so many playmates. My **elder** sister Linh, my only **sibling**, brought her son, my **nephew**, and her daughter, my **niece**. At the long table, **the elderly** guests swapped stories while the children ran around.\n\nThen the happy day turned worrying. My grandmother looked pale and held her side. “**What's the matter?**” my mother asked. “I **have a pain in** my stomach,” she whispered. We rushed her to hospital, where a doctor explained that she had a **disease** of the **liver**. It was not yet a **serious illness**, he said, but her **illness** needed careful **treatment**. Doctors will **treat** it with rest and a strict diet. A nurse came to **give her some medicine**, and because Grandma also had a cough, she brought **cough medicine** and a small **pill** to help her sleep. If the problem returns, a **surgeon** may recommend **surgery**, although no **operation** is planned for now. Grandma smiled weakly. “**Sometimes you’re up, sometimes you’re down.**” she said. We all laughed, relieved.",
+   "summary_vi": "Một buổi tiệc sinh nhật của đại gia đình bỗng trở nên lo lắng khi bà bị đau và phải vào bệnh viện kiểm tra gan.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase with its English definition.",
+     "items": [
+      {
+       "word": "remarry",
+       "definition": "to get married again after a divorce or the death of a partner",
+       "explain": "Nghĩa tiếng Việt: Tái hôn, kết hôn lần nữa. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "elder",
+       "definition": "older than another person, especially a brother or sister",
+       "explain": "Nghĩa tiếng Việt: Lớn tuổi hơn (thường dùng cho anh/chị trong gia đình). Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "the elderly",
+       "definition": "old people considered as a group",
+       "explain": "Nghĩa tiếng Việt: Người cao tuổi, người già (nói chung). Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "close family",
+       "definition": "a family whose members are emotionally near to each other",
+       "explain": "Nghĩa tiếng Việt: Gia đình gắn bó, các thành viên thân thiết với nhau. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "only child",
+       "definition": "a child who has no brothers or sisters",
+       "explain": "Nghĩa tiếng Việt: Con một. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "first-born child",
+       "definition": "the child who was born before all the others in a family",
+       "explain": "Nghĩa tiếng Việt: Con đầu lòng. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "on my father’s side",
+       "definition": "belonging to the relatives of your father",
+       "explain": "Nghĩa tiếng Việt: Bên nội, phía gia đình bố. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "altogether",
+       "definition": "counting everyone or everything; in total",
+       "explain": "Nghĩa tiếng Việt: Tổng cộng, tất cả. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "cousin",
+       "definition": "a child of your uncle or aunt",
+       "explain": "Nghĩa tiếng Việt: Anh/chị/em họ. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "nephew",
+       "definition": "the son of your brother or sister",
+       "explain": "Nghĩa tiếng Việt: Cháu trai (con của anh/chị/em ruột). Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "niece",
+       "definition": "the daughter of your brother or sister",
+       "explain": "Nghĩa tiếng Việt: Cháu gái (con của anh/chị/em ruột). Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "sibling",
+       "definition": "a brother or a sister",
+       "explain": "Nghĩa tiếng Việt: Anh/chị/em ruột (không phân biệt giới tính). Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "Sometimes you’re up, sometimes you’re down.",
+       "definition": "a saying meaning that life has both good and bad times",
+       "explain": "Nghĩa tiếng Việt: Có lúc thăng, có lúc trầm. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "What's the matter?",
+       "definition": "a question asking what problem someone has",
+       "explain": "Nghĩa tiếng Việt: Có chuyện gì vậy?/Bạn bị sao vậy?. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "cough medicine",
+       "definition": "liquid or tablets taken to stop a cough",
+       "explain": "Nghĩa tiếng Việt: thuốc ho. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "give someone some medicine",
+       "definition": "to let a person take a drug to feel better",
+       "explain": "Nghĩa tiếng Việt: cho ai uống/dùng thuốc. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "pill",
+       "definition": "a small round piece of medicine that you swallow",
+       "explain": "Nghĩa tiếng Việt: viên thuốc. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "have a pain in + body part",
+       "definition": "to feel hurt in a part of the body",
+       "explain": "Nghĩa tiếng Việt: bị đau ở…. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "serious illness",
+       "definition": "a sickness that is dangerous or hard to cure",
+       "explain": "Nghĩa tiếng Việt: bệnh nghiêm trọng. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "operation",
+       "definition": "a medical procedure in which a doctor cuts into the body",
+       "explain": "Nghĩa tiếng Việt: ca phẫu thuật. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "surgeon",
+       "definition": "a doctor who performs operations",
+       "explain": "Nghĩa tiếng Việt: bác sĩ phẫu thuật. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "surgery",
+       "definition": "medical treatment in which the body is cut open and repaired",
+       "explain": "Nghĩa tiếng Việt: phẫu thuật. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "disease",
+       "definition": "a sickness of the body caused by infection or a failure of an organ",
+       "explain": "Nghĩa tiếng Việt: bệnh/bệnh lý. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "illness",
+       "definition": "the state of being unwell",
+       "explain": "Nghĩa tiếng Việt: tình trạng/bệnh tật. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "treat",
+       "definition": "to try to cure a patient or an illness",
+       "explain": "Nghĩa tiếng Việt: điều trị. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "treatment",
+       "definition": "medical care given to a sick person",
+       "explain": "Nghĩa tiếng Việt: phương pháp điều trị. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "liver",
+       "definition": "a large organ in the body that cleans the blood",
+       "explain": "Nghĩa tiếng Việt: gan. Định nghĩa này mô tả đúng ý đó."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the word bank.",
+     "wordBank": [
+      "nephew",
+      "surgeon",
+      "only child",
+      "pill",
+      "disease",
+      "altogether",
+      "elder",
+      "cough medicine"
+     ],
+     "items": [
+      {
+       "q": "My ____ is my brother's son, so I am his uncle.",
+       "answer": "nephew",
+       "explain": "Chỗ trống cần “nephew” (Cháu trai (con của anh/chị/em ruột)) vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "The ____ washed his hands carefully before entering the operating room.",
+       "answer": "surgeon",
+       "explain": "Chỗ trống cần “surgeon” (bác sĩ phẫu thuật) vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "She is an ____ and has always wanted a brother or sister.",
+       "answer": "only child",
+       "explain": "Chỗ trống cần “only child” (Con một) vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "He takes a ____ every morning to keep his blood pressure down.",
+       "answer": "pill",
+       "explain": "Chỗ trống cần “pill” (viên thuốc) vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "Heart ____ is one of the main causes of death in many countries.",
+       "answer": "disease",
+       "explain": "Chỗ trống cần “disease” (bệnh/bệnh lý) vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "Twenty guests came on Saturday and ten on Sunday, so there were thirty ____.",
+       "answer": "altogether",
+       "explain": "Chỗ trống cần “altogether” (Tổng cộng, tất cả) vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "Her ____ sister is five years older and already works as a nurse.",
+       "answer": "elder",
+       "explain": "Chỗ trống cần “elder” (Lớn tuổi hơn (thường dùng cho anh/chị trong gia đình)) vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "I lost my voice after the concert, so I bought some ____.",
+       "answer": "cough medicine",
+       "explain": "Chỗ trống cần “cough medicine” (thuốc ho) vì phù hợp với ngữ cảnh của câu."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer (A-D).",
+     "items": [
+      {
+       "q": "Why did the relatives gather last month?",
+       "options": [
+        "For the grandmother's birthday",
+        "For a wedding",
+        "For a funeral",
+        "For a school reunion"
+       ],
+       "answer": 0,
+       "explain": "Đoạn đầu nói họ tụ họp mừng sinh nhật lần thứ tám mươi của bà."
+      },
+      {
+       "q": "What was wrong with the grandmother?",
+       "options": [
+        "A broken leg",
+        "A disease of the liver",
+        "A bad cold only",
+        "A heart attack"
+       ],
+       "answer": 1,
+       "explain": "Bác sĩ giải thích bà bị một bệnh về gan (a disease of the liver)."
+      },
+      {
+       "q": "What does the text say about an operation?",
+       "options": [
+        "It was done at once",
+        "It was refused by Grandma",
+        "None is planned for now",
+        "It cured her completely"
+       ],
+       "answer": 2,
+       "explain": "Bài viết nói hiện chưa có ca phẫu thuật nào được lên kế hoạch."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "The narrator has only one sibling.",
+       "answer": "True",
+       "explain": "Bài viết nói “my only sibling”, chị Linh."
+      },
+      {
+       "q": "The doctor said the grandmother had a serious illness.",
+       "answer": "False",
+       "explain": "Bác sĩ nói bệnh chưa phải là serious illness."
+      },
+      {
+       "q": "The family holds a big party every year.",
+       "answer": "Not Given",
+       "explain": "Bài không nói về tần suất tổ chức tiệc."
+      },
+      {
+       "q": "Thirty-two people were in the house.",
+       "answer": "True",
+       "explain": "Từ “altogether thirty-two of us” cho thấy tổng cộng 32 người."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "From a Quiet Village to the City",
+   "text": "Minh's village **is surrounded by nature**: green rice fields, a slow river and low hills. Every **crop** depended on the weather, and one old **tractor** was shared by all the neighbours. The nearest town **was twenty kilometres away**, and on the narrow road a sign said **no overtaking** while another showed a **speed limit** of forty. For a teenager, life there felt quiet, even **dull**.\n\nHis parents worked hard to **send him to school**, and they dreamed of **further education** for him. When Minh finally **got a place** at a university in Hanoi, he moved to a city that was **lively** and noisy. At the market he learned to **haggle**, and he would **haggle over the price** of a notebook until both he and the seller smiled. Through a part-time job he also made a useful **work-related connection**. Many village students **end up in** cities they never planned to live in, and Minh was no different.\n\nTo **study for a degree** in economics, he knew he had to **make progress** every semester. His teacher advised, “To **keep your resolution**, write down **key points for effective study**.” So Minh **put** the main ideas **into** short diagrams, **transferred** his notes **into** his laptop, and **recited** the **material** aloud before bed. He chose to **attend a lecture** every morning, even when he was tired. After three years he managed to **complete a course successfully** in English and **receive a certificate**. Soon he will **have a degree** and a strong **qualification** to show employers.",
+   "summary_vi": "Minh lớn lên ở làng quê yên tĩnh, rồi lên Hà Nội học đại học và học cách học tập hiệu quả để lấy bằng.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase with its English definition.",
+     "items": [
+      {
+       "word": "be surrounded by nature",
+       "definition": "to have nature on every side around you",
+       "explain": "Nghĩa tiếng Việt: được bao quanh bởi thiên nhiên. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "crop",
+       "definition": "a plant such as rice or wheat grown by farmers",
+       "explain": "Nghĩa tiếng Việt: cây trồng nông nghiệp; vụ mùa. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "tractor",
+       "definition": "a strong farm vehicle used to pull machines",
+       "explain": "Nghĩa tiếng Việt: máy kéo. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "be khoảng cách + away",
+       "definition": "at a distance of a particular length from a place",
+       "explain": "Nghĩa tiếng Việt: cách đó bao xa. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "no overtaking",
+       "definition": "a road sign banning drivers from passing the car in front",
+       "explain": "Nghĩa tiếng Việt: cấm vượt. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "speed limit",
+       "definition": "the fastest speed a vehicle is allowed to travel on a road",
+       "explain": "Nghĩa tiếng Việt: giới hạn tốc độ. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "dull",
+       "definition": "boring and not interesting",
+       "explain": "Nghĩa tiếng Việt: buồn tẻ. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "send somebody to school",
+       "definition": "to arrange and pay for a child to study at a school",
+       "explain": "Nghĩa tiếng Việt: cho ai đi học (ở trường nào). Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "further education",
+       "definition": "study at a college after leaving school, but not at a university degree level",
+       "explain": "Nghĩa tiếng Việt: giáo dục tiếp tục (học nghề, cao đẳng sau phổ thông). Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "get a place (at somewhere)",
+       "definition": "to be accepted to study at a school or university",
+       "explain": "Nghĩa tiếng Việt: đỗ / có suất học (ở trường nào). Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "lively",
+       "definition": "full of energy, life and activity",
+       "explain": "Nghĩa tiếng Việt: sôi động, náo nhiệt. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "haggle",
+       "definition": "to argue with a seller to get a lower price",
+       "explain": "Nghĩa tiếng Việt: mặc cả, trả giá. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "haggle over the price",
+       "definition": "to bargain about how much something costs",
+       "explain": "Nghĩa tiếng Việt: mặc cả về giá. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "work-related connection",
+       "definition": "a link between people or things that comes from your job",
+       "explain": "Nghĩa tiếng Việt: mối quan hệ/mối liên hệ liên quan đến công việc. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "end up (in/at somewhere)",
+       "definition": "to finally be in a place or situation you did not plan",
+       "explain": "Nghĩa tiếng Việt: rốt cuộc lại ở (nơi không định đến). Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "study for / do a degree (in something)",
+       "definition": "to take a university course in order to receive a degree",
+       "explain": "Nghĩa tiếng Việt: học lấy bằng đại học (ngành gì). Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "make progress",
+       "definition": "to improve or move forward",
+       "explain": "Nghĩa tiếng Việt: tiến bộ. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "keep your resolution",
+       "definition": "to continue with a firm decision you have made",
+       "explain": "Nghĩa tiếng Việt: Giữ vững quyết tâm; thực hiện điều đã đặt ra. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "key points for effective study",
+       "definition": "the most important ideas that help you learn well",
+       "explain": "Nghĩa tiếng Việt: Những nguyên tắc hoặc điểm quan trọng để học tập hiệu quả. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "put something into something",
+       "definition": "to place information or an object inside a system or container",
+       "explain": "Nghĩa tiếng Việt: Đưa, đặt hoặc lưu trữ thứ gì vào một nơi hay hệ thống. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "transfer something into something",
+       "definition": "to move information or an object from one place to another",
+       "explain": "Nghĩa tiếng Việt: Chuyển thông tin hoặc một thứ gì đó vào nơi khác. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "recite",
+       "definition": "to say aloud something that you have learned by heart",
+       "explain": "Nghĩa tiếng Việt: Đọc thuộc lòng; đọc lại một nội dung từ trí nhớ. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "material",
+       "definition": "information or texts that you need to study",
+       "explain": "Nghĩa tiếng Việt: Tài liệu học tập; nội dung hoặc kiến thức cần học. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "attend a lecture",
+       "definition": "to go to a talk given by a university teacher",
+       "explain": "Nghĩa tiếng Việt: dự một bài giảng. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "complete a course successfully",
+       "definition": "to finish a program of study and pass it",
+       "explain": "Nghĩa tiếng Việt: hoàn thành khóa học thành công. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "receive a certificate",
+       "definition": "to be given an official paper proving you passed a course",
+       "explain": "Nghĩa tiếng Việt: nhận chứng chỉ. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "have / get a degree (in something)",
+       "definition": "to hold an official university qualification",
+       "explain": "Nghĩa tiếng Việt: có bằng (ngành gì). Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "qualification (in something)",
+       "definition": "an exam or course you have passed, or the paper that proves it",
+       "explain": "Nghĩa tiếng Việt: bằng cấp, trình độ. Định nghĩa này mô tả đúng ý đó."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the word bank.",
+     "wordBank": [
+      "tractor",
+      "crop",
+      "speed limit",
+      "haggle",
+      "dull",
+      "recite",
+      "qualification",
+      "lively"
+     ],
+     "items": [
+      {
+       "q": "The farmer used a ____ to plough the field before planting.",
+       "answer": "tractor",
+       "explain": "Chỗ trống cần “tractor” (máy kéo) vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "Rice is the main ____ in the Mekong Delta.",
+       "answer": "crop",
+       "explain": "Chỗ trống cần “crop” (cây trồng nông nghiệp; vụ mùa) vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "Drivers must obey the ____ near schools.",
+       "answer": "speed limit",
+       "explain": "Chỗ trống cần “speed limit” (giới hạn tốc độ) vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "Tourists often ____ with street sellers to get a lower price.",
+       "answer": "haggle",
+       "explain": "Chỗ trống cần “haggle” (mặc cả, trả giá) vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "Life in the countryside was peaceful but a bit ____ for young people.",
+       "answer": "dull",
+       "explain": "Chỗ trống cần “dull” (buồn tẻ) vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "Before the exam, she tried to ____ the poem from memory.",
+       "answer": "recite",
+       "explain": "Chỗ trống cần “recite” (Đọc thuộc lòng; đọc lại một nội dung từ trí nhớ) vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "Nam earned a ____ in nursing and can now apply to hospitals.",
+       "answer": "qualification",
+       "explain": "Chỗ trống cần “qualification” (bằng cấp, trình độ) vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "The café was ____ on Friday night, full of music and laughter.",
+       "answer": "lively",
+       "explain": "Chỗ trống cần “lively” (sôi động, náo nhiệt) vì phù hợp với ngữ cảnh của câu."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer (A-D).",
+     "items": [
+      {
+       "q": "Where did Minh grow up?",
+       "options": [
+        "In a big city",
+        "In a village surrounded by nature",
+        "In a coastal port",
+        "In a mountain town"
+       ],
+       "answer": 1,
+       "explain": "Câu đầu: ngôi làng được thiên nhiên bao quanh."
+      },
+      {
+       "q": "What did Minh learn at the market?",
+       "options": [
+        "To haggle over prices",
+        "To drive a tractor",
+        "To recite poems",
+        "To sell crops"
+       ],
+       "answer": 0,
+       "explain": "Anh học cách mặc cả giá một quyển vở với người bán."
+      },
+      {
+       "q": "What advice did his teacher give?",
+       "options": [
+        "Study only at night",
+        "Move to another city",
+        "Write down key points for effective study",
+        "Skip the lectures"
+       ],
+       "answer": 2,
+       "explain": "Thầy khuyên ghi lại các điểm chính để học hiệu quả."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "The nearest town was close to Minh's village.",
+       "answer": "False",
+       "explain": "Thị trấn gần nhất cách làng hai mươi cây số, không gần."
+      },
+      {
+       "q": "Minh got a place at a university in Hanoi.",
+       "answer": "True",
+       "explain": "Bài nói Minh đã đỗ vào một trường đại học ở Hà Nội."
+      },
+      {
+       "q": "Minh's parents were farmers.",
+       "answer": "Not Given",
+       "explain": "Bài không nói nghề của bố mẹ Minh."
+      },
+      {
+       "q": "Minh will soon have a degree.",
+       "answer": "True",
+       "explain": "Câu cuối nói “Soon he will have a degree”."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How Should We Test Students?",
+   "text": "There is a heated **debate on** how schools should test students. Teachers and parents **are divided on** one question: **whether** exams really show what a student can do. Traditional tests **are based on** the idea that learners should **memorize facts** and repeat them on paper. Critics say this **involves** very little real thinking. **This is especially the case for** history, where a student may **be good at** remembering dates but poor at explaining causes.\n\nMany experts want to **reform** the system. They argue that teachers cannot **assess** pupils fairly with one final paper, and that **a complete assessment** needs several kinds of evidence. One idea is to ask each pupil to build **a portfolio**, **a collection of work** that shows progress over time. Another is **a mix of** written tests and class projects, so that students can **apply** theory **to** real problems and **achieve better results**. Supporters say young people should **be capable of** more than passing a paper; they should **interact with** others, solve problems and **learn by** doing.\n\nSome parents have chosen **an alternative** to mainstream schools. In **alternative educational institutions**, teachers **focus on** **a certain subject** for several weeks, and children study it from every angle. These schools **play an important part in** the discussion, yet researchers **have yet to** prove that their students perform better later. What matters most is whether graduates **succeed in** finding work, **qualify as** nurses, engineers or teachers, and become **qualified** enough to support themselves.",
+   "summary_vi": "Bài viết bàn về cuộc tranh luận cải cách cách đánh giá học sinh, từ thi cử truyền thống đến hồ sơ năng lực và trường học thay thế.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase with its English definition.",
+     "items": [
+      {
+       "word": "a debate on something",
+       "definition": "a formal or lively discussion about a topic",
+       "explain": "Nghĩa tiếng Việt: cuộc tranh luận về. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "be divided on something",
+       "definition": "to have different opinions about something",
+       "explain": "Nghĩa tiếng Việt: bị chia rẽ ý kiến về. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "whether + clause",
+       "definition": "a word used to introduce two possibilities, 'if... or not'",
+       "explain": "Nghĩa tiếng Việt: liệu... hay không. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "be based on something",
+       "definition": "to use something as the starting point or foundation",
+       "explain": "Nghĩa tiếng Việt: dựa trên. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "memorize facts",
+       "definition": "to learn information so well that you can repeat it from memory",
+       "explain": "Nghĩa tiếng Việt: học thuộc lòng các dữ kiện. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "involve something",
+       "definition": "to include something as a necessary part",
+       "explain": "Nghĩa tiếng Việt: bao gồm, liên quan đến. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "This is especially the case for somebody / something.",
+       "definition": "a phrase meaning that a statement is most true for a particular person or situation",
+       "explain": "Nghĩa tiếng Việt: Điều này đặc biệt đúng với ai / trường hợp nào. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "be good at doing something",
+       "definition": "to have skill in doing something",
+       "explain": "Nghĩa tiếng Việt: giỏi làm việc gì. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "reform something",
+       "definition": "to change a system in order to improve it",
+       "explain": "Nghĩa tiếng Việt: cải cách, cải tổ. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "assess somebody / something",
+       "definition": "to judge the ability or quality of someone or something",
+       "explain": "Nghĩa tiếng Việt: đánh giá (năng lực, chất lượng). Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "a complete assessment (of something)",
+       "definition": "a full and thorough judgement of how good something is",
+       "explain": "Nghĩa tiếng Việt: sự đánh giá đầy đủ, toàn diện. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "a portfolio",
+       "definition": "a collection of a person's work gathered to show their skills",
+       "explain": "Nghĩa tiếng Việt: tập hồ sơ các bài đã làm (trong bài); danh mục đầu tư. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "a collection of work",
+       "definition": "a group of pieces of work gathered together",
+       "explain": "Nghĩa tiếng Việt: tập hợp các bài làm, sản phẩm đã hoàn thành. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "a mix of something and something",
+       "definition": "a combination of two or more different things",
+       "explain": "Nghĩa tiếng Việt: sự kết hợp của... và.... Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "apply something to something",
+       "definition": "to use a rule or idea in a practical situation",
+       "explain": "Nghĩa tiếng Việt: áp dụng vào. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "achieve better results",
+       "definition": "to get higher marks or a better outcome",
+       "explain": "Nghĩa tiếng Việt: đạt kết quả tốt hơn. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "be capable of doing something",
+       "definition": "to have the ability to do something",
+       "explain": "Nghĩa tiếng Việt: có khả năng làm gì. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "interact with somebody",
+       "definition": "to communicate and work with other people",
+       "explain": "Nghĩa tiếng Việt: tương tác, giao tiếp với. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "learn by doing something",
+       "definition": "to gain knowledge through practical activity",
+       "explain": "Nghĩa tiếng Việt: học bằng cách làm. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "an alternative (to something)",
+       "definition": "another choice that can be used instead",
+       "explain": "Nghĩa tiếng Việt: lựa chọn thay thế. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "alternative educational institutions",
+       "definition": "non-traditional schools that teach in different ways",
+       "explain": "Nghĩa tiếng Việt: các cơ sở giáo dục phi truyền thống. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "focus on something",
+       "definition": "to give your main attention to something",
+       "explain": "Nghĩa tiếng Việt: tập trung vào. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "a certain subject",
+       "definition": "one particular school topic",
+       "explain": "Nghĩa tiếng Việt: một môn học / chủ đề nào đó. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "have yet to do something",
+       "definition": "to not have done something so far (formal)",
+       "explain": "Nghĩa tiếng Việt: vẫn chưa làm gì (trang trọng). Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "play an important part in something",
+       "definition": "to have a big influence on something",
+       "explain": "Nghĩa tiếng Việt: đóng vai trò quan trọng trong. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "succeed in doing something",
+       "definition": "to manage to do what you tried to do",
+       "explain": "Nghĩa tiếng Việt: thành công trong việc gì. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "qualify as something",
+       "definition": "to pass the exams needed to work in a profession",
+       "explain": "Nghĩa tiếng Việt: đủ điều kiện hành nghề. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "qualified",
+       "definition": "having the training or exams required for a job",
+       "explain": "Nghĩa tiếng Việt: có đủ trình độ / đủ điều kiện. Định nghĩa này mô tả đúng ý đó."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the word bank.",
+     "wordBank": [
+      "reform",
+      "assess",
+      "a portfolio",
+      "whether",
+      "focus on",
+      "qualify as",
+      "capable of",
+      "debate on"
+     ],
+     "items": [
+      {
+       "q": "The school plans to ____ the exam system next year.",
+       "answer": "reform",
+       "explain": "Chỗ trống cần “reform” (cải cách, cải tổ) vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "Teachers ____ students using projects as well as tests.",
+       "answer": "assess",
+       "explain": "Chỗ trống cần “assess” (đánh giá (năng lực, chất lượng)) vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "Each student kept ____ with drawings, essays and photos of their projects.",
+       "answer": "a portfolio",
+       "explain": "Chỗ trống cần “a portfolio” (tập hồ sơ các bài đã làm (trong bài); danh mục đầu tư) vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "They argued about ____ the new rule should apply to everyone.",
+       "answer": "whether",
+       "explain": "Chỗ trống cần “whether” (liệu... hay không) vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "He wants to ____ speaking in his English lessons.",
+       "answer": "focus on",
+       "explain": "Chỗ trống cần “focus on” (tập trung vào) vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "She studied for years to ____ a pilot.",
+       "answer": "qualify as",
+       "explain": "Chỗ trống cần “qualify as” (đủ điều kiện hành nghề) vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "He is ____ solving difficult problems under pressure.",
+       "answer": "capable of",
+       "explain": "Chỗ trống cần “capable of” (có khả năng làm gì) vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "There was a long ____ new traffic laws in parliament.",
+       "answer": "debate on",
+       "explain": "Chỗ trống cần “debate on” (cuộc tranh luận về) vì phù hợp với ngữ cảnh của câu."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer (A-D).",
+     "items": [
+      {
+       "q": "What do critics say about traditional tests?",
+       "options": [
+        "They are too easy",
+        "They cost too much",
+        "They involve very little real thinking",
+        "They are used only in history"
+       ],
+       "answer": 2,
+       "explain": "Bài nói: “this involves very little real thinking”."
+      },
+      {
+       "q": "What is a portfolio, according to the text?",
+       "options": [
+        "A final exam",
+        "A collection of work showing progress",
+        "A type of school",
+        "A teacher's report"
+       ],
+       "answer": 1,
+       "explain": "Portfolio được giải thích là một tập hợp bài làm cho thấy sự tiến bộ."
+      },
+      {
+       "q": "What have researchers yet to prove?",
+       "options": [
+        "That exams are fair",
+        "That teachers are qualified",
+        "That memorizing is useless",
+        "That alternative school students perform better later"
+       ],
+       "answer": 3,
+       "explain": "Bài nói nhà nghiên cứu vẫn chưa chứng minh học sinh trường thay thế sau này học tốt hơn."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "Everyone agrees that exams are the best way to assess students.",
+       "answer": "False",
+       "explain": "Giáo viên và phụ huynh đang bị chia rẽ (divided) về vấn đề này."
+      },
+      {
+       "q": "Traditional tests are based on memorizing facts.",
+       "answer": "True",
+       "explain": "Bài nói bài thi truyền thống dựa trên việc học thuộc dữ kiện."
+      },
+      {
+       "q": "Portfolios are used in every country.",
+       "answer": "Not Given",
+       "explain": "Bài không nói portfolio được dùng ở những nước nào."
+      },
+      {
+       "q": "In alternative schools, teachers may focus on one subject for several weeks.",
+       "answer": "True",
+       "explain": "Bài nói giáo viên tập trung vào một môn trong nhiều tuần."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lan's Career Journey",
+   "text": "**At the age of** twenty-three, Lan was **unemployed**. Her company had decided to **lay** a third of its staff **off**, and she **was out of work** for six months. Her friend Duc **was given the sack** after arriving late too often, and everyone feared the manager would **sack** more people. Lan sent **a job application** every week. She would **apply for** any post that matched her skills and **apply to** several firms in one day. Finally a small firm agreed to **hire** her **as** an assistant, with **a starting salary** that was modest but fair. Duc told her, “Work hard and you will **get a promotion**.”\n\nShe was soon asked to **go on a training course** to improve her **professional skills**, and the **practical experience** she gained was invaluable. Within a year the manager decided to **promote** her **to** team leader, which brought **a pay rise** as well as the need to **take on more responsibilities**. Yet Lan wanted to **gain international experience**, so she **resigned** and handed in **a letter of resignation**.\n\nShe had always **dreamed of** running **an accounting consultancy** of her own. After two years abroad she opened one at home. Success did not **happen overnight**: she had to **be willing to face difficulties**, such as late nights and few clients. She **gradually employed** more staff, and **eventually** the firm became well known. Lan says her work feels **meaningful** because she helps small businesses grow.",
+   "summary_vi": "Lan thất nghiệp ở tuổi 23, dần thăng tiến, rồi nghỉ việc ra nước ngoài và mở công ty tư vấn kế toán riêng.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase with its English definition.",
+     "items": [
+      {
+       "word": "at the age of + number",
+       "definition": "when someone is a particular age",
+       "explain": "Nghĩa tiếng Việt: ở tuổi.... Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "unemployed",
+       "definition": "without a job",
+       "explain": "Nghĩa tiếng Việt: thất nghiệp. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "lay somebody off",
+       "definition": "to stop employing a worker because there is not enough work",
+       "explain": "Nghĩa tiếng Việt: cho ai nghỉ việc (do cắt giảm nhân sự). Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "be out of work",
+       "definition": "to have no job",
+       "explain": "Nghĩa tiếng Việt: không có việc làm. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "be given the sack",
+       "definition": "to be dismissed from a job",
+       "explain": "Nghĩa tiếng Việt: bị sa thải. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "sack somebody",
+       "definition": "to dismiss someone from a job (informal)",
+       "explain": "Nghĩa tiếng Việt: sa thải ai (thân mật). Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "a job application",
+       "definition": "a written request for a job, with details about yourself",
+       "explain": "Nghĩa tiếng Việt: đơn xin việc, hồ sơ ứng tuyển. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "apply for something",
+       "definition": "to formally ask for a job, grant or visa",
+       "explain": "Nghĩa tiếng Việt: nộp đơn xin (việc, học bổng, visa). Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "apply to somebody / something",
+       "definition": "to send a formal request to a company or organisation",
+       "explain": "Nghĩa tiếng Việt: nộp đơn vào (công ty, trường, tổ chức). Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "hire somebody as something",
+       "definition": "to employ someone for a particular job",
+       "explain": "Nghĩa tiếng Việt: thuê, tuyển ai vào vị trí gì. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "a starting salary",
+       "definition": "the pay you receive when you first begin a job",
+       "explain": "Nghĩa tiếng Việt: mức lương khởi điểm. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "get a promotion",
+       "definition": "to be moved to a higher, better-paid position",
+       "explain": "Nghĩa tiếng Việt: được thăng chức. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "go on a training course",
+       "definition": "to attend a course that teaches job skills",
+       "explain": "Nghĩa tiếng Việt: tham gia một khóa đào tạo. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "professional skills",
+       "definition": "abilities needed to do a job well",
+       "explain": "Nghĩa tiếng Việt: kỹ năng chuyên môn, kỹ năng nghề nghiệp. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "practical experience",
+       "definition": "knowledge gained by doing real work, not by studying",
+       "explain": "Nghĩa tiếng Việt: kinh nghiệm thực tế. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "promote somebody (to something)",
+       "definition": "to give someone a higher position at work",
+       "explain": "Nghĩa tiếng Việt: thăng chức cho ai (lên vị trí gì). Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "a pay rise",
+       "definition": "an increase in the money you earn",
+       "explain": "Nghĩa tiếng Việt: sự tăng lương. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "take on more responsibilities",
+       "definition": "to accept extra duties at work",
+       "explain": "Nghĩa tiếng Việt: nhận thêm trách nhiệm. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "gain international experience",
+       "definition": "to learn from working or living in other countries",
+       "explain": "Nghĩa tiếng Việt: tích lũy kinh nghiệm quốc tế. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "resign (from something)",
+       "definition": "to officially leave your job",
+       "explain": "Nghĩa tiếng Việt: từ chức, xin nghỉ việc. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "a letter of resignation",
+       "definition": "a formal letter saying you are leaving your job",
+       "explain": "Nghĩa tiếng Việt: đơn xin thôi việc. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "dream of doing something",
+       "definition": "to wish very much to do or be something",
+       "explain": "Nghĩa tiếng Việt: mơ ước được làm gì. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "an accounting consultancy",
+       "definition": "a company that advises others on money and accounts",
+       "explain": "Nghĩa tiếng Việt: công ty tư vấn kế toán. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "gradually employ somebody",
+       "definition": "to hire people slowly, one step at a time",
+       "explain": "Nghĩa tiếng Việt: từng bước tuyển dụng ai. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "be willing to face difficulties",
+       "definition": "to be ready to deal with problems",
+       "explain": "Nghĩa tiếng Việt: sẵn sàng đối mặt với khó khăn. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "happen overnight",
+       "definition": "to occur very quickly, in a single night",
+       "explain": "Nghĩa tiếng Việt: xảy ra chỉ sau một đêm, xảy ra nhanh chóng. Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "eventually",
+       "definition": "in the end, after a long time",
+       "explain": "Nghĩa tiếng Việt: cuối cùng, rốt cuộc (sau một thời gian dài). Định nghĩa này mô tả đúng ý đó."
+      },
+      {
+       "word": "meaningful",
+       "definition": "having a purpose or importance",
+       "explain": "Nghĩa tiếng Việt: có ý nghĩa. Định nghĩa này mô tả đúng ý đó."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the word bank.",
+     "wordBank": [
+      "unemployed",
+      "letter of resignation",
+      "get a promotion",
+      "lay off",
+      "starting salary",
+      "pay rise",
+      "apply for",
+      "practical experience"
+     ],
+     "items": [
+      {
+       "q": "After the factory closed, hundreds of workers became ____.",
+       "answer": "unemployed",
+       "explain": "Chỗ trống cần “unemployed” (thất nghiệp) vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "He gave his boss a ____ and left in May.",
+       "answer": "letter of resignation",
+       "explain": "Chỗ trống cần “letter of resignation” (đơn xin thôi việc) vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "I hope to ____ next year because I have worked very hard.",
+       "answer": "get a promotion",
+       "explain": "Chỗ trống cần “get a promotion” (được thăng chức) vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "The company will ____ forty workers because sales have fallen.",
+       "answer": "lay off",
+       "explain": "Chỗ trống cần “lay off” () vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "The ____ was low, but the company offered free lunch and training.",
+       "answer": "starting salary",
+       "explain": "Chỗ trống cần “starting salary” (mức lương khởi điểm) vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "She got a ____ after a year, so she could finally afford a new phone.",
+       "answer": "pay rise",
+       "explain": "Chỗ trống cần “pay rise” (sự tăng lương) vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "Before you ____ the post, check that you meet the requirements.",
+       "answer": "apply for",
+       "explain": "Chỗ trống cần “apply for” (nộp đơn xin (việc, học bổng, visa)) vì phù hợp với ngữ cảnh của câu."
+      },
+      {
+       "q": "Working in a real kitchen gave him ____ that books could not.",
+       "answer": "practical experience",
+       "explain": "Chỗ trống cần “practical experience” (kinh nghiệm thực tế) vì phù hợp với ngữ cảnh của câu."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer (A-D).",
+     "items": [
+      {
+       "q": "Why was Lan out of work at twenty-three?",
+       "options": [
+        "She was sacked for lateness",
+        "Her company laid off a third of its staff",
+        "She resigned",
+        "She was ill"
+       ],
+       "answer": 1,
+       "explain": "Công ty cho khoảng một phần ba nhân viên nghỉ việc nên Lan mất việc."
+      },
+      {
+       "q": "What happened to Duc?",
+       "options": [
+        "He was given the sack",
+        "He was promoted",
+        "He opened a firm",
+        "He went abroad"
+       ],
+       "answer": 0,
+       "explain": "Bài viết nói Duc bị sa thải vì đi trễ quá thường xuyên."
+      },
+      {
+       "q": "Why did Lan resign?",
+       "options": [
+        "She hated her manager",
+        "She wanted a pay rise",
+        "She wanted to gain international experience",
+        "She was unemployed"
+       ],
+       "answer": 2,
+       "explain": "Lan muốn tích lũy kinh nghiệm quốc tế nên xin nghỉ việc."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "Lan was unemployed at the age of twenty-three.",
+       "answer": "True",
+       "explain": "Câu đầu bài viết nói rõ điều này."
+      },
+      {
+       "q": "Her starting salary was very high.",
+       "answer": "False",
+       "explain": "Bài nói lương khởi điểm “modest but fair”, tức khiêm tốn."
+      },
+      {
+       "q": "Lan moved to Germany to study.",
+       "answer": "Not Given",
+       "explain": "Bài chỉ nói Lan ở nước ngoài hai năm, không nói nước nào."
+      },
+      {
+       "q": "Lan's business became successful overnight.",
+       "answer": "False",
+       "explain": "Bài nói thành công không đến chỉ sau một đêm (did not happen overnight)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
