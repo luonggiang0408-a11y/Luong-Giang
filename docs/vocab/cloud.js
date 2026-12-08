@@ -103,7 +103,7 @@ const Cloud = {
     r.history = hist;
     if (a.reviews !== undefined || b.reviews !== undefined) r.reviews = Math.max(a.reviews || 0, b.reviews || 0);
     if (a.lapses !== undefined || b.lapses !== undefined) r.lapses = Math.max(a.lapses || 0, b.lapses || 0);
-    ['example', 'ipa', 'pos', 'audio', 'meaning'].forEach((f) => { if (!r[f] && o[f]) r[f] = o[f]; });
+    ['example', 'ipa', 'pos', 'audio', 'meaning', 'image'].forEach((f) => { if (!r[f] && o[f]) r[f] = o[f]; });
     if (hist.length !== (p.history || []).length) delete r.undo;
     const mod = Math.max(a.mod || 0, b.mod || 0);
     if (mod) r.mod = mod;

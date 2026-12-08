@@ -125,6 +125,7 @@ const App = {
     const over = due && w.schedule.length ? SRS.diffDays(t, w.schedule[0]) : 0;
     const lv = SRS.isNew(w) ? null : SRS.LEVELS[w.level];
     return `<div class="wcard" data-id="${w.id}">
+      ${w.image ? `<img class="wimg" src="${UI.esc(w.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ''}
       <div class="whead">
         <button class="spk" data-act="speak" title="Nghe phát âm" aria-label="Nghe phát âm">${I('volume', 16)}</button>
         <span class="wterm">${UI.esc(w.word)}</span>
@@ -207,6 +208,9 @@ App.views.words = function () {
       <label>Nghĩa tiếng Việt<input name="meaning" required value="${UI.esc(e ? e.meaning : '')}"></label>
       <label class="span2">Ví dụ (không bắt buộc)<input name="example" value="${UI.esc(e ? e.example : '')}"></label>
       <input type="hidden" name="audio" value="${UI.esc(e ? e.audio : '')}">
+      <input type="hidden" name="image" value="${UI.esc(e ? (e.image || '') : '')}">
+      <div class="imgbox span2"><div id="imgPrev" class="imgprev">${e && e.image ? `<img src="${UI.esc(e.image)}" alt="" referrerpolicy="no-referrer">` : '<span class="muted">Chưa có ảnh — web sẽ tự tìm khi bạn thêm từ</span>'}</div>
+        <div class="col"><button type="button" class="btn" data-act="formImg">${I('search', 15)} Chọn / đổi ảnh gợi nhớ</button>${e && e.image ? '<button type="button" class="btn ghost sm" data-act="formImgDel">Xoá ảnh</button>' : ''}</div></div>
       <div class="row span2">
         <button type="button" class="btn" data-act="lookup">Tự điền phiên âm + phát âm</button>
         <button class="btn primary">${e ? 'Lưu' : 'Thêm từ'}</button>
@@ -229,7 +233,7 @@ App.views.words = function () {
     <div class="table-wrap"><table class="tbl">
       <thead><tr><th>Từ</th><th>Phiên âm</th><th>Loại</th><th>Nghĩa</th><th>Ví dụ</th><th>Ngày thêm</th><th></th></tr></thead>
       <tbody>${pageRows.map((w) => {
-        return `<tr class="wcard-row" data-id="${w.id}"><td><button class="spk sm" data-act="speakRow">${I('volume', 16)}</button> <b>${UI.esc(w.word)}</b></td><td>${UI.esc(w.ipa)}</td><td>${UI.esc(UI.posAbbr(w.pos))}</td><td>${UI.esc(w.meaning)}</td>
+        return `<tr class="wcard-row" data-id="${w.id}"><td><button class="spk sm" data-act="speakRow">${I('volume', 16)}</button> <b>${UI.esc(w.word)}</b>${w.image ? ` <img class="wthumb" src="${UI.esc(w.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ''}</td><td>${UI.esc(w.ipa)}</td><td>${UI.esc(UI.posAbbr(w.pos))}</td><td>${UI.esc(w.meaning)}</td>
         <td class="excell">${w.example ? `<button class="spk sm" data-act="speakEx" aria-label="Nghe câu ví dụ">${I('volume', 16)}</button> <span class="exs">${UI.esc(w.example)}</span>` : '<a href="#" class="muted" data-act="editRow">+ thêm ví dụ</a>'}</td>
         <td class="nowrap">${w.added ? SRS.fmtFull(w.added) : '—'}</td>
         <td class="nowrap"><button class="icon" data-act="editRow" title="Sửa">${I('pen', 16)}</button><button class="icon" data-act="delRow" title="Xoá">${I('trash', 16)}</button></td></tr>`;
@@ -261,8 +265,17 @@ App.views.words = function () {
           if (oldKey && oldKey !== cur.word.trim().toLowerCase()) Store.data.deleted[oldKey] = Date.now();
           this.editing = null; UI.toast('Đã lưu');
         }
-        else if (!Store.addWord(f)) { UI.toast('Từ này đã có trong danh sách'); return; }
-        else UI.toast('Đã thêm “' + f.word + '”');
+        else {
+          const nw = Store.addWord(f);
+          if (!nw) { UI.toast('Từ này đã có trong danh sách'); return; }
+          UI.toast('Đã thêm “' + f.word + '”' + (f.image ? '' : ' — đang tìm ảnh gợi nhớ...'));
+          if (!f.image) {
+            Img.auto(nw.word).then((u) => {
+              if (u) { nw.image = u; nw.mod = Date.now(); Store.save(); UI.toast('Đã gắn ảnh gợi nhớ cho “' + nw.word + '”'); if (this.tab === 'words' && !this.editing) { const y = window.scrollY; this.render(); window.scrollTo(0, y); } }
+              else UI.toast('Chưa tìm được ảnh tự động cho “' + nw.word + '” — bấm vào từ để sửa và chọn ảnh.');
+            });
+          }
+        }
         Store.save(); this.render();
       });
     },
@@ -403,6 +416,39 @@ App.actions.delRow = function (el) {
   if (w && confirm('Xoá từ “' + w.word + '” và toàn bộ lịch ôn của nó?')) { Store.data.words = this.words().filter((x) => x !== w); Store.data.deleted[w.word.trim().toLowerCase()] = Date.now(); Store.save(); this.render(); }
 };
 
+App.imgPreview = function (url) {
+  const f = UI.$('#wordForm'); if (!f) return;
+  f.image.value = url || '';
+  UI.$('#imgPrev').innerHTML = url ? `<img src="${UI.esc(url)}" alt="" referrerpolicy="no-referrer">` : '<span class="muted">Chưa có ảnh</span>';
+};
+App.actions.formImg = function () {
+  const f = UI.$('#wordForm'); const word = f.word.value.trim();
+  if (!word) { UI.toast('Nhập từ vựng trước để tìm ảnh'); return; }
+  Img.openPicker({ word, current: f.image.value, onPick: (u) => this.imgPreview(u) });
+};
+App.actions.formImgDel = function () { this.imgPreview(''); };
+App.actions.fcPeek = function () { this.fc.peek = true; this.fcRender(true); };
+App.actions.fcImg = function (el, e) {
+  if (e) e.stopPropagation();
+  const w = this.byId(this.fc.ids[this.fc.i]); if (!w) return;
+  Img.openPicker({ word: w.word, current: w.image, onPick: (u) => { w.image = u; w.mod = Date.now(); Store.save(); this.fcRender(true); } });
+};
+// Tự tìm ảnh cho các từ chưa có ảnh (chỉ gắn khi chắc chắn khớp từ khoá)
+App.actions.autoImages = async function (btn) {
+  const todo = this.words().filter((w) => !w.image);
+  const out = UI.$('#imgOut'); let ok = 0, n = 0;
+  btn.disabled = true; this.imgStop = false;
+  for (const w of todo) {
+    if (this.imgStop || !UI.$('#imgOut')) break;
+    n++;
+    const u = await Img.auto(w.word);
+    if (u) { w.image = u; w.mod = Date.now(); ok++; if (ok % 15 === 0) Store.save(); }
+    out.textContent = `Đã xét ${n}/${todo.length} từ · gắn ảnh cho ${ok} từ`;
+    await new Promise((r) => setTimeout(r, 250));
+  }
+  Store.save(); btn.disabled = false;
+  if (UI.$('#imgOut')) out.textContent = `Xong: gắn ảnh cho ${ok}/${todo.length} từ. Các từ còn lại (từ trừu tượng, cụm từ) hãy chọn ảnh thủ công khi cần.`;
+};
 App.actions.lookup = async function () {
   const f = UI.$('#wordForm');
   const word = f.word.value.trim();
@@ -958,7 +1004,7 @@ App.actions.fcStart = function () {
 App.fcGo = function (i) {
   const F = this.fc;
   F.i = Math.max(0, Math.min(F.ids.length, i));
-  F.pickG = null;
+  F.pickG = null; F.peek = false;
   F.flipped = F.i < F.ids.length && F.done[F.ids[F.i]] !== undefined;   // thẻ đã chấm: hiện luôn đáp án
   this.fcRender();
 };
@@ -996,14 +1042,17 @@ App.fcRender = function (noSpeak) {
   const back = frontWord
     ? `${pos}<div class="fc-mean">${UI.esc(w.meaning)}</div>${w.example ? `<div class="ex">${UI.esc(w.example)} <button class="lnk" data-act="fcSpeakEx">${I('volume', 14)} Đọc ví dụ</button></div>` : ''}`
     : `<div class="fc-word">${UI.esc(w.word)}</div>${w.ipa ? `<div class="ipa">${UI.esc(w.ipa)}</div>` : ''}<button class="fc-spk" data-act="fcSpeak" aria-label="Nghe phát âm">${I('volume', 22)} <span>Nghe phát âm</span></button>${w.example ? `<div class="ex">${UI.esc(w.example)} <button class="lnk" data-act="fcSpeakEx">${I('volume', 14)} Đọc ví dụ</button></div>` : ''}`;
+  const imgTag = w.image ? `<img class="fc-img" src="${UI.esc(w.image)}" alt="" referrerpolicy="no-referrer">` : '';
+  const frontImg = w.image ? (F.peek || F.flipped ? imgTag : '<button class="lnk" data-act="fcPeek">' + I('search', 14) + ' Xem ảnh gợi ý</button>') : '';
+  const backImg = w.image ? (F.peek ? '' : imgTag) : '<button class="lnk" data-act="fcImg">+ Thêm ảnh gợi nhớ</button>';
   const lv = SRS.isNew(w) ? '' : `Mốc hiện tại: ${SRS.LEVELS[w.level].days} ngày · chấm lúc ${w.lastReviewed ? SRS.fmt(w.lastReviewed) : '—'}`;
   el.innerHTML = `<div class="fcbox">
     <div class="fc-top"><label class="check small"><input type="checkbox" data-act="fcSide" ${frontWord ? '' : 'checked'}> Mặt trước là nghĩa</label>
       <button class="icon" data-act="fcClose" title="Dừng (Esc)">${I('x', 16)}</button></div>
     <div class="track"><i style="width:${F.i / total * 100}%"></i></div>
     <div class="fc-card" data-act="fcFlip" data-id="${w.id}">
-      <div class="fc-face">${front}</div>
-      ${F.flipped ? `<hr><div class="fc-face">${back}</div>` : '<div class="muted fc-hint">Bấm vào thẻ hoặc phím Space để lật</div>'}
+      <div class="fc-face">${front}${frontImg}</div>
+      ${F.flipped ? `<hr><div class="fc-face">${back}${backImg}</div>` : '<div class="muted fc-hint">Bấm vào thẻ hoặc phím Space để lật</div>'}
       ${lv ? `<div class="fc-lv muted">${lv}</div>` : ''}
     </div>
     ${mine !== undefined ? `<p class="rated">Đã đánh dấu: <span class="tag ${SRS.LEVELS[mine].cls}">${SRS.LEVELS[mine].short}</span> → nhắc lại ${SRS.fmtFull(w.schedule[0] || SRS.today())}. Bấm mức khác để đổi.</p>` : ''}
@@ -1036,7 +1085,7 @@ App.actions.fcRate = function (el) {
   Object.assign(w, JSON.parse(F.snap[w.id]));
   SRS.rate(w, lv, SRS.today()); Store.save();
   F.done[w.id] = lv;
-  F.i = Math.min(F.ids.length, F.i + 1); F.pickG = null;
+  F.i = Math.min(F.ids.length, F.i + 1); F.pickG = null; F.peek = false;
   F.flipped = F.i < F.ids.length && F.done[F.ids[F.i]] !== undefined;
   this.refresh();                                   // cập nhật bảng, số liệu, biểu đồ; thẻ kế tiếp vẽ trong refresh
   const nw = this.byId(F.ids[F.i]); if (nw && !F.flipped && F.front === 'word') TTS.speakWord(nw);
@@ -1083,6 +1132,11 @@ App.views.settings = function () {
     <label>Giọng dự phòng<select id="voiceSel"><option value="">Tự chọn giọng tự nhiên nhất</option>${TTS.voices.map((v) => `<option value="${UI.esc(v.voiceURI)}" ${v.voiceURI === s.voice ? 'selected' : ''}>${UI.esc(v.name)} (${v.lang})</option>`).join('')}</select></label>
     <label>Tốc độ <span id="rateVal">${s.rate}</span><input id="rateRange" type="range" min="0.6" max="1.3" step="0.05" value="${s.rate}"></label>
     <button class="btn" data-act="testVoice">Nghe thử</button>
+  </section>
+  <section class="panel">
+    <h2>${I('search')} Ảnh gợi nhớ</h2>
+    <p class="muted">Từ mới thêm sẽ tự tìm ảnh (Wikipedia / Wikimedia Commons). Bấm nút dưới để tìm ảnh cho các từ cũ chưa có ảnh — chỉ gắn khi ảnh khớp rõ với từ (danh từ cụ thể như scarf, necklace, engineer); từ trừu tượng thì bạn chọn ảnh thủ công khi sửa từ hoặc ngay trong flashcard. Hiện có <b>${this.words().filter((w) => w.image).length}</b>/${this.words().length} từ có ảnh.</p>
+    <div class="row"><button class="btn primary" data-act="autoImages">Tự tìm ảnh cho các từ chưa có ảnh</button><span class="muted" id="imgOut"></span></div>
   </section>
   <section class="panel">
     <h2>${I('save')} Dữ liệu</h2>
