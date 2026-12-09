@@ -40,10 +40,13 @@ const Img = {
     return out;
   },
 
+  // Chỉ danh từ cụ thể mới minh hoạ được bằng ảnh (trạng từ, tính từ, cụm động từ như altogether, go wrong... thì không).
+  isConcrete(pos) { return /(^|[^a-z])(noun|n)([^a-z]|$)/i.test(String(pos || '')) && !/phrase|collocation|idiom/i.test(String(pos || '')); },
+
   // Tự chọn ảnh: chỉ nhận khi tiêu đề bài Wikipedia trùng đúng từ khoá (tránh gắn nhầm ảnh cho từ trừu tượng). Trả về '' nếu không chắc.
-  async auto(word) {
+  async auto(word, pos) {
     const q = this.clean(word);
-    if (!q || q.split(' ').length > 3) return '';
+    if (!q || q.split(' ').length > 2 || (pos !== undefined && !this.isConcrete(pos))) return '';
     try {
       const list = await this.wiki(q, 5);
       const base = (t) => t.replace(/\s*\(.*\)$/, '').toLowerCase();
@@ -75,15 +78,16 @@ const Img = {
   },
 
   // Hộp chọn ảnh. onPick(url) được gọi với đường dẫn ảnh mới ('' = xoá ảnh).
-  openPicker({ word, current, onPick }) {
+  openPicker({ word, pos, current, onPick }) {
     const old = document.getElementById('imgModal'); if (old) old.remove();
+    const concrete = pos === undefined || this.isConcrete(pos);
     const el = document.createElement('div');
     el.id = 'imgModal'; el.className = 'modal';
     el.innerHTML = `<div class="modal-box wide imgpick">
       <div class="fc-top"><h3 style="margin:0">Ảnh gợi nhớ cho “${UI.esc(word)}”</h3><button class="icon" id="ipClose" title="Đóng">${I('x', 16)}</button></div>
       <p class="muted">Chọn một ảnh bên dưới, hoặc đổi từ khoá tiếng Anh (ví dụ: <i>couple break up</i>), hoặc dùng ảnh của bạn.</p>
       <div class="row"><input id="ipQ" placeholder="Từ khoá tiếng Anh" value="${UI.esc(this.clean(word))}"><button class="btn primary" id="ipGo">Tìm ảnh</button></div>
-      <div id="ipRes" class="ipgrid"><span class="muted">Đang tìm...</span></div>
+      <div id="ipRes" class="ipgrid">${concrete ? '<span class="muted">Đang tìm...</span>' : '<span class="muted">Từ này không phải danh từ cụ thể (trạng từ, tính từ, động từ hoặc cụm từ) nên khó có ảnh sát nghĩa. Hãy nhập từ khoá gợi hình (ví dụ: “family” cho “altogether”) rồi bấm Tìm ảnh, hoặc tải ảnh của bạn.</span>'}</div>
       <div class="row"><label class="btn">${I('plus', 14)} Tải ảnh từ máy<input type="file" id="ipFile" accept="image/*" hidden></label>
         <input id="ipUrl" placeholder="hoặc dán đường dẫn ảnh (https://...)" style="flex:1;min-width:200px"><button class="btn" id="ipUse">Dùng đường dẫn</button>
         ${current ? '<button class="btn danger" id="ipDel">Xoá ảnh</button>' : ''}</div>
@@ -105,6 +109,6 @@ const Img = {
     $('#ipFile').onchange = async (e) => { const f = e.target.files[0]; if (!f) return; try { pick(await this.fileToDataUrl(f, 360)); } catch (err) { UI.toast(err.message); } };
     $('#ipUse').onclick = () => { const u = $('#ipUrl').value.trim(); if (/^https?:\/\//i.test(u)) pick(u); else UI.toast('Đường dẫn phải bắt đầu bằng http:// hoặc https://'); };
     const del = $('#ipDel'); if (del) del.onclick = () => pick('');
-    run();
+    if (concrete) run();
   },
 };

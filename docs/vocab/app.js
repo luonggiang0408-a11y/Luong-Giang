@@ -270,9 +270,9 @@ App.views.words = function () {
           if (!nw) { UI.toast('Từ này đã có trong danh sách'); return; }
           UI.toast('Đã thêm “' + f.word + '”' + (f.image ? '' : ' — đang tìm ảnh gợi nhớ...'));
           if (!f.image) {
-            Img.auto(nw.word).then((u) => {
+            Img.auto(nw.word, nw.pos).then((u) => {
               if (u) { nw.image = u; nw.mod = Date.now(); Store.save(); UI.toast('Đã gắn ảnh gợi nhớ cho “' + nw.word + '”'); if (this.tab === 'words' && !this.editing) { const y = window.scrollY; this.render(); window.scrollTo(0, y); } }
-              else UI.toast('Chưa tìm được ảnh tự động cho “' + nw.word + '” — bấm vào từ để sửa và chọn ảnh.');
+              else UI.toast(Img.isConcrete(nw.pos) ? 'Chưa tìm được ảnh khớp cho “' + nw.word + '” — bấm sửa từ để chọn ảnh.' : '“' + nw.word + '” không phải danh từ cụ thể nên không tự gắn ảnh. Bạn có thể tự chọn ảnh gợi hình khi sửa từ.');
             });
           }
         }
@@ -424,30 +424,37 @@ App.imgPreview = function (url) {
 App.actions.formImg = function () {
   const f = UI.$('#wordForm'); const word = f.word.value.trim();
   if (!word) { UI.toast('Nhập từ vựng trước để tìm ảnh'); return; }
-  Img.openPicker({ word, current: f.image.value, onPick: (u) => this.imgPreview(u) });
+  Img.openPicker({ word, pos: f.pos.value, current: f.image.value, onPick: (u) => this.imgPreview(u) });
 };
 App.actions.formImgDel = function () { this.imgPreview(''); };
 App.actions.fcPeek = function () { this.fc.peek = true; this.fcRender(true); };
 App.actions.fcImg = function (el, e) {
   if (e) e.stopPropagation();
   const w = this.byId(this.fc.ids[this.fc.i]); if (!w) return;
-  Img.openPicker({ word: w.word, current: w.image, onPick: (u) => { w.image = u; w.mod = Date.now(); Store.save(); this.fcRender(true); } });
+  Img.openPicker({ word: w.word, pos: w.pos, current: w.image, onPick: (u) => { w.image = u; w.mod = Date.now(); Store.save(); this.fcRender(true); } });
 };
 // Tự tìm ảnh cho các từ chưa có ảnh (chỉ gắn khi chắc chắn khớp từ khoá)
 App.actions.autoImages = async function (btn) {
-  const todo = this.words().filter((w) => !w.image);
+  const todo = this.words().filter((w) => !w.image && Img.isConcrete(w.pos));
   const out = UI.$('#imgOut'); let ok = 0, n = 0;
   btn.disabled = true; this.imgStop = false;
   for (const w of todo) {
     if (this.imgStop || !UI.$('#imgOut')) break;
     n++;
-    const u = await Img.auto(w.word);
+    const u = await Img.auto(w.word, w.pos);
     if (u) { w.image = u; w.mod = Date.now(); ok++; if (ok % 15 === 0) Store.save(); }
     out.textContent = `Đã xét ${n}/${todo.length} từ · gắn ảnh cho ${ok} từ`;
     await new Promise((r) => setTimeout(r, 250));
   }
   Store.save(); btn.disabled = false;
   if (UI.$('#imgOut')) out.textContent = `Xong: gắn ảnh cho ${ok}/${todo.length} từ. Các từ còn lại (từ trừu tượng, cụm từ) hãy chọn ảnh thủ công khi cần.`;
+};
+App.actions.clearAbstractImages = function () {
+  const ws = this.words().filter((w) => w.image && !Img.isConcrete(w.pos));
+  if (!ws.length) { UI.toast('Không có ảnh nào của từ không phải danh từ.'); return; }
+  if (!confirm('Xoá ảnh của ' + ws.length + ' từ không phải danh từ (trạng từ, tính từ, động từ, cụm từ...)? Ảnh của danh từ được giữ nguyên.')) return;
+  ws.forEach((w) => { w.image = ''; w.mod = Date.now(); });
+  Store.save(); UI.toast('Đã xoá ảnh của ' + ws.length + ' từ.'); this.render();
 };
 App.actions.lookup = async function () {
   const f = UI.$('#wordForm');
@@ -1036,23 +1043,20 @@ App.fcRender = function (noSpeak) {
   const mine = F.done[w.id];
   const frontWord = F.front === 'word';
   const pos = w.pos ? `<span class="pos">${UI.esc(UI.posAbbr(w.pos))}</span>` : '';
-  const front = frontWord
-    ? `<div class="fc-word">${UI.esc(w.word)}</div><div class="ipa">${w.ipa ? UI.esc(w.ipa) : ''}</div><button class="fc-spk" data-act="fcSpeak" aria-label="Nghe phát âm">${I('volume', 22)} <span>Nghe phát âm</span></button>`
-    : `<div class="fc-mean">${UI.esc(w.meaning)}</div>${pos}`;
-  const back = frontWord
-    ? `${pos}<div class="fc-mean">${UI.esc(w.meaning)}</div>${w.example ? `<div class="ex">${UI.esc(w.example)} <button class="lnk" data-act="fcSpeakEx">${I('volume', 14)} Đọc ví dụ</button></div>` : ''}`
-    : `<div class="fc-word">${UI.esc(w.word)}</div>${w.ipa ? `<div class="ipa">${UI.esc(w.ipa)}</div>` : ''}<button class="fc-spk" data-act="fcSpeak" aria-label="Nghe phát âm">${I('volume', 22)} <span>Nghe phát âm</span></button>${w.example ? `<div class="ex">${UI.esc(w.example)} <button class="lnk" data-act="fcSpeakEx">${I('volume', 14)} Đọc ví dụ</button></div>` : ''}`;
   const imgTag = w.image ? `<img class="fc-img" src="${UI.esc(w.image)}" alt="" referrerpolicy="no-referrer">` : '';
-  const frontImg = w.image ? (F.peek || F.flipped ? imgTag : '<button class="lnk" data-act="fcPeek">' + I('search', 14) + ' Xem ảnh gợi ý</button>') : '';
-  const backImg = w.image ? (F.peek ? '' : imgTag) : '<button class="lnk" data-act="fcImg">+ Thêm ảnh gợi nhớ</button>';
+  const imgPart = (show) => (w.image ? (show ? imgTag : '<button class="lnk" data-act="fcPeek">' + I('search', 14) + ' Xem ảnh gợi ý</button>') : '<button class="lnk" data-act="fcImg">+ Thêm ảnh cho từ</button>');
+  const wordFace = (show) => `<div class="fc-word">${UI.esc(w.word)}</div><div class="ipa">${w.ipa ? UI.esc(w.ipa) : ''}</div><button class="fc-spk" data-act="fcSpeak" aria-label="Nghe phát âm">${I('volume', 22)} <span>Nghe phát âm</span></button>${imgPart(show)}`;
+  const exLine = w.example ? `<div class="ex">${UI.esc(w.example)} <button class="lnk" data-act="fcSpeakEx">${I('volume', 14)} Đọc ví dụ</button></div>` : '';
+  const front = frontWord ? wordFace(F.peek || F.flipped) : `<div class="fc-mean">${UI.esc(w.meaning)}</div>${pos}`;
+  const back = frontWord ? `${pos}<div class="fc-mean">${UI.esc(w.meaning)}</div>${exLine}` : `${wordFace(true)}${exLine}`;
   const lv = SRS.isNew(w) ? '' : `Mốc hiện tại: ${SRS.LEVELS[w.level].days} ngày · chấm lúc ${w.lastReviewed ? SRS.fmt(w.lastReviewed) : '—'}`;
   el.innerHTML = `<div class="fcbox">
     <div class="fc-top"><label class="check small"><input type="checkbox" data-act="fcSide" ${frontWord ? '' : 'checked'}> Mặt trước là nghĩa</label>
       <button class="icon" data-act="fcClose" title="Dừng (Esc)">${I('x', 16)}</button></div>
     <div class="track"><i style="width:${F.i / total * 100}%"></i></div>
     <div class="fc-card" data-act="fcFlip" data-id="${w.id}">
-      <div class="fc-face">${front}${frontImg}</div>
-      ${F.flipped ? `<hr><div class="fc-face">${back}${backImg}</div>` : '<div class="muted fc-hint">Bấm vào thẻ hoặc phím Space để lật</div>'}
+      <div class="fc-face">${front}</div>
+      ${F.flipped ? `<hr><div class="fc-face">${back}</div>` : '<div class="muted fc-hint">Bấm vào thẻ hoặc phím Space để lật</div>'}
       ${lv ? `<div class="fc-lv muted">${lv}</div>` : ''}
     </div>
     ${mine !== undefined ? `<p class="rated">Đã đánh dấu: <span class="tag ${SRS.LEVELS[mine].cls}">${SRS.LEVELS[mine].short}</span> → nhắc lại ${SRS.fmtFull(w.schedule[0] || SRS.today())}. Bấm mức khác để đổi.</p>` : ''}
@@ -1136,7 +1140,7 @@ App.views.settings = function () {
   <section class="panel">
     <h2>${I('search')} Ảnh gợi nhớ</h2>
     <p class="muted">Từ mới thêm sẽ tự tìm ảnh (Wikipedia / Wikimedia Commons). Bấm nút dưới để tìm ảnh cho các từ cũ chưa có ảnh — chỉ gắn khi ảnh khớp rõ với từ (danh từ cụ thể như scarf, necklace, engineer); từ trừu tượng thì bạn chọn ảnh thủ công khi sửa từ hoặc ngay trong flashcard. Hiện có <b>${this.words().filter((w) => w.image).length}</b>/${this.words().length} từ có ảnh.</p>
-    <div class="row"><button class="btn primary" data-act="autoImages">Tự tìm ảnh cho các từ chưa có ảnh</button><span class="muted" id="imgOut"></span></div>
+    <div class="row"><button class="btn primary" data-act="autoImages">Tự tìm ảnh cho danh từ chưa có ảnh</button><button class="btn" data-act="clearAbstractImages">Xoá ảnh của từ không phải danh từ</button><span class="muted" id="imgOut"></span></div>
   </section>
   <section class="panel">
     <h2>${I('save')} Dữ liệu</h2>
