@@ -1,0 +1,1466 @@
+{
+ "words": [
+  {
+   "word": "have got st on st",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "dính cái gì trên cái gì"
+  },
+  {
+   "word": "smart",
+   "ipa": "/smɑːrt/",
+   "pos": "Adj",
+   "meaning": "lịch sự, chỉnh tề"
+  },
+  {
+   "word": "well-dressed",
+   "ipa": "/ˌwelˈdrest/",
+   "pos": "Adj",
+   "meaning": "ăn mặc đẹp, chỉnh tề"
+  },
+  {
+   "word": "smartly dressed",
+   "ipa": "/ˌsmɑːrt.li ˈdrest/",
+   "pos": "Adj",
+   "meaning": "ăn mặc chỉnh tề"
+  },
+  {
+   "word": "top",
+   "ipa": "/tɑːp/",
+   "pos": "Noun",
+   "meaning": "áo mặc phần trên"
+  },
+  {
+   "word": "clam",
+   "ipa": "/klæm/",
+   "pos": "Noun",
+   "meaning": "nghêu/ngao"
+  },
+  {
+   "word": "larger amounts of money",
+   "ipa": "/ˈlɑː.dʒər əˈmaʊnts/",
+   "pos": "Phrase N",
+   "meaning": "số tiền lớn hơn"
+  },
+  {
+   "word": "one by one",
+   "ipa": "/ˌwʌn baɪ ˈwʌn/",
+   "pos": "Phrase V",
+   "meaning": "lần lượt, từng cái một"
+  },
+  {
+   "word": "all the way through",
+   "ipa": "/ˌɔːl ðə weɪ ˈθruː/",
+   "pos": "Collocation",
+   "meaning": "xuyên suốt, từ đầu đến cuối"
+  },
+  {
+   "word": "the whole process",
+   "ipa": "/ðə həʊl ˈprəʊ.ses/",
+   "pos": "Phrase N",
+   "meaning": "toàn bộ quá trình"
+  },
+  {
+   "word": "be nowhere to park",
+   "ipa": "/ˈnəʊweə tə pɑːk/",
+   "pos": "Collocation",
+   "meaning": "không có chỗ đậu xe"
+  },
+  {
+   "word": "get to work",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "thời điểm đến nơi"
+  },
+  {
+   "word": "scenery",
+   "ipa": "/ˈsiː.nər.i/",
+   "pos": "Noun",
+   "meaning": "phong cảnh"
+  },
+  {
+   "word": "hopeless",
+   "ipa": "/ˈhəʊp.ləs/",
+   "pos": "Adj",
+   "meaning": "rất tệ, không hiệu quả; vô vọng"
+  },
+  {
+   "word": "lorry / truck",
+   "ipa": "/ˈlɒr.i/ /trʌk/",
+   "pos": "Noun",
+   "meaning": "xe tải (BrE / AmE)"
+  },
+  {
+   "word": "van",
+   "ipa": "/væn/",
+   "pos": "Noun",
+   "meaning": "xe tải nhỏ, xe van"
+  },
+  {
+   "word": "pilot",
+   "ipa": "/ˈpaɪ.lət/",
+   "pos": "Noun",
+   "meaning": "phi công"
+  },
+  {
+   "word": "fare",
+   "ipa": "/feər/",
+   "pos": "Noun",
+   "meaning": "giá vé, tiền cước"
+  },
+  {
+   "word": "bus fare / train fare",
+   "ipa": "/ˈbʌs feər/ /ˈtreɪn feər/",
+   "pos": "Phrase N",
+   "meaning": "giá vé xe buýt / tàu hỏa"
+  },
+  {
+   "word": "airfare",
+   "ipa": "/ˈeə.feər/",
+   "pos": "Noun",
+   "meaning": "giá vé máy bay"
+  },
+  {
+   "word": "get on bus/ coach/ train/ plane",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "lên xe buýt, tàu, máy bay"
+  },
+  {
+   "word": "get off bus/ coach/ train/ plane",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "xuống xe buýt, tàu, máy bay"
+  },
+  {
+   "word": "get into car/ taxi",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "lên xe taxi/ lên xe ô tô"
+  },
+  {
+   "word": "get out of car/ taxi",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "xuống xe taxi/ lên xe ô tô"
+  },
+  {
+   "word": "get / catch the bus",
+   "ipa": "/ɡet/ /kætʃ ðə bʌs/",
+   "pos": "Collocation",
+   "meaning": "bắt, đi xe buýt"
+  },
+  {
+   "word": "get / catch the train",
+   "ipa": "/ɡet/ /kætʃ ðə treɪn/",
+   "pos": "Collocation",
+   "meaning": "bắt tàu, đi tàu"
+  },
+  {
+   "word": "go by bus / train / plane",
+   "ipa": "/ɡəʊ baɪ/",
+   "pos": "Collocation",
+   "meaning": "đi bằng xe buýt / tàu / máy bay"
+  },
+  {
+   "word": "fly",
+   "ipa": "/flaɪ/",
+   "pos": "Verb",
+   "meaning": "bay, đi bằng máy bay"
+  },
+  {
+   "word": "miss the train / bus",
+   "ipa": "/mɪs ðə treɪn/ /mɪs ðə bʌs/",
+   "pos": "Collocation",
+   "meaning": "lỡ tàu / xe buýt"
+  },
+  {
+   "word": "the main road",
+   "ipa": "/ðə meɪn rəʊd/",
+   "pos": "Noun",
+   "meaning": "đường chính, đường lớn"
+  },
+  {
+   "word": "be injured",
+   "ipa": "/ˈɪndʒə/",
+   "pos": "Verb",
+   "meaning": "bị thương"
+  },
+  {
+   "word": "state education",
+   "ipa": "/ˌsteɪt ˌedjuˈkeɪʃn/",
+   "pos": "Noun",
+   "meaning": "giáo dục công lập"
+  },
+  {
+   "word": "secondary school",
+   "ipa": "/ˈsekəndri skuːl/",
+   "pos": "Noun",
+   "meaning": "trường trung học"
+  },
+  {
+   "word": "vocational training",
+   "ipa": "/vəʊˈkeɪʃənl ˈtreɪnɪŋ/",
+   "pos": "Noun",
+   "meaning": "đào tạo nghề"
+  },
+  {
+   "word": "dress (the way you want)",
+   "ipa": "/dres/",
+   "pos": "Verb",
+   "meaning": "ăn mặc (theo ý mình)"
+  },
+  {
+   "word": "make yourself understood",
+   "ipa": "/meɪk jɔːˈself ˌʌndəˈstʊd/",
+   "pos": "Collocation",
+   "meaning": "diễn đạt để người khác hiểu mình"
+  },
+  {
+   "word": "increase your vocabulary",
+   "ipa": "/ɪnˈkriːs jɔː vəˈkæbjələri/",
+   "pos": "Collocation",
+   "meaning": "mở rộng vốn từ"
+  },
+  {
+   "word": "get things wrong",
+   "ipa": "/ɡet θɪŋz rɒŋ/",
+   "pos": "Phrase V",
+   "meaning": "làm sai, hiểu sai cái gì"
+  },
+  {
+   "word": "pick things up",
+   "ipa": "/pɪk θɪŋz ʌp/",
+   "pos": "Phrase V",
+   "meaning": "học được (một cách tự nhiên, không cố gắng)"
+  },
+  {
+   "word": "in particular",
+   "ipa": "/ɪn pəˈtɪkjələ/",
+   "pos": "Collocation",
+   "meaning": "đặc biệt là, cụ thể là"
+  },
+  {
+   "word": "do your best",
+   "ipa": "/duː jɔː best/",
+   "pos": "Verb phrase",
+   "meaning": "cố gắng hết sức"
+  },
+  {
+   "word": "try your best",
+   "ipa": "/traɪ jɔː best/",
+   "pos": "Verb phrase",
+   "meaning": "cố gắng hết sức (đồng nghĩa với do your best)"
+  },
+  {
+   "word": "hard work",
+   "ipa": "/hɑːd wɜːk/",
+   "pos": "Noun phrase",
+   "meaning": "việc đòi hỏi nhiều nỗ lực"
+  },
+  {
+   "word": "exam preparation",
+   "ipa": "/ˌprepəˈreɪʃn/",
+   "pos": "Noun",
+   "meaning": "việc chuẩn bị / luyện thi"
+  },
+  {
+   "word": "up to",
+   "ipa": "/ˈsʌbdʒɪkt/",
+   "pos": "Noun",
+   "meaning": "tối đa"
+  },
+  {
+   "word": "builder",
+   "ipa": "/ˈbɪldə/",
+   "pos": "Noun",
+   "meaning": "thợ xây (xây hoặc sửa nhà)"
+  },
+  {
+   "word": "carpenter",
+   "ipa": "/ˈkɑːpəntə/",
+   "pos": "Noun",
+   "meaning": "thợ mộc"
+  },
+  {
+   "word": "plumber",
+   "ipa": "/ˈplʌmə/",
+   "pos": "Noun",
+   "meaning": "thợ sửa ống nước"
+  },
+  {
+   "word": "electrician",
+   "ipa": "/ɪˌlekˈtrɪʃn/",
+   "pos": "Noun",
+   "meaning": "thợ điện"
+  },
+  {
+   "word": "tailor",
+   "ipa": "/ˈteɪlə/",
+   "pos": "Noun",
+   "meaning": "thợ may (may hoặc sửa quần áo)"
+  },
+  {
+   "word": "mechanic",
+   "ipa": "/məˈkænɪk/",
+   "pos": "Noun",
+   "meaning": "thợ sửa xe (ô tô, xe máy)"
+  },
+  {
+   "word": "repair something",
+   "ipa": "/rɪˈpeə/",
+   "pos": "Verb",
+   "meaning": "sửa chữa (đồ vật lớn, máy móc; hơi trang trọng)"
+  },
+  {
+   "word": "fix something",
+   "ipa": "/fɪks/",
+   "pos": "Verb",
+   "meaning": "sửa (thông dụng, dùng thay repair)"
+  },
+  {
+   "word": "mend something",
+   "ipa": "/mend/",
+   "pos": "Verb",
+   "meaning": "vá, sửa (đồ nhỏ, quần áo) - có thể có nghĩa chữa lành"
+  },
+  {
+   "word": "be damaged / be broken",
+   "ipa": "/ˈdæmɪdʒd/ /ˈbrəʊkən/",
+   "pos": "Adjective",
+   "meaning": "bị hư hỏng, bị vỡ"
+  },
+  {
+   "word": "control the financial situation of somebody/something",
+   "ipa": "/kənˈtrəʊl ðə faɪˈnænʃl ˌsɪtʃuˈeɪʃn əv/",
+   "pos": "Verb phrase",
+   "meaning": "kiểm soát tình hình tài chính của ai/cái gì"
+  },
+  {
+   "word": "give a lecture",
+   "ipa": "/ɡɪv ə ˈlektʃə/",
+   "pos": "Verb phrase",
+   "meaning": "giảng bài, thuyết giảng"
+  },
+  {
+   "word": "represent somebody",
+   "ipa": "/ˌreprɪˈzent/",
+   "pos": "Verb",
+   "meaning": "đại diện cho ai (về mặt pháp lý)"
+  },
+  {
+   "word": "plan the building of something",
+   "ipa": "/plæn ðə ˈbɪldɪŋ əv/",
+   "pos": "Verb phrase",
+   "meaning": "lên kế hoạch xây dựng cái gì (đường, cầu, máy móc)"
+  },
+  {
+   "word": "treat somebody",
+   "ipa": "/triːt/",
+   "pos": "Verb",
+   "meaning": "điều trị, chữa cho ai (người hoặc động vật)"
+  },
+  {
+   "word": "vet",
+   "ipa": "/vet/",
+   "pos": "Noun",
+   "meaning": "bác sĩ thú y"
+  },
+  {
+   "word": "operate on somebody",
+   "ipa": "/ˈɒpəreɪt ɒn/",
+   "pos": "Verb phrase",
+   "meaning": "phẫu thuật, mổ cho ai"
+  },
+  {
+   "word": "the emergency services",
+   "ipa": "/ði ɪˈmɜːdʒənsi ˈsɜːvɪsɪz/",
+   "pos": "Noun phrase",
+   "meaning": "các dịch vụ khẩn cấp (cảnh sát, cứu hỏa, cấp cứu)"
+  },
+  {
+   "word": "join the army",
+   "ipa": "/dʒɔɪn ði ˈɑːmi/",
+   "pos": "Verb phrase",
+   "meaning": "nhập ngũ, gia nhập quân đội"
+  },
+  {
+   "word": "soldier",
+   "ipa": "/ˈsəʊldʒə/",
+   "pos": "Noun",
+   "meaning": "binh sĩ (trong the army)"
+  },
+  {
+   "word": "sailor",
+   "ipa": "/ˈseɪlə/",
+   "pos": "Noun",
+   "meaning": "thủy thủ (trong the navy)"
+  },
+  {
+   "word": "police officer",
+   "ipa": "/pəˈliːs ˈɒfɪsə/",
+   "pos": "Noun",
+   "meaning": "cảnh sát (trong the police force)"
+  },
+  {
+   "word": "firefighter / fireman",
+   "ipa": "/ˈfaɪəfaɪtə/ /ˈfaɪəmən/",
+   "pos": "Noun",
+   "meaning": "lính cứu hỏa (trong the fire brigade)"
+  },
+  {
+   "word": "time off",
+   "ipa": "/taɪm ɒf/",
+   "pos": "Noun phrase",
+   "meaning": "thời gian nghỉ (không đi làm)"
+  },
+  {
+   "word": "take time off",
+   "ipa": "",
+   "pos": "Verb",
+   "meaning": "Nghỉ làm/nghỉ học"
+  },
+  {
+   "word": "take a day off",
+   "ipa": "",
+   "pos": "Verb",
+   "meaning": "Nghỉ một ngày"
+  },
+  {
+   "word": "search hack",
+   "ipa": "/sɜːtʃ hæk/",
+   "pos": "Noun",
+   "meaning": "mẹo tìm kiếm"
+  },
+  {
+   "word": "search engine",
+   "ipa": "/ˈsɜːtʃ ˌendʒɪn/",
+   "pos": "Noun",
+   "meaning": "công cụ tìm kiếm"
+  },
+  {
+   "word": "surface something",
+   "ipa": "/ˈsɜːfɪs/",
+   "pos": "Verb",
+   "meaning": "đưa cái gì lên, làm hiện ra trong kết quả"
+  },
+  {
+   "word": "put something in quotation marks",
+   "ipa": "/pʊt … ɪn kwəʊˈteɪʃn mɑːks/",
+   "pos": "Verb phrase",
+   "meaning": "đặt cái gì trong dấu ngoặc kép"
+  },
+  {
+   "word": "take something a step further",
+   "ipa": "/teɪk … ə step ˈfɜːðə(r)/",
+   "pos": "Verb phrase",
+   "meaning": "phát triển, đẩy cái gì đi xa hơn một bước"
+  },
+  {
+   "word": "specify something",
+   "ipa": "/ˈspesɪfaɪ/",
+   "pos": "Verb",
+   "meaning": "nêu rõ, chỉ định cái gì"
+  },
+  {
+   "word": "specific",
+   "ipa": "/spəˈsɪfɪk/",
+   "pos": "Adjective",
+   "meaning": "cụ thể, rõ ràng"
+  },
+  {
+   "word": "exclude something from something",
+   "ipa": "/ɪkˈskluːd … frəm/",
+   "pos": "Verb phrase",
+   "meaning": "loại cái gì khỏi cái gì"
+  },
+  {
+   "word": "have something in mind",
+   "ipa": "/hæv … ɪn maɪnd/",
+   "pos": "Verb phrase",
+   "meaning": "đã nghĩ sẵn trong đầu cái gì"
+  },
+  {
+   "word": "get an ideal salary",
+   "ipa": "/aɪˈdɪəl ˈsæləri/",
+   "pos": "Verb phrase",
+   "meaning": "đạt được mức lương lý tưởng"
+  },
+  {
+   "word": "set up a job alert",
+   "ipa": "/set ʌp ə dʒɒb əˈlɜːt/",
+   "pos": "Verb phrase",
+   "meaning": "cài đặt thông báo việc làm"
+  },
+  {
+   "word": "be among the first to do something",
+   "ipa": "/bi əˈmʌŋ ðə fɜːst tə/",
+   "pos": "Phrase",
+   "meaning": "nằm trong số những người đầu tiên làm gì"
+  },
+  {
+   "word": "be more likely to do something",
+   "ipa": "/bi mɔː ˈlaɪkli tə/",
+   "pos": "Phrase",
+   "meaning": "có nhiều khả năng làm gì hơn"
+  }
+ ],
+ "passages": [
+  {
+   "title": "Getting Around: From Traffic Jams to Train Windows",
+   "text": "Getting around my home town used to be a nightmare. When I drove to the office, I was already exhausted by the time I **got to work**. The traffic on **the main road** was terrible, and there **was nowhere to park** near the city centre. Last year a **lorry** crashed into a **van** at the crossroads, and the van driver **was injured**. The road stayed closed for hours, and I decided that my plan of driving every day was **hopeless**.\n\nNow I **go by train**. I walk to the station and **get on the train** with a cheap ticket. A single **fare** is small, and the **train fare** is much lower than the cost of petrol, so I save money. I also enjoy the **scenery** through the window. When it rains, I **catch the bus** to the station, and the **bus fare** is only a few coins. If I **miss the train**, I simply **catch the train** twenty minutes later. At my stop, I **get off the train** and walk the rest of the way.\n\nHolidays are different. My cousin is a **pilot**, and he says that **airfare** goes up sharply in summer, so he always books early. We usually **fly** to the coast. After landing, we **get into a taxi**, and when we reach the hotel we **get out of the taxi** and carry our bags upstairs. Last week a **truck** blocked the hotel entrance, so we waited for ten minutes, but nobody complained. Then we were free to leave the stress of the journey behind and enjoy the sea.",
+   "summary_vi": "Người kể chuyện chuyển từ lái xe đi làm đầy kẹt xe sang đi tàu, xe buýt và máy bay, nhờ vậy tiết kiệm tiền và thoải mái hơn.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase to its definition.",
+     "items": [
+      {
+       "word": "be nowhere to park",
+       "definition": "there is no place where you can leave your vehicle",
+       "explain": "Nghĩa tiếng Việt: không có chỗ đậu xe."
+      },
+      {
+       "word": "get to work",
+       "definition": "the moment when you arrive at your job",
+       "explain": "Nghĩa tiếng Việt: thời điểm đến nơi."
+      },
+      {
+       "word": "scenery",
+       "definition": "the natural features of a place, such as hills and fields, seen in the view",
+       "explain": "Nghĩa tiếng Việt: phong cảnh."
+      },
+      {
+       "word": "hopeless",
+       "definition": "very bad or without any hope of success",
+       "explain": "Nghĩa tiếng Việt: rất tệ, không hiệu quả; vô vọng."
+      },
+      {
+       "word": "lorry / truck",
+       "definition": "a large road vehicle used to carry goods",
+       "explain": "Nghĩa tiếng Việt: xe tải (BrE / AmE)."
+      },
+      {
+       "word": "van",
+       "definition": "a medium-sized covered vehicle used to carry goods or people",
+       "explain": "Nghĩa tiếng Việt: xe tải nhỏ, xe van."
+      },
+      {
+       "word": "pilot",
+       "definition": "a person who flies an aircraft",
+       "explain": "Nghĩa tiếng Việt: phi công."
+      },
+      {
+       "word": "fare",
+       "definition": "the money you pay to travel by bus, train, plane or taxi",
+       "explain": "Nghĩa tiếng Việt: giá vé, tiền cước."
+      },
+      {
+       "word": "bus fare / train fare",
+       "definition": "the price of a ticket for a bus or a train",
+       "explain": "Nghĩa tiếng Việt: giá vé xe buýt / tàu hỏa."
+      },
+      {
+       "word": "airfare",
+       "definition": "the price of a plane ticket",
+       "explain": "Nghĩa tiếng Việt: giá vé máy bay."
+      },
+      {
+       "word": "get on bus/ coach/ train/ plane",
+       "definition": "to enter and board public transport",
+       "explain": "Nghĩa tiếng Việt: lên xe buýt, tàu, máy bay."
+      },
+      {
+       "word": "get off bus/ coach/ train/ plane",
+       "definition": "to leave public transport at the end of a journey",
+       "explain": "Nghĩa tiếng Việt: xuống xe buýt, tàu, máy bay."
+      },
+      {
+       "word": "get into car/ taxi",
+       "definition": "to enter a small vehicle and sit down",
+       "explain": "Nghĩa tiếng Việt: lên xe taxi/ lên xe ô tô."
+      },
+      {
+       "word": "get out of car/ taxi",
+       "definition": "to leave a small vehicle",
+       "explain": "Nghĩa tiếng Việt: xuống xe taxi/ lên xe ô tô."
+      },
+      {
+       "word": "get / catch the bus",
+       "definition": "to take a bus as a passenger",
+       "explain": "Nghĩa tiếng Việt: bắt, đi xe buýt."
+      },
+      {
+       "word": "get / catch the train",
+       "definition": "to take a train as a passenger",
+       "explain": "Nghĩa tiếng Việt: bắt tàu, đi tàu."
+      },
+      {
+       "word": "go by bus / train / plane",
+       "definition": "to travel using a bus, train or plane",
+       "explain": "Nghĩa tiếng Việt: đi bằng xe buýt / tàu / máy bay."
+      },
+      {
+       "word": "fly",
+       "definition": "to travel through the air in a plane",
+       "explain": "Nghĩa tiếng Việt: bay, đi bằng máy bay."
+      },
+      {
+       "word": "miss the train / bus",
+       "definition": "to arrive too late to board the transport",
+       "explain": "Nghĩa tiếng Việt: lỡ tàu / xe buýt."
+      },
+      {
+       "word": "the main road",
+       "definition": "the largest and most important street or road in an area",
+       "explain": "Nghĩa tiếng Việt: đường chính, đường lớn."
+      },
+      {
+       "word": "be injured",
+       "definition": "to be hurt in an accident",
+       "explain": "Nghĩa tiếng Việt: bị thương."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the box.",
+     "wordBank": [
+      "pilot",
+      "scenery",
+      "lorry",
+      "miss the train",
+      "is nowhere to park",
+      "get off",
+      "airfare",
+      "was injured"
+     ],
+     "items": [
+      {
+       "q": "The ____ landed the plane safely despite the strong wind.",
+       "answer": "pilot",
+       "explain": "Phi công là người điều khiển máy bay."
+      },
+      {
+       "q": "From the hilltop we enjoyed the beautiful ____ of green rice fields.",
+       "answer": "scenery",
+       "explain": "Scenery là phong cảnh thiên nhiên."
+      },
+      {
+       "q": "A large ____ carried tons of sand to the building site.",
+       "answer": "lorry",
+       "explain": "Lorry là xe tải lớn chở hàng."
+      },
+      {
+       "q": "Tom overslept, so he had to ____ and wait for the next one.",
+       "answer": "miss the train",
+       "explain": "Lỡ tàu = miss the train."
+      },
+      {
+       "q": "In the Old Quarter there ____, so I leave my car at home.",
+       "answer": "is nowhere to park",
+       "explain": "Không có chỗ đậu xe = be nowhere to park."
+      },
+      {
+       "q": "When the bus stopped, all the children began to ____ the bus.",
+       "answer": "get off",
+       "explain": "Xuống xe buýt = get off the bus."
+      },
+      {
+       "q": "An ____ to Singapore is cheaper if you book three months ahead.",
+       "answer": "airfare",
+       "explain": "Airfare là giá vé máy bay."
+      },
+      {
+       "q": "He ____ in a bike accident and spent a week in hospital.",
+       "answer": "was injured",
+       "explain": "Bị thương = be injured; ở đây dùng quá khứ was injured."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer, a, b, c or d.",
+     "items": [
+      {
+       "q": "Why did the writer stop driving to work?",
+       "options": [
+        "The car was too expensive",
+        "Traffic, parking and an accident made it hopeless",
+        "The office moved",
+        "The writer lost a licence"
+       ],
+       "answer": 1,
+       "explain": "Đoạn 1 nêu kẹt xe, không có chỗ đậu và vụ tai nạn khiến việc lái xe là vô vọng."
+      },
+      {
+       "q": "What does the writer like about the train?",
+       "options": [
+        "It is faster than a plane",
+        "It is free",
+        "The low fare and the scenery",
+        "It never runs late"
+       ],
+       "answer": 2,
+       "explain": "Tác giả nói giá vé thấp và thích phong cảnh ngoài cửa sổ."
+      },
+      {
+       "q": "What does the writer's cousin say about airfare?",
+       "options": [
+        "It rises in summer",
+        "It is always cheap",
+        "It falls at weekends",
+        "It includes taxis"
+       ],
+       "answer": 0,
+       "explain": "Anh họ nói airfare tăng mạnh vào mùa hè."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "A lorry hit a van at the crossroads last year.",
+       "answer": "True",
+       "explain": "Bài viết nói một chiếc lorry đâm vào một chiếc van."
+      },
+      {
+       "q": "The writer still drives to the office every day.",
+       "answer": "False",
+       "explain": "Tác giả hiện đi tàu, không lái xe mỗi ngày."
+      },
+      {
+       "q": "The writer's cousin works as a taxi driver.",
+       "answer": "False",
+       "explain": "Anh họ là phi công (pilot), không phải tài xế taxi."
+      },
+      {
+       "q": "The writer plans to buy a new car next year.",
+       "answer": "Not Given",
+       "explain": "Bài không nói gì về việc mua xe mới."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Linh's Road from Classroom to Career",
+   "text": "Linh grew up in a small town and went to school in the **state education** system until the end of **secondary school**. Instead of going to university, she chose **vocational training** in hotel management because she wanted to **get an ideal salary** in tourism. English was essential, and at first she found it difficult to **make herself understood** by foreign guests.\n\nHer teacher gave her simple advice. \"You must **increase your vocabulary**,\" he said. \"You will **get things wrong** sometimes, but that is normal. Most people **pick things up** by listening to songs, films and real conversations. Listen **all the way through** a programme instead of stopping after one minute. **In particular**, write down useful phrases and review them **one by one**.\"\n\nLinh knew that learning is **hard work**. Her course included **exam preparation**, and students could take **up to** three practice tests a month. \"Just **do your best**,\" her teacher repeated, \"and **try your best** even on the days when you feel tired.\" She slowly understood that **the whole process** takes patience: reading, listening, speaking and writing all have to grow together.\n\nTo look for work, Linh decided to **set up a job alert** on a recruitment website. Graduates who **are among the first to** apply usually have an advantage, and candidates who **are more likely to** be invited for an interview are those with clear, confident English. Last month she received her first alert, wrote a short application and, a week later, was asked to come in for a meeting.",
+   "summary_vi": "Linh học trường công, theo học nghề khách sạn, nỗ lực nâng cao tiếng Anh theo lời khuyên của thầy và dùng thông báo việc làm để tìm việc.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase to its definition.",
+     "items": [
+      {
+       "word": "state education",
+       "definition": "schooling that is paid for and run by the government",
+       "explain": "Nghĩa tiếng Việt: giáo dục công lập."
+      },
+      {
+       "word": "secondary school",
+       "definition": "a school for students after primary school, usually aged 11 to 18",
+       "explain": "Nghĩa tiếng Việt: trường trung học."
+      },
+      {
+       "word": "vocational training",
+       "definition": "training for a practical job or skilled trade",
+       "explain": "Nghĩa tiếng Việt: đào tạo nghề."
+      },
+      {
+       "word": "make yourself understood",
+       "definition": "to explain your ideas clearly so that other people understand you",
+       "explain": "Nghĩa tiếng Việt: diễn đạt để người khác hiểu mình."
+      },
+      {
+       "word": "increase your vocabulary",
+       "definition": "to learn more words in a language",
+       "explain": "Nghĩa tiếng Việt: mở rộng vốn từ."
+      },
+      {
+       "word": "get things wrong",
+       "definition": "to make mistakes or misunderstand something",
+       "explain": "Nghĩa tiếng Việt: làm sai, hiểu sai cái gì."
+      },
+      {
+       "word": "pick things up",
+       "definition": "to learn something naturally without trying very hard",
+       "explain": "Nghĩa tiếng Việt: học được (một cách tự nhiên, không cố gắng)."
+      },
+      {
+       "word": "in particular",
+       "definition": "especially; used to give an important example",
+       "explain": "Nghĩa tiếng Việt: đặc biệt là, cụ thể là."
+      },
+      {
+       "word": "do your best",
+       "definition": "to try as hard as you can",
+       "explain": "Nghĩa tiếng Việt: cố gắng hết sức."
+      },
+      {
+       "word": "try your best",
+       "definition": "to make the greatest effort you can (same meaning as 'do your best')",
+       "explain": "Nghĩa tiếng Việt: cố gắng hết sức (đồng nghĩa với do your best)."
+      },
+      {
+       "word": "hard work",
+       "definition": "work that needs a lot of effort",
+       "explain": "Nghĩa tiếng Việt: việc đòi hỏi nhiều nỗ lực."
+      },
+      {
+       "word": "exam preparation",
+       "definition": "getting ready for a test",
+       "explain": "Nghĩa tiếng Việt: việc chuẩn bị / luyện thi."
+      },
+      {
+       "word": "up to",
+       "definition": "as many as, but not more than",
+       "explain": "Nghĩa tiếng Việt: tối đa."
+      },
+      {
+       "word": "one by one",
+       "definition": "separately, one after another",
+       "explain": "Nghĩa tiếng Việt: lần lượt, từng cái một."
+      },
+      {
+       "word": "all the way through",
+       "definition": "during the whole time from beginning to end",
+       "explain": "Nghĩa tiếng Việt: xuyên suốt, từ đầu đến cuối."
+      },
+      {
+       "word": "the whole process",
+       "definition": "every stage of an action from start to finish",
+       "explain": "Nghĩa tiếng Việt: toàn bộ quá trình."
+      },
+      {
+       "word": "be among the first to do something",
+       "definition": "to be one of the earliest people to do something",
+       "explain": "Nghĩa tiếng Việt: nằm trong số những người đầu tiên làm gì."
+      },
+      {
+       "word": "be more likely to do something",
+       "definition": "to have a greater chance of doing something",
+       "explain": "Nghĩa tiếng Việt: có nhiều khả năng làm gì hơn."
+      },
+      {
+       "word": "get an ideal salary",
+       "definition": "to get the best amount of pay you hope for",
+       "explain": "Nghĩa tiếng Việt: đạt được mức lương lý tưởng."
+      },
+      {
+       "word": "set up a job alert",
+       "definition": "to arrange for an automatic message about new jobs",
+       "explain": "Nghĩa tiếng Việt: cài đặt thông báo việc làm."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the box.",
+     "wordBank": [
+      "secondary school",
+      "increase your vocabulary",
+      "get things wrong",
+      "pick things up",
+      "all the way through",
+      "do your best",
+      "one by one",
+      "up to"
+     ],
+     "items": [
+      {
+       "q": "My sister is happy at ____ and plans to study nursing after graduating.",
+       "answer": "secondary school",
+       "explain": "Secondary school là trường trung học."
+      },
+      {
+       "q": "She wants to ____ so that she can describe her ideas to anyone.",
+       "answer": "increase your vocabulary",
+       "explain": "Mở rộng vốn từ = increase your vocabulary (dùng your trong lời khuyên chung); ở đây điền cụm gốc."
+      },
+      {
+       "q": "Nobody is perfect; everyone will ____ at the beginning of a language course.",
+       "answer": "get things wrong",
+       "explain": "Làm sai là điều bình thường: get things wrong."
+      },
+      {
+       "q": "Children often ____ a new language just by playing with friends.",
+       "answer": "pick things up",
+       "explain": "Học tự nhiên không cố gắng = pick things up."
+      },
+      {
+       "q": "Watch the film ____ without pausing to improve your listening.",
+       "answer": "all the way through",
+       "explain": "Xem từ đầu đến cuối = all the way through."
+      },
+      {
+       "q": "Please ____ in the test; nobody expects you to be perfect.",
+       "answer": "do your best",
+       "explain": "Cố gắng hết sức = do your best."
+      },
+      {
+       "q": "The trainer showed us the machines ____ so that we understood each one.",
+       "answer": "one by one",
+       "explain": "Lần lượt từng cái = one by one."
+      },
+      {
+       "q": "Students can borrow ____ five books at a time from the library.",
+       "answer": "up to",
+       "explain": "Up to = tối đa."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer, a, b, c or d.",
+     "items": [
+      {
+       "q": "Why did Linh choose vocational training?",
+       "options": [
+        "Her parents asked her to",
+        "University was too far",
+        "She wanted a good salary in tourism",
+        "She disliked English"
+       ],
+       "answer": 2,
+       "explain": "Cô muốn đạt mức lương lý tưởng trong ngành du lịch."
+      },
+      {
+       "q": "What did the teacher say about mistakes?",
+       "options": [
+        "They must never happen",
+        "They are normal",
+        "They show laziness",
+        "They lower the score"
+       ],
+       "answer": 1,
+       "explain": "Thầy nói việc làm sai thỉnh thoảng là bình thường."
+      },
+      {
+       "q": "What did Linh do to find work?",
+       "options": [
+        "She moved abroad",
+        "She called every hotel",
+        "She set up a job alert",
+        "She opened a hotel"
+       ],
+       "answer": 2,
+       "explain": "Cô cài đặt thông báo việc làm trên trang tuyển dụng."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "Linh went to university after secondary school.",
+       "answer": "False",
+       "explain": "Cô chọn học nghề thay vì đại học."
+      },
+      {
+       "q": "Her course included exam preparation.",
+       "answer": "True",
+       "explain": "Khóa học có phần luyện thi."
+      },
+      {
+       "q": "Students could take up to three practice tests a month.",
+       "answer": "True",
+       "explain": "Bài nêu tối đa ba bài thi thử mỗi tháng."
+      },
+      {
+       "q": "Linh has already accepted a job offer.",
+       "answer": "Not Given",
+       "explain": "Bài chỉ nói cô được mời đến buổi gặp, chưa nói nhận việc."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Winter Storm: A Town at Work",
+   "text": "Last winter a terrible storm hit our town, and almost every kind of worker was needed. The **builder** repaired the school walls, the **carpenter** made new doors, and the **plumber** fixed the flooded pipes. An **electrician** checked every wire, and a **mechanic** got the old generator working again.\n\n**The emergency services** arrived within minutes. A brave **firefighter** rescued a child from a damaged house, and a **police officer** closed the dangerous streets. My uncle, who decided to **join the army** years ago, came home with a group of **soldiers** to carry sandbags, and a retired **sailor** from the harbour showed them how to tie strong knots.\n\nOthers helped in quieter ways. A **vet** looked after frightened animals, and a surgeon had to **operate on** an injured farmer. Doctors **treated** hundreds of patients in the sports hall. A young lawyer promised to **represent** families who had lost their homes. At the town hall, an engineer began to **plan the building of** a stronger bridge, and an accountant had to **control the financial situation of** the council so that the repair money lasted. At the university, a professor agreed to **give a lecture** about flood safety.\n\nBy the end of the week everyone was tired. The mayor said that anyone who needed **time off** could **take time off**, and families who had worked all night could even **take a day off**. People were proud that each job, large or small, had helped the town stand up again.",
+   "summary_vi": "Sau một trận bão lớn, nhiều ngành nghề khác nhau từ thợ xây đến lính cứu hỏa, bác sĩ, luật sư cùng giúp thị trấn phục hồi.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase to its definition.",
+     "items": [
+      {
+       "word": "builder",
+       "definition": "a person whose job is to build or repair houses",
+       "explain": "Nghĩa tiếng Việt: thợ xây (xây hoặc sửa nhà)."
+      },
+      {
+       "word": "carpenter",
+       "definition": "a person who makes and repairs wooden objects",
+       "explain": "Nghĩa tiếng Việt: thợ mộc."
+      },
+      {
+       "word": "plumber",
+       "definition": "a person who fits and repairs water pipes",
+       "explain": "Nghĩa tiếng Việt: thợ sửa ống nước."
+      },
+      {
+       "word": "electrician",
+       "definition": "a person who installs and repairs electrical equipment",
+       "explain": "Nghĩa tiếng Việt: thợ điện."
+      },
+      {
+       "word": "mechanic",
+       "definition": "a person who repairs cars and motorbikes",
+       "explain": "Nghĩa tiếng Việt: thợ sửa xe (ô tô, xe máy)."
+      },
+      {
+       "word": "the emergency services",
+       "definition": "the police, fire and ambulance teams that help in an accident",
+       "explain": "Nghĩa tiếng Việt: các dịch vụ khẩn cấp (cảnh sát, cứu hỏa, cấp cứu)."
+      },
+      {
+       "word": "firefighter / fireman",
+       "definition": "a person whose job is to put out fires and rescue people",
+       "explain": "Nghĩa tiếng Việt: lính cứu hỏa (trong the fire brigade)."
+      },
+      {
+       "word": "police officer",
+       "definition": "a member of the police force",
+       "explain": "Nghĩa tiếng Việt: cảnh sát (trong the police force)."
+      },
+      {
+       "word": "join the army",
+       "definition": "to become a member of the armed forces",
+       "explain": "Nghĩa tiếng Việt: nhập ngũ, gia nhập quân đội."
+      },
+      {
+       "word": "soldier",
+       "definition": "a person who serves in the army",
+       "explain": "Nghĩa tiếng Việt: binh sĩ (trong the army)."
+      },
+      {
+       "word": "sailor",
+       "definition": "a person who works on a ship in the navy",
+       "explain": "Nghĩa tiếng Việt: thủy thủ (trong the navy)."
+      },
+      {
+       "word": "vet",
+       "definition": "a doctor who treats animals",
+       "explain": "Nghĩa tiếng Việt: bác sĩ thú y."
+      },
+      {
+       "word": "operate on somebody",
+       "definition": "to cut open a patient's body in order to fix a medical problem",
+       "explain": "Nghĩa tiếng Việt: phẫu thuật, mổ cho ai."
+      },
+      {
+       "word": "treat somebody",
+       "definition": "to give medical care to a patient or an animal",
+       "explain": "Nghĩa tiếng Việt: điều trị, chữa cho ai (người hoặc động vật)."
+      },
+      {
+       "word": "represent somebody",
+       "definition": "to speak or act for someone, especially in a legal case",
+       "explain": "Nghĩa tiếng Việt: đại diện cho ai (về mặt pháp lý)."
+      },
+      {
+       "word": "plan the building of something",
+       "definition": "to design and organise the construction of a road, bridge or machine",
+       "explain": "Nghĩa tiếng Việt: lên kế hoạch xây dựng cái gì (đường, cầu, máy móc)."
+      },
+      {
+       "word": "control the financial situation of somebody/something",
+       "definition": "to manage the money of a person or an organisation",
+       "explain": "Nghĩa tiếng Việt: kiểm soát tình hình tài chính của ai/cái gì."
+      },
+      {
+       "word": "give a lecture",
+       "definition": "to give a formal talk to teach a group of students",
+       "explain": "Nghĩa tiếng Việt: giảng bài, thuyết giảng."
+      },
+      {
+       "word": "time off",
+       "definition": "a period when you do not have to go to work",
+       "explain": "Nghĩa tiếng Việt: thời gian nghỉ (không đi làm)."
+      },
+      {
+       "word": "take time off",
+       "definition": "to be away from work or school for a short time",
+       "explain": "Nghĩa tiếng Việt: Nghỉ làm/nghỉ học."
+      },
+      {
+       "word": "take a day off",
+       "definition": "to stay away from work or school for one whole day",
+       "explain": "Nghĩa tiếng Việt: Nghỉ một ngày."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the box.",
+     "wordBank": [
+      "builder",
+      "plumber",
+      "firefighter",
+      "join the army",
+      "operate on",
+      "vet",
+      "take a day off",
+      "represent"
+     ],
+     "items": [
+      {
+       "q": "The ____ rebuilt the wall around our garden in two days.",
+       "answer": "builder",
+       "explain": "Builder là thợ xây."
+      },
+      {
+       "q": "Call a ____ if the water pipe in the kitchen is leaking.",
+       "answer": "plumber",
+       "explain": "Plumber là thợ sửa ống nước."
+      },
+      {
+       "q": "A ____ rescued the cat from the burning kitchen.",
+       "answer": "firefighter",
+       "explain": "Firefighter là lính cứu hỏa."
+      },
+      {
+       "q": "My brother wants to ____ when he turns eighteen and serve his country.",
+       "answer": "join the army",
+       "explain": "Nhập ngũ = join the army."
+      },
+      {
+       "q": "The doctor had to ____ the patient immediately to remove the problem.",
+       "answer": "operate on",
+       "explain": "Mổ cho ai = operate on somebody."
+      },
+      {
+       "q": "The ____ looked after our sick dog and gave it medicine.",
+       "answer": "vet",
+       "explain": "Vet là bác sĩ thú y."
+      },
+      {
+       "q": "I'm exhausted; I'm going to ____ next Friday and rest at home.",
+       "answer": "take a day off",
+       "explain": "Nghỉ một ngày = take a day off."
+      },
+      {
+       "q": "A lawyer will ____ the company in court tomorrow.",
+       "answer": "represent",
+       "explain": "Represent somebody = đại diện cho ai."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer, a, b, c or d.",
+     "items": [
+      {
+       "q": "Who helped repair the electrical system?",
+       "options": [
+        "The carpenter",
+        "The electrician",
+        "The sailor",
+        "The vet"
+       ],
+       "answer": 1,
+       "explain": "Thợ điện kiểm tra mọi dây điện."
+      },
+      {
+       "q": "What did the mayor offer after the storm?",
+       "options": [
+        "Free food",
+        "New houses",
+        "Time off for tired workers",
+        "Higher salaries"
+       ],
+       "answer": 2,
+       "explain": "Thị trưởng cho phép nghỉ làm với những ai cần."
+      },
+      {
+       "q": "What was the engineer's plan?",
+       "options": [
+        "To close the school",
+        "To build a stronger bridge",
+        "To buy a generator",
+        "To teach a class"
+       ],
+       "answer": 1,
+       "explain": "Kỹ sư bắt đầu lên kế hoạch xây cầu vững hơn."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "A firefighter rescued a child from a damaged house.",
+       "answer": "True",
+       "explain": "Bài viết nói lính cứu hỏa cứu một đứa trẻ."
+      },
+      {
+       "q": "The soldiers carried sandbags.",
+       "answer": "True",
+       "explain": "Lính mang bao cát."
+      },
+      {
+       "q": "The police officer opened all the streets.",
+       "answer": "False",
+       "explain": "Cảnh sát đóng các con phố nguy hiểm."
+      },
+      {
+       "q": "The storm lasted for three weeks.",
+       "answer": "Not Given",
+       "explain": "Bài không nói bão kéo dài bao lâu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A Wedding, a Stain and a Clever Search",
+   "text": "My cousin's wedding was held at a seaside restaurant, and I wanted to look **smart**. During the rehearsal dinner, which served grilled **clam** with garlic butter, I felt something wet and cried, \"Oh no, I **have got sauce on my sleeve**!\" Everyone else was **well-dressed**, and the groom was **smartly dressed** in a grey suit. Normally I **dress the way I want**, in jeans and a loose shirt, but this event was special. My new **top** was also in trouble: a button **was damaged** and one seam **was broken**.\n\nA friend told me that a **tailor** could **repair** the jacket, **fix** the button and **mend** the torn sleeve in one day, and that I should be ready to pay **larger amounts of money** for fast service. She also knows many **search hack** tricks. \"Use a **search engine** properly,\" she said. \"If you want the best shops to **surface** first, **put the phrase in quotation marks**. Then **take the search a step further** and **specify** your town.\"\n\nI typed a **specific** request: \"tailor open Sunday\". The results were full of cheap clothing factories, so I decided to **exclude them from** the list by adding a minus sign. Because I already **had a clear budget in mind**, I quickly found a small shop near the station. The tailor finished my clothes just before the ceremony, and I walked into the wedding feeling confident.",
+   "summary_vi": "Người kể làm bẩn và hỏng quần áo trước đám cưới, dùng mẹo tìm kiếm trên mạng để tìm thợ may sửa kịp giờ.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase to its definition.",
+     "items": [
+      {
+       "word": "smart",
+       "definition": "neat, clean and well dressed in a tidy, polite way",
+       "explain": "Nghĩa tiếng Việt: lịch sự, chỉnh tề."
+      },
+      {
+       "word": "clam",
+       "definition": "a sea animal with a hard shell in two parts that people eat",
+       "explain": "Nghĩa tiếng Việt: nghêu/ngao."
+      },
+      {
+       "word": "have got st on st",
+       "definition": "to have something such as food or dirt stuck on a piece of clothing or object",
+       "explain": "Nghĩa tiếng Việt: dính cái gì trên cái gì."
+      },
+      {
+       "word": "well-dressed",
+       "definition": "wearing nice, attractive clothes",
+       "explain": "Nghĩa tiếng Việt: ăn mặc đẹp, chỉnh tề."
+      },
+      {
+       "word": "smartly dressed",
+       "definition": "wearing neat, formal or good-looking clothes",
+       "explain": "Nghĩa tiếng Việt: ăn mặc chỉnh tề."
+      },
+      {
+       "word": "dress (the way you want)",
+       "definition": "to wear the kind of clothes you choose yourself",
+       "explain": "Nghĩa tiếng Việt: ăn mặc (theo ý mình)."
+      },
+      {
+       "word": "top",
+       "definition": "a piece of clothing worn on the upper part of the body",
+       "explain": "Nghĩa tiếng Việt: áo mặc phần trên."
+      },
+      {
+       "word": "be damaged / be broken",
+       "definition": "not in good condition because it has been harmed or has broken",
+       "explain": "Nghĩa tiếng Việt: bị hư hỏng, bị vỡ."
+      },
+      {
+       "word": "tailor",
+       "definition": "a person who makes or alters clothes",
+       "explain": "Nghĩa tiếng Việt: thợ may (may hoặc sửa quần áo)."
+      },
+      {
+       "word": "repair something",
+       "definition": "to put something big or technical back into working order",
+       "explain": "Nghĩa tiếng Việt: sửa chữa (đồ vật lớn, máy móc; hơi trang trọng)."
+      },
+      {
+       "word": "fix something",
+       "definition": "to make something work again (common, informal word)",
+       "explain": "Nghĩa tiếng Việt: sửa (thông dụng, dùng thay repair)."
+      },
+      {
+       "word": "mend something",
+       "definition": "to sew or repair a small thing such as clothing",
+       "explain": "Nghĩa tiếng Việt: vá, sửa (đồ nhỏ, quần áo) - có thể có nghĩa chữa lành."
+      },
+      {
+       "word": "larger amounts of money",
+       "definition": "bigger sums of cash than usual",
+       "explain": "Nghĩa tiếng Việt: số tiền lớn hơn."
+      },
+      {
+       "word": "search hack",
+       "definition": "a clever trick that helps you find things online more easily",
+       "explain": "Nghĩa tiếng Việt: mẹo tìm kiếm."
+      },
+      {
+       "word": "search engine",
+       "definition": "a website or program that helps you look for information on the internet",
+       "explain": "Nghĩa tiếng Việt: công cụ tìm kiếm."
+      },
+      {
+       "word": "surface something",
+       "definition": "to bring something to the top so that people can see it",
+       "explain": "Nghĩa tiếng Việt: đưa cái gì lên, làm hiện ra trong kết quả."
+      },
+      {
+       "word": "put something in quotation marks",
+       "definition": "to write something between special marks to show it is an exact phrase",
+       "explain": "Nghĩa tiếng Việt: đặt cái gì trong dấu ngoặc kép."
+      },
+      {
+       "word": "take something a step further",
+       "definition": "to develop an idea or action to the next level",
+       "explain": "Nghĩa tiếng Việt: phát triển, đẩy cái gì đi xa hơn một bước."
+      },
+      {
+       "word": "specify something",
+       "definition": "to state something clearly and exactly",
+       "explain": "Nghĩa tiếng Việt: nêu rõ, chỉ định cái gì."
+      },
+      {
+       "word": "specific",
+       "definition": "clear and exact, not general",
+       "explain": "Nghĩa tiếng Việt: cụ thể, rõ ràng."
+      },
+      {
+       "word": "exclude something from something",
+       "definition": "to leave something out so that it is not included",
+       "explain": "Nghĩa tiếng Việt: loại cái gì khỏi cái gì."
+      },
+      {
+       "word": "have something in mind",
+       "definition": "to be thinking about a plan or a choice",
+       "explain": "Nghĩa tiếng Việt: đã nghĩ sẵn trong đầu cái gì."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the box.",
+     "wordBank": [
+      "mend",
+      "specify",
+      "tailor",
+      "well-dressed",
+      "dress the way I want",
+      "search engine",
+      "put the phrase",
+      "fix"
+     ],
+     "items": [
+      {
+       "q": "My grandmother can ____ a hole in a sock in just five minutes.",
+       "answer": "mend",
+       "explain": "Mend là vá đồ nhỏ."
+      },
+      {
+       "q": "Our teacher asked us to ____ the topic of our essay before starting.",
+       "answer": "specify",
+       "explain": "Specify = nêu rõ."
+      },
+      {
+       "q": "A good ____ can change the length of trousers perfectly.",
+       "answer": "tailor",
+       "explain": "Tailor là thợ may."
+      },
+      {
+       "q": "The wedding guests were all ____ in elegant dresses and suits.",
+       "answer": "well-dressed",
+       "explain": "Well-dressed = ăn mặc đẹp."
+      },
+      {
+       "q": "I always ____ when I'm at home, usually in shorts and a T-shirt.",
+       "answer": "dress the way I want",
+       "explain": "Ăn mặc theo ý mình = dress the way I want."
+      },
+      {
+       "q": "Use a ____ to find the answer quickly instead of asking many people.",
+       "answer": "search engine",
+       "explain": "Search engine là công cụ tìm kiếm."
+      },
+      {
+       "q": "If you want an exact phrase, ____ in quotation marks.",
+       "answer": "put the phrase",
+       "explain": "Đặt cụm từ trong ngoặc kép; ở đây điền cụm 'put the phrase'."
+      },
+      {
+       "q": "The mechanic will ____ the engine tomorrow, so the car will work again.",
+       "answer": "fix",
+       "explain": "Fix = sửa cho hoạt động lại."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer, a, b, c or d.",
+     "items": [
+      {
+       "q": "What happened at the rehearsal dinner?",
+       "options": [
+        "The writer lost a ring",
+        "The writer got sauce on a sleeve",
+        "The restaurant closed",
+        "The groom arrived late"
+       ],
+       "answer": 1,
+       "explain": "Tác giả bị dính nước sốt lên tay áo."
+      },
+      {
+       "q": "What did the friend suggest?",
+       "options": [
+        "Buy a new suit",
+        "Skip the wedding",
+        "Use a tailor and search smartly",
+        "Wear jeans"
+       ],
+       "answer": 2,
+       "explain": "Bạn gợi ý tìm thợ may và dùng mẹo tìm kiếm."
+      },
+      {
+       "q": "How did the writer remove factories from the results?",
+       "options": [
+        "By adding a minus sign",
+        "By closing the browser",
+        "By calling the shop",
+        "By writing in capitals"
+       ],
+       "answer": 0,
+       "explain": "Tác giả thêm dấu trừ để loại chúng khỏi kết quả."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "The wedding was held at a seaside restaurant.",
+       "answer": "True",
+       "explain": "Bài nêu rõ đám cưới ở nhà hàng ven biển."
+      },
+      {
+       "q": "The groom wore a grey suit.",
+       "answer": "True",
+       "explain": "Chú rể mặc bộ vest màu xám."
+      },
+      {
+       "q": "The tailor charged a very low price.",
+       "answer": "Not Given",
+       "explain": "Bài không nói giá cụ thể của thợ may."
+      },
+      {
+       "q": "The writer arrived late to the wedding.",
+       "answer": "False",
+       "explain": "Thợ may xong ngay trước lễ, tác giả bước vào lễ cưới tự tin."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
