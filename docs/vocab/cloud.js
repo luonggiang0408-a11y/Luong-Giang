@@ -193,8 +193,10 @@ const Cloud = {
       const r = await this.sync();
       if (r.changed && typeof App !== 'undefined' && App.booted) { App.autoStart(); App.refresh(); }
       const words = Store.data.words;
-      const chunks = [];
-      for (let i = 0; i < words.length; i += this.CHUNK) chunks.push(words.slice(i, i + this.CHUNK));
+      // Chia theo dung lượng (mỗi tài liệu Firestore tối đa ~1 MB; từ có ảnh dán vào nặng hơn)
+      const chunks = []; let cur = [], size = 0;
+      words.forEach((w) => { const n = JSON.stringify(w).length; if (cur.length && (size + n > 600000 || cur.length >= this.CHUNK)) { chunks.push(cur); cur = []; size = 0; } cur.push(w); size += n; });
+      if (cur.length) chunks.push(cur);
       const col = this.uref().collection('chunks');
       const batch = this.db.batch();
       chunks.forEach((c, i) => batch.set(col.doc('c' + String(i).padStart(3, '0')), { i, json: JSON.stringify(c) }));

@@ -65,11 +65,11 @@ const Img = {
         const im = new Image();
         im.onerror = () => reject(new Error('File không phải ảnh'));
         im.onload = () => {
-          const k = Math.min(1, (max || 360) / Math.max(im.width, im.height));
+          const k = Math.min(1, (max || 240) / Math.max(im.width, im.height));
           const c = document.createElement('canvas');
           c.width = Math.round(im.width * k); c.height = Math.round(im.height * k);
           c.getContext('2d').drawImage(im, 0, 0, c.width, c.height);
-          resolve(c.toDataURL('image/jpeg', 0.72));
+          resolve(c.toDataURL('image/jpeg', 0.6));
         };
         im.src = fr.result;
       };
@@ -77,38 +77,57 @@ const Img = {
     });
   },
 
-  // Hộp chọn ảnh. onPick(url) được gọi với đường dẫn ảnh mới ('' = xoá ảnh).
+  // Hộp chọn ảnh: mở Google Hình ảnh → sao chép ảnh → dán (Ctrl+V) vào đây. onPick(url) nhận ảnh mới ('' = xoá ảnh).
   openPicker({ word, pos, current, onPick }) {
     const old = document.getElementById('imgModal'); if (old) old.remove();
-    const concrete = pos === undefined || this.isConcrete(pos);
     const el = document.createElement('div');
     el.id = 'imgModal'; el.className = 'modal';
     el.innerHTML = `<div class="modal-box wide imgpick">
       <div class="fc-top"><h3 style="margin:0">Ảnh gợi nhớ cho “${UI.esc(word)}”</h3><button class="icon" id="ipClose" title="Đóng">${I('x', 16)}</button></div>
-      <p class="muted">Chọn một ảnh bên dưới, hoặc đổi từ khoá tiếng Anh (ví dụ: <i>couple break up</i>), hoặc dùng ảnh của bạn.</p>
-      <div class="row"><input id="ipQ" placeholder="Từ khoá tiếng Anh" value="${UI.esc(this.clean(word))}"><button class="btn primary" id="ipGo">Tìm ảnh</button></div>
-      <div id="ipRes" class="ipgrid">${concrete ? '<span class="muted">Đang tìm...</span>' : '<span class="muted">Từ này không phải danh từ cụ thể (trạng từ, tính từ, động từ hoặc cụm từ) nên khó có ảnh sát nghĩa. Hãy nhập từ khoá gợi hình (ví dụ: “family” cho “altogether”) rồi bấm Tìm ảnh, hoặc tải ảnh của bạn.</span>'}</div>
+      <div class="row"><input id="ipQ" placeholder="Từ khoá tiếng Anh" value="${UI.esc(this.clean(word) || word)}" style="flex:1;min-width:180px"><button class="btn primary" id="ipGoogle">${I('search', 15)} Mở Google Hình ảnh</button></div>
+      <ol class="ipsteps"><li>Bấm <b>Mở Google Hình ảnh</b> (mở ở thẻ mới), chọn ảnh bạn thấy dễ nhớ.</li>
+        <li>Bấm vào ảnh → chuột phải → <b>Sao chép hình ảnh</b> (điện thoại: giữ ảnh → Sao chép hoặc Lưu ảnh).</li>
+        <li>Quay lại đây rồi nhấn <b>Ctrl+V</b> (hoặc kéo thả ảnh / bấm “Tải ảnh từ máy” nếu bạn đã lưu ảnh).</li></ol>
+      <div id="ipDrop" class="ipdrop" tabindex="0">${I('plus', 20)}<span>Nhấn Ctrl+V để dán ảnh vào đây · hoặc kéo thả ảnh</span></div>
       <div class="row"><label class="btn">${I('plus', 14)} Tải ảnh từ máy<input type="file" id="ipFile" accept="image/*" hidden></label>
         <input id="ipUrl" placeholder="hoặc dán đường dẫn ảnh (https://...)" style="flex:1;min-width:200px"><button class="btn" id="ipUse">Dùng đường dẫn</button>
         ${current ? '<button class="btn danger" id="ipDel">Xoá ảnh</button>' : ''}</div>
-      <p class="muted" style="font-size:12px">Nguồn tự tìm: Wikipedia và Wikimedia Commons (ảnh mở). Với từ trừu tượng hoặc cụm động từ, ảnh có thể chưa sát nghĩa — hãy đổi từ khoá cho đến khi vừa ý.</p></div>`;
+      <details class="ipwiki"><summary>Gợi ý nhanh từ Wikipedia (chỉ hợp với danh từ cụ thể)</summary>
+        <div class="row"><button class="btn sm" id="ipGo">Tìm gợi ý</button></div><div id="ipRes" class="ipgrid"></div></details></div>`;
     document.body.appendChild(el);
     const $ = (s) => el.querySelector(s);
-    const close = () => el.remove();
+    const onPaste = async (e) => {
+      const items = Array.from((e.clipboardData || {}).items || []);
+      const img = items.find((it) => it.type.startsWith('image/'));
+      if (img) { e.preventDefault(); try { pick(await this.fileToDataUrl(img.getAsFile(), 240)); } catch (err) { UI.toast(err.message); } return; }
+      const txt = (e.clipboardData && e.clipboardData.getData('text')) || '';
+      if (/^https?:\/\//i.test(txt.trim()) && document.activeElement !== $('#ipQ')) { e.preventDefault(); pick(txt.trim()); }
+    };
+    const close = () => { document.removeEventListener('paste', onPaste); el.remove(); };
     const pick = (u) => { close(); onPick(u); };
+    document.addEventListener('paste', onPaste);
     el.addEventListener('click', (e) => { if (e.target === el) close(); });
     $('#ipClose').onclick = close;
-    const run = async () => {
-      const box = $('#ipRes'); box.innerHTML = '<span class="muted">Đang tìm...</span>';
-      const list = await this.search($('#ipQ').value);
-      box.innerHTML = list.length ? list.map((x, i) => `<button class="ipc" data-i="${i}" title="${UI.esc(x.title)} — ${x.src}"><img src="${UI.esc(x.url)}" alt="" referrerpolicy="no-referrer" loading="lazy"><small>${UI.esc(x.title)}</small></button>`).join('') : '<span class="muted">Không tìm thấy ảnh. Thử từ khoá khác (ví dụ danh từ liên quan).</span>';
-      box.querySelectorAll('.ipc').forEach((b) => { b.onclick = () => pick(list[+b.dataset.i].url); });
-    };
-    $('#ipGo').onclick = run;
-    $('#ipQ').addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); run(); } });
-    $('#ipFile').onchange = async (e) => { const f = e.target.files[0]; if (!f) return; try { pick(await this.fileToDataUrl(f, 360)); } catch (err) { UI.toast(err.message); } };
+    $('#ipGoogle').onclick = () => { window.open('https://www.google.com/search?tbm=isch&q=' + encodeURIComponent($('#ipQ').value.trim() || word), '_blank', 'noopener'); $('#ipDrop').focus(); };
+    $('#ipQ').addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); $('#ipGoogle').click(); } });
+    const drop = $('#ipDrop');
+    drop.addEventListener('dragover', (e) => { e.preventDefault(); drop.classList.add('on'); });
+    drop.addEventListener('dragleave', () => drop.classList.remove('on'));
+    drop.addEventListener('drop', async (e) => {
+      e.preventDefault(); drop.classList.remove('on');
+      const f = e.dataTransfer.files && e.dataTransfer.files[0];
+      if (f) { try { pick(await this.fileToDataUrl(f, 240)); } catch (err) { UI.toast(err.message); } return; }
+      const u = e.dataTransfer.getData('text/uri-list') || e.dataTransfer.getData('text');
+      if (/^https?:\/\//i.test(u || '')) pick(u.trim());
+    });
+    $('#ipFile').onchange = async (e) => { const f = e.target.files[0]; if (!f) return; try { pick(await this.fileToDataUrl(f, 240)); } catch (err) { UI.toast(err.message); } };
     $('#ipUse').onclick = () => { const u = $('#ipUrl').value.trim(); if (/^https?:\/\//i.test(u)) pick(u); else UI.toast('Đường dẫn phải bắt đầu bằng http:// hoặc https://'); };
     const del = $('#ipDel'); if (del) del.onclick = () => pick('');
-    if (concrete) run();
+    $('#ipGo').onclick = async () => {
+      const box = $('#ipRes'); box.innerHTML = '<span class="muted">Đang tìm...</span>';
+      const list = await this.search($('#ipQ').value);
+      box.innerHTML = list.length ? list.map((x, i) => `<button class="ipc" data-i="${i}" title="${UI.esc(x.title)} — ${x.src}"><img src="${UI.esc(x.url)}" alt="" referrerpolicy="no-referrer" loading="lazy"><small>${UI.esc(x.title)}</small></button>`).join('') : '<span class="muted">Không tìm thấy ảnh.</span>';
+      box.querySelectorAll('.ipc').forEach((b) => { b.onclick = () => pick(list[+b.dataset.i].url); });
+    };
   },
 };

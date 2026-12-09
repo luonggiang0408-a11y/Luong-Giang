@@ -26,7 +26,9 @@ const Sync = {
     try {
       const { repo } = this.cfg();
       const url = `https://api.github.com/repos/${repo}/contents/${this.PATH}`;
-      const payload = JSON.stringify({ updatedAt: Store.data.updatedAt || Date.now(), words: Store.data.words });
+      // routine chỉ cần chữ: bỏ ảnh dán trực tiếp (data:) để file words.json không phình to
+      const slim = Store.data.words.map((w) => (w.image && w.image.startsWith('data:') ? Object.assign({}, w, { image: '' }) : w));
+      const payload = JSON.stringify({ updatedAt: Store.data.updatedAt || Date.now(), words: slim });
       const g = await fetch(url + '?ref=main&t=' + Date.now(), { headers: this.headers() });
       const sha = g.ok ? (await g.json()).sha : undefined;
       if (!g.ok && g.status !== 404) throw new Error('GitHub ' + g.status + (g.status === 401 ? ' (token sai/hết hạn)' : g.status === 403 ? ' (token thiếu quyền)' : ''));
