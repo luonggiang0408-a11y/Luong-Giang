@@ -1024,7 +1024,7 @@ App.fcRateHTML = function (F, mine) {
 };
 App.actions.fcGroup = function (el) { this.fc.pickG = +el.dataset.g; this.fcRender(true); };
 App.actions.fcBack = function () { this.fc.pickG = null; this.fcRender(true); };
-App.actions.fcFlip = function (el, e) { if (e && e.target.closest('.lnk, .fc-spk')) return; this.fc.flipped = true; this.fcRender(true); };
+App.actions.fcFlip = function (el, e) { if (e && e.target.closest('.lnk, .fc-spk')) return; const was = this.fc.flipped; this.fc.flipped = true; this.fcRender(true); if (!was && this.fc.front === 'meaning') TTS.speakWord(this.byId(this.fc.ids[this.fc.i])); };   // mặt trước là nghĩa: lật ra từ thì tự đọc từ
 App.actions.fcSpeak = function (el, e) { if (e) e.stopPropagation(); TTS.speakWord(this.byId(this.fc.ids[this.fc.i])); };
 App.actions.fcSpeakEx = function (el, e) { if (e) e.stopPropagation(); const w = this.byId(this.fc.ids[this.fc.i]); if (w && w.example) TTS.speakExample(w.example); };
 App.actions.fcSide = function (el) { this.fc.front = el.checked ? 'meaning' : 'word'; this.fc.flipped = false; this.fcRender(); };
