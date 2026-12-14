@@ -1,0 +1,1235 @@
+{
+ "words": [
+  {
+   "word": "Sometimes you’re up, sometimes you’re down.",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "Có lúc thăng, có lúc trầm"
+  },
+  {
+   "word": "likely",
+   "ipa": "/ˈlaɪ.kli/",
+   "pos": "Adjective",
+   "meaning": "có khả năng"
+  },
+  {
+   "word": "be likely to do sth",
+   "ipa": "/biː ˈlaɪ.kli tə duː ˌsʌm.θɪŋ/",
+   "pos": "Collocation",
+   "meaning": "có khả năng làm gì"
+  },
+  {
+   "word": "garlic",
+   "ipa": "/ˈɡɑːr.lɪk/",
+   "pos": "Noun",
+   "meaning": "tỏi"
+  },
+  {
+   "word": "ginger",
+   "ipa": "/ˈdʒɪn.dʒɚ/",
+   "pos": "Noun",
+   "meaning": "gừng"
+  },
+  {
+   "word": "lemongrass",
+   "ipa": "/ˈlem.ənˌɡræs/",
+   "pos": "Noun",
+   "meaning": "sả"
+  },
+  {
+   "word": "turmeric",
+   "ipa": "/ˈtɝː.mɚ.ɪk/",
+   "pos": "Noun",
+   "meaning": "nghệ"
+  },
+  {
+   "word": "broth mix",
+   "ipa": "/brɔːθ mɪks/",
+   "pos": "Noun",
+   "meaning": "gia vị/hỗn hợp dùng để nấu nước dùng"
+  },
+  {
+   "word": "chilli sauce",
+   "ipa": "/ˈtʃɪl.i sɔːs/",
+   "pos": "Noun",
+   "meaning": "tương ớt"
+  },
+  {
+   "word": "fish sauce",
+   "ipa": "/ˈfɪʃ ˌsɔːs/",
+   "pos": "Noun",
+   "meaning": "nước mắm"
+  },
+  {
+   "word": "spice",
+   "ipa": "/spaɪs/",
+   "pos": "Noun",
+   "meaning": "gia vị"
+  },
+  {
+   "word": "vinegar",
+   "ipa": "/ˈvɪn.ɪ.ɡɚ/",
+   "pos": "Noun",
+   "meaning": "giấm"
+  },
+  {
+   "word": "bland",
+   "ipa": "/blænd/",
+   "pos": "Adj",
+   "meaning": "nhạt nhẽo, ít vị"
+  },
+  {
+   "word": "salty",
+   "ipa": "/ˈsɔːl.ti/",
+   "pos": "Adj",
+   "meaning": "mặn"
+  },
+  {
+   "word": "spicy",
+   "ipa": "/ˈspaɪ.si/",
+   "pos": "Adj",
+   "meaning": "cay/có nhiều gia vị"
+  },
+  {
+   "word": "sour",
+   "ipa": "/saʊr/",
+   "pos": "Adj",
+   "meaning": "chua"
+  },
+  {
+   "word": "go back to work",
+   "ipa": "/ɡoʊ bæk tə wɝːk/",
+   "pos": "Collocation",
+   "meaning": "quay lại làm việc"
+  },
+  {
+   "word": "S + be + so + adj + that + S + V",
+   "ipa": "—",
+   "pos": "Collocation",
+   "meaning": "quá/rất… đến nỗi mà…"
+  },
+  {
+   "word": "even when + clause",
+   "ipa": "—",
+   "pos": "Collocation",
+   "meaning": "ngay cả khi…"
+  },
+  {
+   "word": "so that + clause",
+   "ipa": "—",
+   "pos": "Collocation",
+   "meaning": "để/để mà…"
+  },
+  {
+   "word": "crop",
+   "ipa": "/krɒp/",
+   "pos": "Noun",
+   "meaning": "cây trồng nông nghiệp; vụ mùa"
+  },
+  {
+   "word": "apart from + N/V-ing",
+   "ipa": "/əˈpɑːt frəm/",
+   "pos": "Phrase V",
+   "meaning": "ngoài, ngoại trừ =Besides"
+  },
+  {
+   "word": "go up",
+   "ipa": "/ɡəʊ ʌp/",
+   "pos": "Phrase V",
+   "meaning": "tăng lên, đặc biệt khi nói về giá cả, chi phí hoặc số lượng."
+  },
+  {
+   "word": "a bend (in the road)",
+   "ipa": "/bend/",
+   "pos": "Noun",
+   "meaning": "khúc cua"
+  },
+  {
+   "word": "bend (to the left/right)",
+   "ipa": "/bend/",
+   "pos": "Verb",
+   "meaning": "(đường) cua, uốn cong"
+  },
+  {
+   "word": "reasonably",
+   "ipa": "/ˈriːznəbli/",
+   "pos": "Adverb",
+   "meaning": "khá, tương đối"
+  },
+  {
+   "word": "consonant",
+   "ipa": "/ˈkɒnsənənt/",
+   "pos": "Noun",
+   "meaning": "phụ âm"
+  },
+  {
+   "word": "make progress",
+   "ipa": "/meɪk ˈprəʊɡres/",
+   "pos": "Phrase V",
+   "meaning": "tiến bộ"
+  },
+  {
+   "word": "revise for something ",
+   "ipa": "/rɪˈvaɪz fə/",
+   "pos": "Verb phrase",
+   "meaning": "ôn thi (BrE)/ rivew for something (AmE)"
+  },
+  {
+   "word": "do well",
+   "ipa": "/duː wel/",
+   "pos": "Verb phrase",
+   "meaning": "làm bài tốt, đạt kết quả tốt"
+  },
+  {
+   "word": "get a good grade",
+   "ipa": "/ɡet ə ɡʊd ɡreɪd/",
+   "pos": "Verb phrase",
+   "meaning": "đạt điểm tốt (grade: hay dùng ở Mỹ, điểm chữ A/B/C)"
+  },
+  {
+   "word": "get a good mark",
+   "ipa": "/ɡet ə ɡʊd mɑːk/",
+   "pos": "Verb phrase",
+   "meaning": "đạt điểm tốt (mark: hay dùng ở Anh, điểm số)"
+  },
+  {
+   "word": "do an essay",
+   "ipa": "/duː ən ˈeseɪ/",
+   "pos": "Verb phrase",
+   "meaning": "làm một bài luận (đồng nghĩa với write an essay)"
+  },
+  {
+   "word": "get through something",
+   "ipa": "/ɡet θruː/",
+   "pos": "Phrasal verb",
+   "meaning": "làm xong, học hết (một lượng nội dung)"
+  },
+  {
+   "word": "grade",
+   "ipa": "/ɡreɪd/",
+   "pos": "Noun",
+   "meaning": "điểm số, xếp loại (syn: mark)"
+  },
+  {
+   "word": "mark",
+   "ipa": "/mɑːk/",
+   "pos": "Noun",
+   "meaning": "điểm số (syn: grade)"
+  },
+  {
+   "word": "revision",
+   "ipa": "/rɪˈvɪʒn/",
+   "pos": "Noun",
+   "meaning": "việc ôn tập"
+  },
+  {
+   "word": "holding area",
+   "ipa": "/ˈhəʊl.dɪŋ ˈeə.ri.ə/",
+   "pos": "Noun phrase",
+   "meaning": "Nơi lưu giữ tạm thời; khu vực chứa thông tin trước khi được xử lý"
+  },
+  {
+   "word": "give something time to soak in",
+   "ipa": "/ɡɪv ˈsʌm.θɪŋ taɪm tə səʊk ɪn/",
+   "pos": "Verb phrase",
+   "meaning": "Cho bản thân thời gian để tiếp thu, hiểu và ghi nhớ thông tin"
+  },
+  {
+   "word": "GP (general practitioner)",
+   "ipa": "/ˌdʒiː ˈpiː/",
+   "pos": "Noun",
+   "meaning": "bác sĩ đa khoa/bác sĩ gia đình (không làm ở bệnh viện)"
+  },
+  {
+   "word": "get a promotion",
+   "ipa": "/ɡet ə prəˈməʊʃn/",
+   "pos": "Verb phrase",
+   "meaning": "được thăng chức"
+  },
+  {
+   "word": "involve something",
+   "ipa": "/ɪnˈvɒlv/",
+   "pos": "Verb",
+   "meaning": "bao gồm, liên quan đến"
+  },
+  {
+   "word": "be divided on something",
+   "ipa": "/bi dɪˈvaɪdɪd ɒn/",
+   "pos": "Verb phrase",
+   "meaning": "bị chia rẽ ý kiến về"
+  },
+  {
+   "word": "whether + clause",
+   "ipa": "/ˈweðə/",
+   "pos": "Conjunction",
+   "meaning": "liệu... hay không"
+  },
+  {
+   "word": "assess somebody / something",
+   "ipa": "/əˈses/",
+   "pos": "Verb",
+   "meaning": "đánh giá (năng lực, chất lượng)"
+  },
+  {
+   "word": "a complete assessment (of something)",
+   "ipa": "/ə kəmˈpliːt əˈsesmənt/",
+   "pos": "Noun phrase",
+   "meaning": "sự đánh giá đầy đủ, toàn diện"
+  },
+  {
+   "word": "be based on something",
+   "ipa": "/bi beɪst ɒn/",
+   "pos": "Verb phrase",
+   "meaning": "dựa trên"
+  },
+  {
+   "word": "reform something",
+   "ipa": "/rɪˈfɔːm/",
+   "pos": "Verb",
+   "meaning": "cải cách, cải tổ"
+  },
+  {
+   "word": "be good at doing something",
+   "ipa": "/bi ɡʊd æt/",
+   "pos": "Adjective phrase",
+   "meaning": "giỏi làm việc gì"
+  },
+  {
+   "word": "memorize facts",
+   "ipa": "/ˈmeməraɪz fækts/",
+   "pos": "Verb phrase",
+   "meaning": "học thuộc lòng các dữ kiện"
+  },
+  {
+   "word": "apply something to something",
+   "ipa": "/əˈplaɪ tuː/",
+   "pos": "Verb",
+   "meaning": "áp dụng vào"
+  },
+  {
+   "word": "achieve better results",
+   "ipa": "/əˈtʃiːv ˈbetə rɪˈzʌlts/",
+   "pos": "Verb phrase",
+   "meaning": "đạt kết quả tốt hơn"
+  },
+  {
+   "word": "a mix of something and something",
+   "ipa": "/ə mɪks əv/",
+   "pos": "Noun phrase",
+   "meaning": "sự kết hợp của... và..."
+  },
+  {
+   "word": "be capable of doing something",
+   "ipa": "/bi ˈkeɪpəbl əv/",
+   "pos": "Adjective phrase",
+   "meaning": "có khả năng làm gì"
+  },
+  {
+   "word": "interact with somebody",
+   "ipa": "/ˌɪntərˈækt wɪð/",
+   "pos": "Verb",
+   "meaning": "tương tác, giao tiếp với"
+  },
+  {
+   "word": "an alternative (to something)",
+   "ipa": "/ɔːlˈtɜːnətɪv/",
+   "pos": "Noun",
+   "meaning": "lựa chọn thay thế"
+  },
+  {
+   "word": "alternative educational institutions",
+   "ipa": "/ɔːlˈtɜːnətɪv ˌedjuˈkeɪʃənl ˌɪnstɪˈtjuːʃnz/",
+   "pos": "Noun phrase",
+   "meaning": "các cơ sở giáo dục phi truyền thống"
+  },
+  {
+   "word": "focus on something",
+   "ipa": "/ˈfəʊkəs ɒn/",
+   "pos": "Verb",
+   "meaning": "tập trung vào"
+  },
+  {
+   "word": "a certain subject",
+   "ipa": "/ə ˈsɜːtn ˈsʌbdʒɪkt/",
+   "pos": "Noun phrase",
+   "meaning": "một môn học / chủ đề nào đó"
+  },
+  {
+   "word": "learn by doing something",
+   "ipa": "/lɜːn baɪ/",
+   "pos": "Verb phrase",
+   "meaning": "học bằng cách làm"
+  },
+  {
+   "word": "a debate on something",
+   "ipa": "/ə dɪˈbeɪt ɒn/",
+   "pos": "Noun",
+   "meaning": "cuộc tranh luận về"
+  },
+  {
+   "word": "have yet to do something",
+   "ipa": "/hæv jet tuː/",
+   "pos": "Structure",
+   "meaning": "vẫn chưa làm gì (trang trọng)"
+  },
+  {
+   "word": "play an important part in something",
+   "ipa": "/pleɪ ən ɪmˈpɔːtnt pɑːt ɪn/",
+   "pos": "Verb phrase",
+   "meaning": "đóng vai trò quan trọng trong"
+  }
+ ],
+ "passages": [
+  {
+   "title": "Why Vietnamese Broth Tastes So Alive",
+   "text": "If you ask a Vietnamese cook what makes a good bowl of soup, the answer is rarely a single ingredient. It is the balance. A pot of plain water with bones is **bland**, and nobody will finish it. So the cook starts with **garlic** fried until golden, a thumb of **ginger** crushed with the back of a knife, and a stalk of **lemongrass** that fills the kitchen with a fresh, lemony smell. A little **turmeric** gives the broth a warm yellow colour, and many families keep a ready-made **broth mix** in the cupboard for busy evenings.\n\nThen comes the real art of seasoning. A spoonful of **fish sauce** makes the soup deep and **salty**, while a splash of **vinegar** adds something **sour** that wakes up the tongue. Every **spice** has its place, but too much can ruin the dish. Guests who enjoy heat add **chilli sauce** at the table, and a bowl that is **spicy** enough will make you sweat. Young children, however, are **likely to** push such a bowl away after the first spoonful.\n\nCooks in Hanoi often say that balance matters more than strength. It is **likely** that a first-time visitor will find a street soup a little too strong, but after the second bowl most people begin to understand. The flavours are not loud for the sake of being loud; each one answers another, and together they make a simple meal feel complete.",
+   "summary_vi": "Bài viết giải thích cách đầu bếp Việt cân bằng các vị mặn, chua, cay và gia vị để nước dùng trở nên đậm đà.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase to its definition.",
+     "items": [
+      {
+       "word": "likely",
+       "definition": "probable; expected to happen or be true",
+       "explain": "'Likely' nghĩa là có khả năng xảy ra; trong bài: 'It is likely that a first-time visitor...'."
+      },
+      {
+       "word": "be likely to do sth",
+       "definition": "to have a good chance of doing something",
+       "explain": "Cấu trúc này diễn tả khả năng cao làm gì; bài nói trẻ nhỏ có khả năng đẩy bát ra xa."
+      },
+      {
+       "word": "garlic",
+       "definition": "a strong-smelling white bulb used in cooking, made of small cloves",
+       "explain": "Garlic là tỏi, được phi vàng đầu tiên khi nấu nước dùng."
+      },
+      {
+       "word": "ginger",
+       "definition": "a hot-tasting root used to flavour food and drinks",
+       "explain": "Ginger là gừng, củ có vị cay nồng, được đập dập cho vào nước dùng."
+      },
+      {
+       "word": "lemongrass",
+       "definition": "a tall grass with a lemon smell, used in Asian cooking",
+       "explain": "Lemongrass là sả, có mùi chanh thơm."
+      },
+      {
+       "word": "turmeric",
+       "definition": "a bright yellow powder from a root, used in curries and to colour food",
+       "explain": "Turmeric là nghệ, tạo màu vàng ấm cho nước dùng."
+      },
+      {
+       "word": "broth mix",
+       "definition": "a ready-made blend of ingredients used to make soup stock",
+       "explain": "Broth mix là gói gia vị nấu sẵn dùng cho nước dùng."
+      },
+      {
+       "word": "chilli sauce",
+       "definition": "a hot red sauce made from chillies",
+       "explain": "Chilli sauce là tương ớt, khách tự thêm để cay hơn."
+      },
+      {
+       "word": "fish sauce",
+       "definition": "a salty brown liquid made from fermented fish, used to season food",
+       "explain": "Fish sauce là nước mắm, vị mặn đậm."
+      },
+      {
+       "word": "spice",
+       "definition": "a dried plant substance used to add flavour to food",
+       "explain": "Spice là gia vị khô dùng để tạo hương vị."
+      },
+      {
+       "word": "vinegar",
+       "definition": "a sour liquid used to flavour or preserve food",
+       "explain": "Vinegar là giấm, vị chua."
+      },
+      {
+       "word": "bland",
+       "definition": "having very little taste or flavour",
+       "explain": "Bland là nhạt nhẽo, ít vị, như nồi nước chỉ có xương."
+      },
+      {
+       "word": "salty",
+       "definition": "tasting of or containing a lot of salt",
+       "explain": "Salty là mặn, vị của nước mắm."
+      },
+      {
+       "word": "spicy",
+       "definition": "having a strong, hot flavour from spices or chilli",
+       "explain": "Spicy là cay, làm người ăn đổ mồ hôi."
+      },
+      {
+       "word": "sour",
+       "definition": "having a sharp taste like lemon juice",
+       "explain": "Sour là chua, vị của giấm."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the box.",
+     "wordBank": [
+      "garlic",
+      "bland",
+      "sour",
+      "spicy",
+      "fish sauce",
+      "ginger",
+      "salty",
+      "chilli sauce"
+     ],
+     "items": [
+      {
+       "q": "Add a few cloves of ____ to the hot oil and the whole kitchen will smell wonderful.",
+       "answer": "garlic",
+       "explain": "Cloves (tép) đi với garlic, tức tỏi."
+      },
+      {
+       "q": "The soup tasted ____ until Mai added a pinch of salt and some fresh herbs.",
+       "answer": "bland",
+       "explain": "Cần thêm muối và rau thơm nên món trước đó nhạt (bland)."
+      },
+      {
+       "q": "Unripe mangoes are very ____, so many people dip them in salt.",
+       "answer": "sour",
+       "explain": "Xoài xanh có vị chua nên chấm muối; sour = chua."
+      },
+      {
+       "q": "I can't finish this curry; it is far too ____ and my mouth is on fire.",
+       "answer": "spicy",
+       "explain": "Miệng như bốc cháy nghĩa là quá cay (spicy)."
+      },
+      {
+       "q": "A drop of ____ gives noodles a salty, savoury taste.",
+       "answer": "fish sauce",
+       "explain": "Nước mắm (fish sauce) tạo vị mặn đậm cho mì."
+      },
+      {
+       "q": "Tea with fresh ____ and honey is a popular remedy for a sore throat.",
+       "answer": "ginger",
+       "explain": "Trà gừng mật ong là bài thuốc quen thuộc chữa đau họng."
+      },
+      {
+       "q": "These chips are so ____ that I had to drink two glasses of water.",
+       "answer": "salty",
+       "explain": "Phải uống nhiều nước vì khoai quá mặn (salty)."
+      },
+      {
+       "q": "Put a little ____ on your spring rolls if you like extra heat.",
+       "answer": "chilli sauce",
+       "explain": "Muốn thêm độ cay thì dùng tương ớt (chilli sauce)."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer.",
+     "items": [
+      {
+       "q": "Why does the writer call a pot of water with bones 'bland'?",
+       "options": [
+        "It has too much salt",
+        "It has very little flavour",
+        "It is too hot to eat",
+        "It contains no bones"
+       ],
+       "answer": 1,
+       "explain": "Bland nghĩa là nhạt; không có gia vị thì nước chỉ có xương rất nhạt."
+      },
+      {
+       "q": "What is the purpose of vinegar in the soup?",
+       "options": [
+        "It makes the broth yellow",
+        "It makes the soup salty",
+        "It adds a sour taste",
+        "It removes the heat"
+       ],
+       "answer": 2,
+       "explain": "Bài viết nói giấm thêm vị chua giúp 'đánh thức' lưỡi."
+      },
+      {
+       "q": "According to the cooks, how do first-time visitors usually react?",
+       "options": [
+        "They love the soup at once",
+        "They may find it too strong at first",
+        "They refuse to try it again",
+        "They always add more spice"
+       ],
+       "answer": 1,
+       "explain": "Bài nói du khách lần đầu có thể thấy hơi đậm nhưng sau bát thứ hai sẽ hiểu."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "Lemongrass gives the kitchen a fresh, lemony smell.",
+       "answer": "True",
+       "explain": "Bài ghi stalk of lemongrass làm bếp có mùi chanh tươi."
+      },
+      {
+       "q": "Turmeric makes the broth turn a deep red colour.",
+       "answer": "False",
+       "explain": "Turmeric cho nước dùng màu vàng ấm, không phải đỏ."
+      },
+      {
+       "q": "Most tourists prefer sweet soup to salty soup.",
+       "answer": "Not Given",
+       "explain": "Bài không đề cập sở thích của du khách về súp ngọt."
+      },
+      {
+       "q": "Cooks in Hanoi believe balance is more important than strength.",
+       "answer": "True",
+       "explain": "Bài viết nói cân bằng quan trọng hơn độ mạnh của vị."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A Bad Evening on the Farm",
+   "text": "Minh's father has grown rice and a second **crop** of maize on the same small farm for thirty years. \"**Sometimes you’re up, sometimes you’re down**,\" he likes to say, and the saying fits farming well. Last spring the price of fertiliser began to **go up**, and **apart from** a few neighbours who shared their tools, nobody could afford extra help.\n\nOne evening, driving the tractor home after a long day, he **was so tired that** he did not notice **a bend in the road**. The tractor slid into a ditch. His back hurt badly, but he stayed **reasonably** calm and waited until Minh arrived. Minh drove him to the **GP**, who said that he must rest for a month **so that** the muscles could heal. \"You can **go back to work** when I say so, not before,\" she added.\n\n**Even when** he felt better, the old man tried to climb back onto the tractor, and Minh had to hide the keys. Meanwhile there was good news from town, where Minh works for an agricultural company. His manager told him he was about to **get a promotion**. As they drove home that night, the narrow road began to **bend to the left** near the village, and Minh smiled. His father was right: life really does go in both directions, and this time it was going up.",
+   "summary_vi": "Cha của Minh bị tai nạn máy cày, phải nghỉ ngơi theo lời bác sĩ, trong khi Minh nhận được tin được thăng chức.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase to its definition.",
+     "items": [
+      {
+       "word": "crop",
+       "definition": "a plant grown in large amounts for food, or the amount harvested",
+       "explain": "Crop là cây trồng/vụ mùa, ví dụ vụ ngô thứ hai."
+      },
+      {
+       "word": "apart from + N/V-ing",
+       "definition": "except for; besides",
+       "explain": "Apart from = ngoại trừ/ngoài ra, giống besides."
+      },
+      {
+       "word": "go up",
+       "definition": "to rise, especially of prices or numbers",
+       "explain": "Go up dùng cho giá cả tăng lên, như giá phân bón."
+      },
+      {
+       "word": "a bend (in the road)",
+       "definition": "a curved part of a road",
+       "explain": "Danh từ a bend là khúc cua trên đường."
+      },
+      {
+       "word": "bend (to the left/right)",
+       "definition": "to curve or turn in a particular direction",
+       "explain": "Động từ bend là cua, uốn cong về một hướng."
+      },
+      {
+       "word": "reasonably",
+       "definition": "fairly; to a moderate degree",
+       "explain": "Reasonably = khá, tương đối (ở mức vừa phải)."
+      },
+      {
+       "word": "go back to work",
+       "definition": "to return to your job after a break",
+       "explain": "Go back to work là quay lại làm việc sau thời gian nghỉ."
+      },
+      {
+       "word": "S + be + so + adj + that + S + V",
+       "definition": "used to say something is so extreme that it causes a result (so + adjective + that)",
+       "explain": "Cấu trúc so + adj + that diễn tả nguyên nhân đến mức gây ra kết quả."
+      },
+      {
+       "word": "even when + clause",
+       "definition": "used to say something is true despite a surprising situation",
+       "explain": "Even when + mệnh đề: ngay cả khi, mang tính nhấn mạnh sự đối lập."
+      },
+      {
+       "word": "so that + clause",
+       "definition": "in order that; with the purpose of",
+       "explain": "So that + mệnh đề chỉ mục đích: để mà."
+      },
+      {
+       "word": "Sometimes you’re up, sometimes you’re down.",
+       "definition": "a saying meaning that life has both good and bad times",
+       "explain": "Câu nói về việc cuộc sống có lúc thăng, lúc trầm."
+      },
+      {
+       "word": "GP (general practitioner)",
+       "definition": "a family doctor who treats common illnesses outside a hospital",
+       "explain": "GP là bác sĩ đa khoa/gia đình, không làm trong bệnh viện."
+      },
+      {
+       "word": "get a promotion",
+       "definition": "to be moved to a higher, better-paid position at work",
+       "explain": "Get a promotion là được thăng chức."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the box.",
+     "wordBank": [
+      "crop",
+      "bend",
+      "go up",
+      "reasonably",
+      "so that",
+      "GP",
+      "get a promotion",
+      "even when"
+     ],
+     "items": [
+      {
+       "q": "The farmers hope the rice ____ will be better this year because of the regular rain.",
+       "answer": "crop",
+       "explain": "Vụ lúa (crop) phụ thuộc vào mưa."
+      },
+      {
+       "q": "The road makes a sharp ____ just before the bridge, so drive slowly.",
+       "answer": "bend",
+       "explain": "Khúc cua gấp ngay trước cầu; chỗ trống cần danh từ/động từ bend."
+      },
+      {
+       "q": "Prices ____ every winter because fewer vegetables are grown.",
+       "answer": "go up",
+       "explain": "Giá thường tăng (go up) khi nguồn cung giảm."
+      },
+      {
+       "q": "I couldn't sleep, so I'm ____ tired this morning, but I can still work.",
+       "answer": "reasonably",
+       "explain": "Reasonably + adj nghĩa là khá, ở mức vừa phải."
+      },
+      {
+       "q": "She took a bus ____ she would arrive before the shop closed.",
+       "answer": "so that",
+       "explain": "So that chỉ mục đích: đi xe buýt để kịp giờ."
+      },
+      {
+       "q": "Go and see your ____ if the cough lasts longer than a week.",
+       "answer": "GP",
+       "explain": "Bác sĩ gia đình (GP) là người đầu tiên bạn đi khám."
+      },
+      {
+       "q": "After working so hard for two years, Hoa hopes to ____ soon.",
+       "answer": "get a promotion",
+       "explain": "Làm việc chăm chỉ thì hy vọng được thăng chức."
+      },
+      {
+       "q": "Dad keeps working ____ he is ill, which worries the whole family.",
+       "answer": "even when",
+       "explain": "Even when he is ill = ngay cả khi ốm, nhấn mạnh sự bất ngờ."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer.",
+     "items": [
+      {
+       "q": "What happened to Minh's father?",
+       "options": [
+        "He sold his farm",
+        "He crashed his tractor into a ditch",
+        "He lost his crop to a flood",
+        "He moved to the town"
+       ],
+       "answer": 1,
+       "explain": "Bài kể chiếc máy cày trượt xuống mương vì ông không thấy khúc cua."
+      },
+      {
+       "q": "Why did the GP tell him to rest for a month?",
+       "options": [
+        "So the muscles could heal",
+        "So he could visit family",
+        "So the price would go up",
+        "So Minh could take his job"
+       ],
+       "answer": 0,
+       "explain": "Bác sĩ nói nghỉ một tháng để cơ có thể hồi phục."
+      },
+      {
+       "q": "What was the good news for Minh?",
+       "options": [
+        "His father got better",
+        "He was getting a promotion",
+        "He bought a new tractor",
+        "He won a prize"
+       ],
+       "answer": 1,
+       "explain": "Quản lý báo Minh sắp được thăng chức."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "Minh's father has farmed the same land for thirty years.",
+       "answer": "True",
+       "explain": "Bài ghi ông đã trồng lúa và ngô trên cùng một trang trại suốt ba mươi năm."
+      },
+      {
+       "q": "Many neighbours helped the family for free during the spring.",
+       "answer": "False",
+       "explain": "Chỉ một vài người hàng xóm cho mượn dụng cụ; không ai đủ tiền thuê thêm người giúp."
+      },
+      {
+       "q": "Minh's father needed an operation on his back.",
+       "answer": "Not Given",
+       "explain": "Bài không nói về phẫu thuật."
+      },
+      {
+       "q": "Minh's father tried to use the tractor before he had recovered.",
+       "answer": "True",
+       "explain": "Ngay cả khi thấy khỏe hơn, ông cố trèo lên máy cày nên Minh phải giấu chìa khóa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How Linh Learned to Study Smarter",
+   "text": "Linh is preparing for her final exams, and she has discovered that **revision** is not simply reading old notes again. Last term she tried to **memorize facts** the night before every test, and she could not **do well**. Her teacher explained that the brain has a kind of **holding area**, the short-term memory, where new information waits before it is stored for good. That is why students should **give each lesson time to soak in**.\n\nSo Linh changed her habits. Each evening she chooses **a certain subject** and **focuses on** it for an hour, instead of jumping between books. She tries to **get through** two chapters a day, and she **revises for** her English exam by listening to short recordings. Pronunciation is her weak point, especially clusters of **consonant** sounds like the ones in \"strengths\". Every weekend she chooses a topic and decides to **do an essay**, then asks her teacher to check it.\n\nThe most useful idea, she says, is to **learn by doing**: past papers teach more than any summary. After a month she began to **make progress**. In Britain, teachers give a **mark** out of ten, while in America a **grade** is usually a letter such as A or B, and Linh's family wonders which system is better. Whichever they use, she hopes to **get a good mark** in history and **get a good grade** in literature. Even her sister, who was never interested in studying, has asked her for advice.",
+   "summary_vi": "Linh thay đổi cách ôn thi: tập trung từng môn, làm bài luận và học bằng cách thực hành để tiến bộ và đạt điểm cao.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase to its definition.",
+     "items": [
+      {
+       "word": "consonant",
+       "definition": "a speech sound that is not a vowel, such as b, t or s",
+       "explain": "Consonant là phụ âm, ví dụ các âm trong 'strengths'."
+      },
+      {
+       "word": "make progress",
+       "definition": "to improve or move forward towards a goal",
+       "explain": "Make progress là tiến bộ."
+      },
+      {
+       "word": "revise for something ",
+       "definition": "to study again what you have learned before an exam (British English)",
+       "explain": "Revise for là ôn thi theo cách dùng của Anh."
+      },
+      {
+       "word": "do well",
+       "definition": "to achieve good results",
+       "explain": "Do well là làm bài tốt, đạt kết quả tốt."
+      },
+      {
+       "word": "get a good grade",
+       "definition": "to receive a high score in a course or test (American English)",
+       "explain": "Grade thường dùng ở Mỹ, ví dụ điểm chữ A/B."
+      },
+      {
+       "word": "get a good mark",
+       "definition": "to receive a high score on a piece of work (British English)",
+       "explain": "Mark thường dùng ở Anh, là điểm số."
+      },
+      {
+       "word": "do an essay",
+       "definition": "to write a short piece of writing on a subject",
+       "explain": "Do an essay đồng nghĩa với write an essay."
+      },
+      {
+       "word": "get through something",
+       "definition": "to finish a large amount of work or study",
+       "explain": "Get through là làm xong/học hết một khối lượng nội dung."
+      },
+      {
+       "word": "grade",
+       "definition": "a letter or number that shows how good someone's work is",
+       "explain": "Grade là điểm số/xếp loại, đồng nghĩa với mark."
+      },
+      {
+       "word": "mark",
+       "definition": "a number or score given for schoolwork",
+       "explain": "Mark là điểm số, như điểm trên mười."
+      },
+      {
+       "word": "revision",
+       "definition": "the activity of studying again before an exam",
+       "explain": "Revision là việc ôn tập trước kỳ thi."
+      },
+      {
+       "word": "holding area",
+       "definition": "a place where something waits temporarily before it is processed",
+       "explain": "Holding area là nơi lưu tạm, ở đây là trí nhớ ngắn hạn."
+      },
+      {
+       "word": "give something time to soak in",
+       "definition": "to allow ideas to be understood and remembered slowly",
+       "explain": "Cụm này nghĩa là cho bản thân thời gian để tiếp thu và ghi nhớ."
+      },
+      {
+       "word": "focus on something",
+       "definition": "to give all your attention to one thing",
+       "explain": "Focus on là tập trung vào một việc."
+      },
+      {
+       "word": "a certain subject",
+       "definition": "one particular topic or school course",
+       "explain": "A certain subject là một môn học/chủ đề nào đó."
+      },
+      {
+       "word": "memorize facts",
+       "definition": "to learn information by heart",
+       "explain": "Memorize facts là học thuộc lòng dữ kiện."
+      },
+      {
+       "word": "learn by doing something",
+       "definition": "to gain skills through practice instead of only reading",
+       "explain": "Learn by doing là học bằng cách làm."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the box.",
+     "wordBank": [
+      "revise for",
+      "do well",
+      "get a good grade",
+      "mark",
+      "focus on",
+      "get through",
+      "revision",
+      "learn by doing"
+     ],
+     "items": [
+      {
+       "q": "I'm going to ____ for my chemistry test by doing old exam questions.",
+       "answer": "revise for",
+       "explain": "Revise for + kỳ thi = ôn thi (Anh)."
+      },
+      {
+       "q": "Tom studied every night and will probably ____ in the final exam.",
+       "answer": "do well",
+       "explain": "Chăm học nên có khả năng làm bài tốt."
+      },
+      {
+       "q": "In the US, students want to ____ in every course to enter a good college.",
+       "answer": "get a good grade",
+       "explain": "Ở Mỹ dùng grade cho điểm chữ."
+      },
+      {
+       "q": "In Britain, a teacher puts a ____ at the top of your homework, often a number.",
+       "answer": "mark",
+       "explain": "Mark là điểm số trên bài, hay dùng ở Anh."
+      },
+      {
+       "q": "Please ____ one thing at a time, or you'll forget everything.",
+       "answer": "focus on",
+       "explain": "Focus on = tập trung vào một việc."
+      },
+      {
+       "q": "We have to ____ ten pages of grammar before Friday.",
+       "answer": "get through",
+       "explain": "Get through = làm xong/học hết một khối lượng."
+      },
+      {
+       "q": "Good ____ should start weeks before the exam, not the night before.",
+       "answer": "revision",
+       "explain": "Revision là việc ôn tập, chuẩn bị trước kỳ thi."
+      },
+      {
+       "q": "Chef Nam says the best way is to ____, so his students cook every day.",
+       "answer": "learn by doing",
+       "explain": "Học nấu ăn bằng cách thực hành nên dùng learn by doing."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer.",
+     "items": [
+      {
+       "q": "Why did Linh fail to do well last term?",
+       "options": [
+        "She read too slowly",
+        "She memorized facts just before tests",
+        "She skipped her classes",
+        "She disliked her teacher"
+       ],
+       "answer": 1,
+       "explain": "Cô học thuộc dữ kiện ngay trước mỗi bài kiểm tra nên kết quả không tốt."
+      },
+      {
+       "q": "What is the 'holding area' in the text?",
+       "options": [
+        "A classroom",
+        "Short-term memory",
+        "A library",
+        "A teacher's office"
+       ],
+       "answer": 1,
+       "explain": "Bài giải thích holding area là trí nhớ ngắn hạn nơi thông tin chờ được lưu lại."
+      },
+      {
+       "q": "What does Linh do every weekend?",
+       "options": [
+        "She does an essay",
+        "She takes a holiday",
+        "She goes to a lecture",
+        "She revises with her sister"
+       ],
+       "answer": 0,
+       "explain": "Mỗi cuối tuần cô chọn một chủ đề và viết một bài luận."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "Linh studies several subjects at once each evening.",
+       "answer": "False",
+       "explain": "Mỗi tối cô chỉ chọn một môn và tập trung một giờ."
+      },
+      {
+       "q": "Linh finds pronunciation of consonant clusters difficult.",
+       "answer": "True",
+       "explain": "Bài ghi phát âm là điểm yếu, đặc biệt cụm phụ âm."
+      },
+      {
+       "q": "Linh's sister wants to study medicine.",
+       "answer": "Not Given",
+       "explain": "Bài không nói về nghề nghiệp mơ ước của chị/em gái."
+      },
+      {
+       "q": "A grade in America is usually a letter.",
+       "answer": "True",
+       "explain": "Bài ghi ở Mỹ grade thường là chữ cái như A hoặc B."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Rethinking the Classroom",
+   "text": "A **debate on** the future of schools has returned to the headlines. Teachers, parents and politicians **are divided on** how to **reform** the system, and many of them ask **whether** exams should stay at the centre of education. Traditional schooling usually **involves** sitting in rows, listening to a teacher and taking written tests. Critics say this method **is based on** memory alone, so it can **assess** only a small part of what a child knows. A **complete assessment of** a student, they argue, should also look at creativity, teamwork and practical skills.\n\nSupporters of change point out that some children **are good at** solving problems in groups but poor at timed exams. They suggest a curriculum that is **a mix of** theory **and** practice, where students **apply what they have learned to** real situations. Experts believe such children **are capable of** thinking critically if they are trusted, and they often **achieve better results** when lessons feel useful.\n\nMeanwhile, schools are trying new ideas. Some encourage pupils to **interact with** older learners, others offer **an alternative to** the standard exam, such as a portfolio of projects. **Alternative educational institutions**, including forest schools and online academies, are growing quickly. Technology also **plays an important part in** these changes, because it allows lessons to be personal.\n\nYet the government **has yet to** decide how far reform should go. Until then, the argument will continue, and every family will have an opinion.",
+   "summary_vi": "Bài viết bàn về cuộc tranh luận cải cách giáo dục: thi cử truyền thống, đánh giá toàn diện và các hình thức học thay thế.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase to its definition.",
+     "items": [
+      {
+       "word": "involve something",
+       "definition": "to include something as a necessary part",
+       "explain": "Involve nghĩa là bao gồm/liên quan đến; trường truyền thống gồm ngồi nghe giảng, thi viết."
+      },
+      {
+       "word": "be divided on something",
+       "definition": "to hold different opinions about something",
+       "explain": "Be divided on là bị chia rẽ ý kiến về vấn đề nào đó."
+      },
+      {
+       "word": "whether + clause",
+       "definition": "used to introduce two or more possibilities, 'if or not'",
+       "explain": "Whether + clause nghĩa là liệu... hay không."
+      },
+      {
+       "word": "assess somebody / something",
+       "definition": "to judge the ability or quality of someone",
+       "explain": "Assess là đánh giá năng lực hoặc chất lượng."
+      },
+      {
+       "word": "a complete assessment (of something)",
+       "definition": "a full and thorough judgement of someone's or something's quality",
+       "explain": "A complete assessment là sự đánh giá đầy đủ, toàn diện."
+      },
+      {
+       "word": "be based on something",
+       "definition": "to use something as the starting point or foundation",
+       "explain": "Be based on là dựa trên một nền tảng nào đó."
+      },
+      {
+       "word": "reform something",
+       "definition": "to improve a system by making important changes",
+       "explain": "Reform là cải cách, cải tổ một hệ thống."
+      },
+      {
+       "word": "be good at doing something",
+       "definition": "to have skill in doing something",
+       "explain": "Be good at doing là giỏi làm việc gì."
+      },
+      {
+       "word": "apply something to something",
+       "definition": "to use knowledge or a rule in a particular situation",
+       "explain": "Apply... to là áp dụng kiến thức vào tình huống."
+      },
+      {
+       "word": "achieve better results",
+       "definition": "to get improved outcomes or scores",
+       "explain": "Achieve better results là đạt kết quả tốt hơn."
+      },
+      {
+       "word": "a mix of something and something",
+       "definition": "a combination of two or more different things",
+       "explain": "A mix of... and... là sự kết hợp của hai thứ."
+      },
+      {
+       "word": "be capable of doing something",
+       "definition": "to have the ability to do something",
+       "explain": "Be capable of + V-ing là có khả năng làm gì."
+      },
+      {
+       "word": "interact with somebody",
+       "definition": "to communicate or work together with someone",
+       "explain": "Interact with là tương tác, giao tiếp với ai."
+      },
+      {
+       "word": "an alternative (to something)",
+       "definition": "another choice that can be used instead",
+       "explain": "An alternative (to) là lựa chọn thay thế."
+      },
+      {
+       "word": "alternative educational institutions",
+       "definition": "schools or courses that differ from the traditional system",
+       "explain": "Cụm này chỉ cơ sở giáo dục phi truyền thống."
+      },
+      {
+       "word": "a debate on something",
+       "definition": "a formal or public discussion of a topic with different views",
+       "explain": "A debate on là cuộc tranh luận về một chủ đề."
+      },
+      {
+       "word": "have yet to do something",
+       "definition": "to not have done something so far (formal)",
+       "explain": "Have yet to nghĩa là vẫn chưa làm gì (trang trọng)."
+      },
+      {
+       "word": "play an important part in something",
+       "definition": "to have a major role in something",
+       "explain": "Play an important part in là đóng vai trò quan trọng trong."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word or phrase from the box.",
+     "wordBank": [
+      "whether",
+      "are based",
+      "interact with",
+      "is good at",
+      "a mix",
+      "has yet to",
+      "a complete assessment",
+      "an alternative"
+     ],
+     "items": [
+      {
+       "q": "Experts disagree about ____ homework helps children learn.",
+       "answer": "whether",
+       "explain": "Whether + clause = liệu... hay không."
+      },
+      {
+       "q": "The school's new rules ____ on feedback from parents and students.",
+       "answer": "are based",
+       "explain": "Be based on = dựa trên; phần chữ đi sau là 'on'."
+      },
+      {
+       "q": "Children learn faster when they ____ older pupils in mixed groups.",
+       "answer": "interact with",
+       "explain": "Interact with = tương tác với."
+      },
+      {
+       "q": "My brother ____ solving puzzles, but he hates writing long reports.",
+       "answer": "is good at",
+       "explain": "Be good at + V-ing = giỏi làm việc gì."
+      },
+      {
+       "q": "The teacher uses ____ of lectures and group work to keep students interested.",
+       "answer": "a mix",
+       "explain": "A mix of... and... = sự kết hợp của hai thứ."
+      },
+      {
+       "q": "The committee ____ publish its final report, so nobody knows the decision.",
+       "answer": "has yet to",
+       "explain": "Have yet to = vẫn chưa làm gì."
+      },
+      {
+       "q": "A single test is not ____ of a student's real ability.",
+       "answer": "a complete assessment",
+       "explain": "Một bài kiểm tra không thể là sự đánh giá toàn diện."
+      },
+      {
+       "q": "Many parents look for ____ to the traditional school system.",
+       "answer": "an alternative",
+       "explain": "An alternative to = lựa chọn thay thế cho."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer.",
+     "items": [
+      {
+       "q": "What do critics say about traditional exams?",
+       "options": [
+        "They are too creative",
+        "They assess only a small part of what children know",
+        "They are based on practical skills",
+        "They are not used anywhere"
+       ],
+       "answer": 1,
+       "explain": "Bài nói phương pháp này dựa vào trí nhớ nên chỉ đánh giá được một phần nhỏ."
+      },
+      {
+       "q": "What kind of curriculum do supporters of change suggest?",
+       "options": [
+        "Only theory",
+        "Only written exams",
+        "A mix of theory and practice",
+        "No lessons at all"
+       ],
+       "answer": 2,
+       "explain": "Họ đề xuất chương trình kết hợp lý thuyết và thực hành."
+      },
+      {
+       "q": "What has the government done so far?",
+       "options": [
+        "It has abolished exams",
+        "It has not yet decided how far reform should go",
+        "It has closed alternative schools",
+        "It has banned technology"
+       ],
+       "answer": 1,
+       "explain": "Chính phủ vẫn chưa quyết định mức độ cải cách."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "Teachers and politicians all agree on how to reform schools.",
+       "answer": "False",
+       "explain": "Bài nói họ bị chia rẽ ý kiến về cách cải cách."
+      },
+      {
+       "q": "Technology helps make lessons more personal.",
+       "answer": "True",
+       "explain": "Bài viết ghi công nghệ cho phép bài học mang tính cá nhân hóa."
+      },
+      {
+       "q": "Forest schools are cheaper than traditional schools.",
+       "answer": "Not Given",
+       "explain": "Bài không so sánh chi phí."
+      },
+      {
+       "q": "A portfolio of projects is mentioned as an alternative to the standard exam.",
+       "answer": "True",
+       "explain": "Bài nêu danh mục dự án như lựa chọn thay cho kỳ thi tiêu chuẩn."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
