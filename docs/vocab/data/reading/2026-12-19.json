@@ -1,0 +1,1851 @@
+{
+ "words": [
+  {
+   "word": "easy to deal with",
+   "ipa": "",
+   "pos": "Phrase V",
+   "meaning": "dễ làm việc cùng / dễ giao tiếp / dễ hòa hợp, không gây khó khăn"
+  },
+  {
+   "word": "comply with",
+   "ipa": "/kəmˈplaɪ/",
+   "pos": "Verb",
+   "meaning": "Tuân theo, chịu theo, chấp hành, cam kết"
+  },
+  {
+   "word": "run out = expire",
+   "ipa": "",
+   "pos": "Verb",
+   "meaning": "Hết hạn"
+  },
+  {
+   "word": "get to know each other",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "Tìm hiểu nhau, dần hiểu nhau hơn"
+  },
+  {
+   "word": "bat",
+   "ipa": "/bæt/",
+   "pos": "Noun",
+   "meaning": "gậy"
+  },
+  {
+   "word": "tiptoe toward",
+   "ipa": "ˈtɪp.toʊ/",
+   "pos": "Verb",
+   "meaning": "đi nhón chân, đi rón rén về phía..."
+  },
+  {
+   "word": "panic",
+   "ipa": "/ˈpænɪk/",
+   "pos": "Verb",
+   "meaning": "hoảng hốt"
+  },
+  {
+   "word": "squeal",
+   "ipa": "/skwilz/",
+   "pos": "Verb",
+   "meaning": "kêu ré lên, thét, la"
+  },
+  {
+   "word": "pull...over...",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "Trùm/ phủ cái gì lên cái gì"
+  },
+  {
+   "word": "windowsill",
+   "ipa": "/ˈwɪndoʊsɪl/",
+   "pos": "Noun",
+   "meaning": "Bệ cửa sổ"
+  },
+  {
+   "word": "tutu",
+   "ipa": "/'tu:tu:/",
+   "pos": "Noun",
+   "meaning": "Váy xoè (của vũ nữ)"
+  },
+  {
+   "word": "wrap",
+   "ipa": "/ræp/",
+   "pos": "Verb",
+   "meaning": "bao phủ, gói"
+  },
+  {
+   "word": "ridiculous",
+   "ipa": "/rɪˈdɪkjələs/",
+   "pos": "Adj",
+   "meaning": "lố bịch; lố lăng"
+  },
+  {
+   "word": "dance moves",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "các động tác nhảy"
+  },
+  {
+   "word": "hops down to...",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "nhảy xuống đâu"
+  },
+  {
+   "word": "convince",
+   "ipa": "/kənˈvɪns/",
+   "pos": "Verb",
+   "meaning": "Thuyết phục ai đó thay đổi suy nghĩ"
+  },
+  {
+   "word": "convince sb that + Clause",
+   "ipa": "",
+   "pos": "",
+   "meaning": "Thuyết phục ai đó rằng..."
+  },
+  {
+   "word": "convincing",
+   "ipa": "/kənˈvɪn.sɪŋ/",
+   "pos": "Adj",
+   "meaning": "Có sức thuyết phục (Dùng cho sự vật/ sự việc)"
+  },
+  {
+   "word": "convinced",
+   "ipa": "/kənˈvɪnst/",
+   "pos": "Adj",
+   "meaning": "Bị thuyết phục/ Tin chắc (Dùng cho người)"
+  },
+  {
+   "word": "persuade sb to do st",
+   "ipa": "/pɚˈsweɪd/",
+   "pos": "Verb",
+   "meaning": "Thuyết phục ai đó thay đổi hành vi"
+  },
+  {
+   "word": "persuasion",
+   "ipa": "/pɚˈsweɪ.ʒən/",
+   "pos": "",
+   "meaning": "Sự thuyết phục"
+  },
+  {
+   "word": "persuasive",
+   "ipa": "/pɚˈsweɪ.sɪv/",
+   "pos": "",
+   "meaning": "Có tính thuyết phục"
+  },
+  {
+   "word": "cupboard",
+   "ipa": "/ˈkʌb.ɚd/",
+   "pos": "Noun",
+   "meaning": "tủ đựng đồ"
+  },
+  {
+   "word": "sheet",
+   "ipa": "/ʃiːt/",
+   "pos": "",
+   "meaning": "ga trải giường"
+  },
+  {
+   "word": "a one-bedroom flat",
+   "ipa": "",
+   "pos": "",
+   "meaning": "căn hộ có một phòng ngủ"
+  },
+  {
+   "word": "live in a four-bedroom house",
+   "ipa": "",
+   "pos": "",
+   "meaning": "sống trong một căn nhà có bốn phòng ngủ"
+  },
+  {
+   "word": "a bedroom with an en-suite bathroom",
+   "ipa": "/ˌɑːn ˈswiːt/",
+   "pos": "",
+   "meaning": "phòng ngủ có phòng tắm riêng bên trong/nối liền"
+  },
+  {
+   "word": "turn on the tap",
+   "ipa": "",
+   "pos": "",
+   "meaning": "mở vòi nước"
+  },
+  {
+   "word": "turn off the tap",
+   "ipa": "",
+   "pos": "",
+   "meaning": "tắt vòi nước"
+  },
+  {
+   "word": "keep something in the fridge",
+   "ipa": "/frɪdʒ/",
+   "pos": "",
+   "meaning": "để/bảo quản thứ gì trong tủ lạnh"
+  },
+  {
+   "word": "put something in the freezer",
+   "ipa": "",
+   "pos": "",
+   "meaning": "cho/để thứ gì vào ngăn đông"
+  },
+  {
+   "word": "a fridge-freezer",
+   "ipa": "/ˌfrɪdʒˈfriː.zɚ/",
+   "pos": "",
+   "meaning": "tủ lạnh kết hợp ngăn/tủ đông"
+  },
+  {
+   "word": "a electric cooker",
+   "ipa": "",
+   "pos": "",
+   "meaning": "bếp ga / bếp điện"
+  },
+  {
+   "word": "put something in the oven",
+   "ipa": "",
+   "pos": "",
+   "meaning": "cho thứ gì vào lò nướng"
+  },
+  {
+   "word": "heat something in the microwave",
+   "ipa": "",
+   "pos": "",
+   "meaning": "hâm/làm nóng thứ gì bằng lò vi sóng"
+  },
+  {
+   "word": "kitchen cupboard",
+   "ipa": "",
+   "pos": "",
+   "meaning": "tủ đựng đồ trong bếp"
+  },
+  {
+   "word": "a big soft sofa",
+   "ipa": "",
+   "pos": "",
+   "meaning": "một chiếc sofa lớn, mềm"
+  },
+  {
+   "word": "likely",
+   "ipa": "/ˈlaɪ.kli/",
+   "pos": "Adjective",
+   "meaning": "có khả năng"
+  },
+  {
+   "word": "be likely to do sth",
+   "ipa": "/biː ˈlaɪ.kli tə duː ˌsʌm.θɪŋ/",
+   "pos": "Collocation",
+   "meaning": "có khả năng làm gì"
+  },
+  {
+   "word": "give sb a refund",
+   "ipa": "/ɡɪv ˌsʌm.bə.di ə ˈriː.fʌnd/",
+   "pos": "Collocation",
+   "meaning": "hoàn tiền cho ai"
+  },
+  {
+   "word": "get a refund",
+   "ipa": "/ɡet ə ˈriː.fʌnd/",
+   "pos": "Collocation",
+   "meaning": "được/nhận lại tiền"
+  },
+  {
+   "word": "broth mix",
+   "ipa": "/brɔːθ mɪks/",
+   "pos": "Noun",
+   "meaning": "gia vị/hỗn hợp dùng để nấu nước dùng"
+  },
+  {
+   "word": "spice",
+   "ipa": "/spaɪs/",
+   "pos": "Noun",
+   "meaning": "gia vị"
+  },
+  {
+   "word": "vinegar",
+   "ipa": "/ˈvɪn.ɪ.ɡɚ/",
+   "pos": "Noun",
+   "meaning": "giấm"
+  },
+  {
+   "word": "salty",
+   "ipa": "/ˈsɔːl.ti/",
+   "pos": "Adj",
+   "meaning": "mặn"
+  },
+  {
+   "word": "mackerel",
+   "ipa": "/ˈmækrəl/",
+   "pos": "Noun",
+   "meaning": "cá thu"
+  },
+  {
+   "word": "clam",
+   "ipa": "/klæm/",
+   "pos": "Noun",
+   "meaning": "nghêu/ngao"
+  },
+  {
+   "word": "spend time/ money V_ing",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "dành thời gian hoặc tiền làm gì"
+  },
+  {
+   "word": "boil something (in a saucepan)",
+   "ipa": "/bɔɪl ˈsʌmθɪŋ/",
+   "pos": "Collocation",
+   "meaning": "luộc, đun sôi cái gì (trong nồi)"
+  },
+  {
+   "word": "fry something (in a frying pan)",
+   "ipa": "/fraɪ ˈsʌmθɪŋ/",
+   "pos": "Collocation",
+   "meaning": "chiên, rán cái gì (trong chảo)"
+  },
+  {
+   "word": "grill something (under a grill)",
+   "ipa": "/ɡrɪl ˈsʌmθɪŋ/",
+   "pos": "Collocation",
+   "meaning": "nướng vỉ cái gì (nhiệt từ phía trên)"
+  },
+  {
+   "word": "roast something (in the oven)",
+   "ipa": "/rəʊst ˈsʌmθɪŋ/",
+   "pos": "Collocation",
+   "meaning": "quay cái gì trong lò (có dầu/mỡ)"
+  },
+  {
+   "word": "bake something (in the oven)",
+   "ipa": "/beɪk ˈsʌmθɪŋ/",
+   "pos": "Collocation",
+   "meaning": "nướng cái gì trong lò (bánh, không dầu)"
+  },
+  {
+   "word": "follow a recipe",
+   "ipa": "/ˈfɒləʊ ə ˈresəpi/",
+   "pos": "Collocation",
+   "meaning": "làm theo công thức"
+  },
+  {
+   "word": "a good cook",
+   "ipa": "/ə ɡʊd kʊk/",
+   "pos": "Noun",
+   "meaning": "người nấu ăn giỏi"
+  },
+  {
+   "word": "on the banks of the river",
+   "ipa": "/ɒn ðə bæŋks əv ðə ˈrɪv.ər/",
+   "pos": "Collocation",
+   "meaning": "bên bờ sông"
+  },
+  {
+   "word": "woods",
+   "ipa": "/wʊdz/",
+   "pos": "Noun",
+   "meaning": "khu rừng nhỏ, khu cây cối"
+  },
+  {
+   "word": "be khoảng cách + away",
+   "ipa": "/əˈweɪ/",
+   "pos": "Phrase",
+   "meaning": "cách đó bao xa"
+  },
+  {
+   "word": "tractor",
+   "ipa": "/ˈtræk.tər/",
+   "pos": "Noun",
+   "meaning": "máy kéo"
+  },
+  {
+   "word": "a bend (in the road)",
+   "ipa": "/bend/",
+   "pos": "Noun",
+   "meaning": "khúc cua"
+  },
+  {
+   "word": "bend (to the left/right)",
+   "ipa": "/bend/",
+   "pos": "Verb",
+   "meaning": "(đường) cua, uốn cong"
+  },
+  {
+   "word": "crash into something",
+   "ipa": "/kræʃ ˈɪntuː/",
+   "pos": "Verb",
+   "meaning": "đâm vào cái gì"
+  },
+  {
+   "word": "a parked car",
+   "ipa": "/ə pɑːkt kɑː/",
+   "pos": "Phrase N",
+   "meaning": "xe đang đỗ"
+  },
+  {
+   "word": "on the opposite side of the road",
+   "ipa": "/ɒn ðə ˈɒpəzɪt saɪd əv ðə rəʊd/",
+   "pos": "Prep",
+   "meaning": "ở phía bên kia đường"
+  },
+  {
+   "word": "injure somebody",
+   "ipa": "/ˈɪndʒə/",
+   "pos": "Verb",
+   "meaning": "làm ai bị thương"
+  },
+  {
+   "word": "damage to something",
+   "ipa": "/ˈdæmɪdʒ tuː/",
+   "pos": "Noun",
+   "meaning": "thiệt hại đối với cái gì"
+  },
+  {
+   "word": "private school",
+   "ipa": "/ˈpraɪvət skuːl/",
+   "pos": "Noun",
+   "meaning": "trường tư"
+  },
+  {
+   "word": "send somebody to school",
+   "ipa": "/send/",
+   "pos": "Verb phrase",
+   "meaning": "cho ai đi học (ở trường nào)"
+  },
+  {
+   "word": "primary school",
+   "ipa": "/ˈpraɪməri skuːl/",
+   "pos": "Noun",
+   "meaning": "trường tiểu học"
+  },
+  {
+   "word": "pupil",
+   "ipa": "/ˈpjuːpl/",
+   "pos": "Noun",
+   "meaning": "học sinh (Anh-Anh)"
+  },
+  {
+   "word": "stay at school",
+   "ipa": "/steɪ ət skuːl/",
+   "pos": "Verb phrase",
+   "meaning": "ở lại trường học tiếp"
+  },
+  {
+   "word": "further education",
+   "ipa": "/ˌfɜːðər ˌedjuˈkeɪʃn/",
+   "pos": "Noun",
+   "meaning": "giáo dục tiếp tục (học nghề, cao đẳng sau phổ thông)"
+  },
+  {
+   "word": "alphabet",
+   "ipa": "/ˈælfəbet/",
+   "pos": "Noun",
+   "meaning": "bảng chữ cái"
+  },
+  {
+   "word": "do some revision",
+   "ipa": "/duː səm rɪˈvɪʒn/",
+   "pos": "Verb phrase",
+   "meaning": "ôn tập (một chút)"
+  },
+  {
+   "word": "do exam preparation",
+   "ipa": "/duː ɪɡˈzæm ˌprepəˈreɪʃn/",
+   "pos": "Verb phrase",
+   "meaning": "luyện thi, chuẩn bị cho kỳ thi"
+  },
+  {
+   "word": "with a bit of luck",
+   "ipa": "/wɪð ə bɪt əv lʌk/",
+   "pos": "Phrase",
+   "meaning": "nếu may mắn một chút"
+  },
+  {
+   "word": "material",
+   "ipa": "/məˈtɪə.ri.əl/",
+   "pos": "Noun (uncountable, trong nghĩa này)",
+   "meaning": "Tài liệu học tập; nội dung hoặc kiến thức cần học"
+  },
+  {
+   "word": "get a place (at somewhere)",
+   "ipa": "/ɡet ə pleɪs/",
+   "pos": "Verb phrase",
+   "meaning": "đỗ / có suất học (ở trường nào)"
+  },
+  {
+   "word": "GP (general practitioner)",
+   "ipa": "/ˌdʒiː ˈpiː/",
+   "pos": "Noun",
+   "meaning": "bác sĩ đa khoa/bác sĩ gia đình (không làm ở bệnh viện)"
+  },
+  {
+   "word": "work for something / somebody",
+   "ipa": "/wɜːk fɔː/",
+   "pos": "Verb phrase",
+   "meaning": "làm việc cho (công ty / người nào)"
+  },
+  {
+   "word": "get a promotion",
+   "ipa": "/ɡet ə prəˈməʊʃn/",
+   "pos": "Verb phrase",
+   "meaning": "được thăng chức"
+  },
+  {
+   "word": "This is especially the case for somebody / something.",
+   "ipa": "/ðɪs ɪz ɪˈspeʃəli ðə keɪs fə/",
+   "pos": "Sentence pattern",
+   "meaning": "Điều này đặc biệt đúng với ai / trường hợp nào"
+  },
+  {
+   "word": "be divided on something",
+   "ipa": "/bi dɪˈvaɪdɪd ɒn/",
+   "pos": "Verb phrase",
+   "meaning": "bị chia rẽ ý kiến về"
+  },
+  {
+   "word": "reform something",
+   "ipa": "/rɪˈfɔːm/",
+   "pos": "Verb",
+   "meaning": "cải cách, cải tổ cái gì đó"
+  },
+  {
+   "word": "memorize facts",
+   "ipa": "/ˈmeməraɪz fækts/",
+   "pos": "Verb phrase",
+   "meaning": "học thuộc lòng các dữ kiện"
+  },
+  {
+   "word": "apply something to something",
+   "ipa": "/əˈplaɪ tuː/",
+   "pos": "Verb",
+   "meaning": "áp dụng vào"
+  },
+  {
+   "word": "a portfolio",
+   "ipa": "/pɔːtˈfəʊliəʊ/",
+   "pos": "Noun",
+   "meaning": "tập hồ sơ các bài đã làm (trong bài); danh mục đầu tư"
+  },
+  {
+   "word": "a collection of work",
+   "ipa": "/ə kəˈlekʃn əv wɜːk/",
+   "pos": "Noun phrase",
+   "meaning": "tập hợp các bài làm, sản phẩm đã hoàn thành"
+  },
+  {
+   "word": "take time off",
+   "ipa": "",
+   "pos": "Verb",
+   "meaning": "Nghỉ làm/nghỉ học"
+  },
+  {
+   "word": "a job application",
+   "ipa": "/ə dʒɒb ˌæplɪˈkeɪʃn/",
+   "pos": "Noun phrase",
+   "meaning": "đơn xin việc, hồ sơ ứng tuyển"
+  },
+  {
+   "word": "apply for something",
+   "ipa": "/əˈplaɪ fɔː/",
+   "pos": "Verb",
+   "meaning": "nộp đơn xin (việc, học bổng, visa)"
+  },
+  {
+   "word": "apply to somebody / something",
+   "ipa": "/əˈplaɪ tuː/",
+   "pos": "Verb",
+   "meaning": "nộp đơn vào (công ty, trường, tổ chức)"
+  },
+  {
+   "word": "hire somebody as something",
+   "ipa": "/ˈhaɪə ˈsʌmbədi æz/",
+   "pos": "Verb phrase",
+   "meaning": "thuê, tuyển ai vào vị trí gì"
+  },
+  {
+   "word": "a starting salary",
+   "ipa": "/ə ˈstɑːtɪŋ ˈsæləri/",
+   "pos": "Noun phrase",
+   "meaning": "mức lương khởi điểm"
+  },
+  {
+   "word": "go on a training course",
+   "ipa": "/ɡəʊ ɒn ə ˈtreɪnɪŋ kɔːs/",
+   "pos": "Verb phrase",
+   "meaning": "tham gia một khóa đào tạo"
+  },
+  {
+   "word": "professional skills",
+   "ipa": "/prəˈfeʃənl skɪlz/",
+   "pos": "Noun phrase",
+   "meaning": "kỹ năng chuyên môn, kỹ năng nghề nghiệp"
+  },
+  {
+   "word": "practical experience",
+   "ipa": "/ˈpræktɪkl ɪkˈspɪəriəns/",
+   "pos": "Noun phrase",
+   "meaning": "kinh nghiệm thực tế"
+  },
+  {
+   "word": "promote somebody (to something)",
+   "ipa": "/prəˈməʊt/",
+   "pos": "Verb",
+   "meaning": "thăng chức cho ai (lên vị trí gì)"
+  },
+  {
+   "word": "a pay rise",
+   "ipa": "/ə peɪ raɪz/",
+   "pos": "Noun phrase",
+   "meaning": "sự tăng lương"
+  },
+  {
+   "word": "take on more responsibilities",
+   "ipa": "/teɪk ɒn mɔː rɪˌspɒnsəˈbɪlətiz/",
+   "pos": "Verb phrase",
+   "meaning": "nhận thêm trách nhiệm"
+  },
+  {
+   "word": "sack somebody",
+   "ipa": "/sæk/",
+   "pos": "Verb",
+   "meaning": "sa thải ai (thân mật)"
+  },
+  {
+   "word": "lay somebody off",
+   "ipa": "/leɪ ˈsʌmbədi ɒf/",
+   "pos": "Verb phrase",
+   "meaning": "cho ai nghỉ việc (do cắt giảm nhân sự)"
+  },
+  {
+   "word": "be given the sack",
+   "ipa": "/bi ˈɡɪvn ðə sæk/",
+   "pos": "Verb phrase",
+   "meaning": "bị sa thải"
+  },
+  {
+   "word": "unemployed",
+   "ipa": "/ˌʌnɪmˈplɔɪd/",
+   "pos": "Adjective",
+   "meaning": "thất nghiệp"
+  },
+  {
+   "word": "be out of work",
+   "ipa": "/bi aʊt əv wɜːk/",
+   "pos": "Adjective phrase",
+   "meaning": "không có việc làm"
+  },
+  {
+   "word": "gain international experience",
+   "ipa": "/ɡeɪn ˌɪntəˈnæʃnəl ɪkˈspɪəriəns/",
+   "pos": "Verb phrase",
+   "meaning": "tích lũy kinh nghiệm quốc tế"
+  },
+  {
+   "word": "resign (from something)",
+   "ipa": "/rɪˈzaɪn/",
+   "pos": "Verb",
+   "meaning": "từ chức, xin nghỉ việc"
+  },
+  {
+   "word": "a letter of resignation",
+   "ipa": "/ə ˈletər əv ˌrezɪɡˈneɪʃn/",
+   "pos": "Noun phrase",
+   "meaning": "đơn xin thôi việc"
+  },
+  {
+   "word": "dream of doing something",
+   "ipa": "/driːm əv/",
+   "pos": "Verb phrase",
+   "meaning": "mơ ước được làm gì"
+  },
+  {
+   "word": "an accounting consultancy",
+   "ipa": "/ən əˈkaʊntɪŋ kənˈsʌltənsi/",
+   "pos": "Noun phrase",
+   "meaning": "công ty tư vấn kế toán"
+  },
+  {
+   "word": "gradually employ somebody",
+   "ipa": "/ˈɡrædʒuəli ɪmˈplɔɪ/",
+   "pos": "Verb phrase",
+   "meaning": "từng bước tuyển dụng ai"
+  },
+  {
+   "word": "be willing to face difficulties",
+   "ipa": "/bi ˈwɪlɪŋ tuː feɪs ˈdɪfɪkltiz/",
+   "pos": "Verb phrase",
+   "meaning": "sẵn sàng đối mặt với khó khăn"
+  },
+  {
+   "word": "happen overnight",
+   "ipa": "/ˈhæpən ˌəʊvəˈnaɪt/",
+   "pos": "Verb phrase",
+   "meaning": "xảy ra chỉ sau một đêm, xảy ra nhanh chóng"
+  },
+  {
+   "word": "at the age of + number",
+   "ipa": "/æt ði eɪdʒ əv/",
+   "pos": "Phrase",
+   "meaning": "ở tuổi..."
+  },
+  {
+   "word": "eventually",
+   "ipa": "/ɪˈventʃuəli/",
+   "pos": "Adverb",
+   "meaning": "cuối cùng, rốt cuộc (sau một thời gian dài)"
+  },
+  {
+   "word": "meaningful",
+   "ipa": "/ˈmiːnɪŋfl/",
+   "pos": "Adjective",
+   "meaning": "có ý nghĩa"
+  },
+  {
+   "word": "mark a deadline on the calendar",
+   "ipa": "/mɑːk ə ˈdedlaɪn ɒn ðə ˈkælɪndə/",
+   "pos": "cụm động từ (calendar: n)",
+   "meaning": "đánh dấu hạn chót lên lịch"
+  },
+  {
+   "word": "write something in my diary",
+   "ipa": "/raɪt / tʃek ˈsʌmθɪŋ ɪn maɪ ˈdaɪəri/",
+   "pos": "cụm động từ (diary: n)",
+   "meaning": "ghi vào / xem lại trong sổ lịch hẹn"
+  },
+  {
+   "word": "constant updates",
+   "ipa": "/ˈkɒnstənt ʌpˈdeɪts/",
+   "pos": "cụm danh từ",
+   "meaning": "những lần cập nhật liên tục, hết lần này đến lần khác"
+  }
+ ],
+ "passages": [
+  {
+   "title": "My First Flat and My Kitchen Lessons",
+   "text": "When I left home, I rented **a one-bedroom flat** in the city, while my parents still **live in a four-bedroom house** by the sea. My place was tiny: **a bedroom with an en-suite bathroom**, **a big soft sofa** and a narrow kitchen. I kept clean **sheets** in a **cupboard** under the stairs and my plates in a **kitchen cupboard** above the sink. The equipment was simple: **an electric cooker**, a microwave and **a fridge-freezer** that hummed all night.\n\nI could hardly cook at first, so my neighbour Mai, **a good cook**, gave me lessons. She told me to **follow a recipe** carefully and never to **spend time cooking** without a plan. We began with small rules. **Turn on the tap** to wash the vegetables, then **turn off the tap** to save water. **Keep fish in the fridge** until you need it, and **put the leftovers in the freezer** if nobody will eat them soon. When you are in a hurry, **heat soup in the microwave**.\n\nHer best dishes used simple methods. We would **boil** eggs in a saucepan, **fry** onions in a frying pan, **grill** a **mackerel** until the skin was crisp, **roast** a chicken and **bake** a cake. Each time we had to **put the tray in the oven** carefully.\n\nMy favourite was her soup. She used a **broth mix**, a pinch of **spice**, a spoonful of **vinegar** and fresh **clams** from the market. If it tasted too **salty**, she simply added water.",
+   "summary_vi": "Một người kể về căn hộ đầu tiên và những bài học nấu ăn từ người hàng xóm Mai.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase with its English definition.",
+     "items": [
+      {
+       "word": "a one-bedroom flat",
+       "definition": "a small apartment with only one room for sleeping",
+       "explain": "Flat = căn hộ; one-bedroom = chỉ có một phòng ngủ."
+      },
+      {
+       "word": "live in a four-bedroom house",
+       "definition": "to have your home in a house with four rooms for sleeping",
+       "explain": "Nghĩa tiếng Việt: sống trong một căn nhà có bốn phòng ngủ."
+      },
+      {
+       "word": "a bedroom with an en-suite bathroom",
+       "definition": "a sleeping room that has its own bathroom attached",
+       "explain": "Nghĩa tiếng Việt: phòng ngủ có phòng tắm riêng bên trong/nối liền."
+      },
+      {
+       "word": "a big soft sofa",
+       "definition": "a large, comfortable seat for several people in a living room",
+       "explain": "Nghĩa tiếng Việt: một chiếc sofa lớn, mềm."
+      },
+      {
+       "word": "sheet",
+       "definition": "a large piece of cloth that you put on a bed",
+       "explain": "Nghĩa tiếng Việt: ga trải giường."
+      },
+      {
+       "word": "cupboard",
+       "definition": "a piece of furniture with doors, used for storing things",
+       "explain": "Nghĩa tiếng Việt: tủ đựng đồ."
+      },
+      {
+       "word": "kitchen cupboard",
+       "definition": "a storage space with doors where plates and food are kept in the kitchen",
+       "explain": "Nghĩa tiếng Việt: tủ đựng đồ trong bếp."
+      },
+      {
+       "word": "a electric cooker",
+       "definition": "a kitchen appliance that heats food using electricity",
+       "explain": "Nghĩa tiếng Việt: bếp ga / bếp điện."
+      },
+      {
+       "word": "a fridge-freezer",
+       "definition": "one appliance that has a cold section and a freezing section",
+       "explain": "Nghĩa tiếng Việt: tủ lạnh kết hợp ngăn/tủ đông."
+      },
+      {
+       "word": "a good cook",
+       "definition": "a person who prepares food very well",
+       "explain": "Nghĩa tiếng Việt: người nấu ăn giỏi."
+      },
+      {
+       "word": "follow a recipe",
+       "definition": "to make a dish by using written instructions",
+       "explain": "Nghĩa tiếng Việt: làm theo công thức."
+      },
+      {
+       "word": "spend time/ money V_ing",
+       "definition": "to use your hours or cash on doing an activity",
+       "explain": "Nghĩa tiếng Việt: dành thời gian hoặc tiền làm gì."
+      },
+      {
+       "word": "turn on the tap",
+       "definition": "to make water start flowing from a pipe",
+       "explain": "Nghĩa tiếng Việt: mở vòi nước."
+      },
+      {
+       "word": "turn off the tap",
+       "definition": "to stop water flowing from a pipe",
+       "explain": "Nghĩa tiếng Việt: tắt vòi nước."
+      },
+      {
+       "word": "keep something in the fridge",
+       "definition": "to store food in a cold appliance so it stays fresh",
+       "explain": "Nghĩa tiếng Việt: để/bảo quản thứ gì trong tủ lạnh."
+      },
+      {
+       "word": "put something in the freezer",
+       "definition": "to store food at a very low temperature so it becomes hard",
+       "explain": "Nghĩa tiếng Việt: cho/để thứ gì vào ngăn đông."
+      },
+      {
+       "word": "heat something in the microwave",
+       "definition": "to warm food quickly in a small electric oven that uses waves",
+       "explain": "Nghĩa tiếng Việt: hâm/làm nóng thứ gì bằng lò vi sóng."
+      },
+      {
+       "word": "boil something (in a saucepan)",
+       "definition": "to cook food in water that is bubbling",
+       "explain": "Nghĩa tiếng Việt: luộc, đun sôi cái gì (trong nồi)."
+      },
+      {
+       "word": "fry something (in a frying pan)",
+       "definition": "to cook food in hot oil in a flat pan",
+       "explain": "Nghĩa tiếng Việt: chiên, rán cái gì (trong chảo)."
+      },
+      {
+       "word": "grill something (under a grill)",
+       "definition": "to cook food with strong heat from above",
+       "explain": "Nghĩa tiếng Việt: nướng vỉ cái gì (nhiệt từ phía trên)."
+      },
+      {
+       "word": "roast something (in the oven)",
+       "definition": "to cook meat or vegetables in an oven with fat or oil",
+       "explain": "Nghĩa tiếng Việt: quay cái gì trong lò (có dầu/mỡ)."
+      },
+      {
+       "word": "bake something (in the oven)",
+       "definition": "to cook bread or cakes in an oven using dry heat",
+       "explain": "Nghĩa tiếng Việt: nướng cái gì trong lò (bánh, không dầu)."
+      },
+      {
+       "word": "put something in the oven",
+       "definition": "to place food inside the hot cooking box to cook it",
+       "explain": "Nghĩa tiếng Việt: cho thứ gì vào lò nướng."
+      },
+      {
+       "word": "mackerel",
+       "definition": "a common sea fish with a strong taste",
+       "explain": "Nghĩa tiếng Việt: cá thu."
+      },
+      {
+       "word": "broth mix",
+       "definition": "a ready-made powder used to make soup stock",
+       "explain": "Nghĩa tiếng Việt: gia vị/hỗn hợp dùng để nấu nước dùng."
+      },
+      {
+       "word": "spice",
+       "definition": "a strong-tasting powder or seed added to food for flavour",
+       "explain": "Nghĩa tiếng Việt: gia vị."
+      },
+      {
+       "word": "vinegar",
+       "definition": "a sour liquid used on salads and chips",
+       "explain": "Nghĩa tiếng Việt: giấm."
+      },
+      {
+       "word": "clam",
+       "definition": "a small sea animal with a hard shell that people eat",
+       "explain": "Nghĩa tiếng Việt: nghêu/ngao."
+      },
+      {
+       "word": "salty",
+       "definition": "containing a lot of salt",
+       "explain": "Nghĩa tiếng Việt: mặn."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each new sentence with a word or phrase from the box.",
+     "wordBank": [
+      "fry",
+      "a fridge-freezer",
+      "follow a recipe",
+      "spice",
+      "a one-bedroom flat",
+      "vinegar",
+      "a good cook",
+      "salty"
+     ],
+     "items": [
+      {
+       "q": "The soup was far too ____, so I added more water.",
+       "answer": "salty",
+       "explain": "Câu nói về vị của món súp quá mặn nên phải thêm nước; từ đúng là salty (mặn)."
+      },
+      {
+       "q": "Fish and chips taste even better with a splash of ____.",
+       "answer": "vinegar",
+       "explain": "Giấm (vinegar) là thứ thường rưới lên cá và khoai chiên."
+      },
+      {
+       "q": "Indian food often needs a lot of ____, such as chilli and pepper.",
+       "answer": "spice",
+       "explain": "Gia vị cay như ớt, tiêu là spice."
+      },
+      {
+       "q": "My grandmother is ____: everybody asks for her pancakes.",
+       "answer": "a good cook",
+       "explain": "Mọi người đều xin bánh của bà nên bà là người nấu ăn giỏi (a good cook)."
+      },
+      {
+       "q": "First, ____ the onions in a frying pan until they turn golden.",
+       "answer": "fry",
+       "explain": "Chiên hành trong chảo là fry."
+      },
+      {
+       "q": "If you bake bread for the first time, it is wise to ____.",
+       "answer": "follow a recipe",
+       "explain": "Người mới nấu nên làm theo công thức (follow a recipe)."
+      },
+      {
+       "q": "We bought ____ because there was no room for two separate machines.",
+       "answer": "a fridge-freezer",
+       "explain": "Một thiết bị kết hợp tủ lạnh và ngăn đông là a fridge-freezer."
+      },
+      {
+       "q": "I rented ____ near the station: one bedroom, a kitchen and a living room.",
+       "answer": "a one-bedroom flat",
+       "explain": "Căn hộ chỉ có một phòng ngủ là a one-bedroom flat."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer, A to D.",
+     "items": [
+      {
+       "q": "Where do the writer's parents live?",
+       "options": [
+        "In a flat in the city",
+        "In a four-bedroom house by the sea",
+        "In a flat with an en-suite bathroom",
+        "In Mai's house"
+       ],
+       "answer": 1,
+       "explain": "Đoạn 1 nói bố mẹ vẫn sống trong một ngôi nhà bốn phòng ngủ bên bờ biển."
+      },
+      {
+       "q": "Who taught the writer to cook?",
+       "options": [
+        "A TV chef",
+        "The writer's mother",
+        "A neighbour called Mai",
+        "A college teacher"
+       ],
+       "answer": 2,
+       "explain": "Bài viết nói người hàng xóm Mai, một đầu bếp giỏi, đã dạy nấu ăn."
+      },
+      {
+       "q": "What did Mai do when the soup tasted too salty?",
+       "options": [
+        "Added vinegar",
+        "Added more spice",
+        "Added water",
+        "Threw it away"
+       ],
+       "answer": 2,
+       "explain": "Câu cuối: nếu súp quá mặn, bà chỉ việc thêm nước."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "The writer's flat had two bedrooms.",
+       "answer": "False",
+       "explain": "Căn hộ chỉ có một phòng ngủ (a bedroom with an en-suite bathroom), nên sai."
+      },
+      {
+       "q": "Mai told the writer to turn off the tap to save water.",
+       "answer": "True",
+       "explain": "Bài viết nêu rõ: tắt vòi nước để tiết kiệm nước."
+      },
+      {
+       "q": "The writer now cooks for a large family every day.",
+       "answer": "Not Given",
+       "explain": "Bài không nói gì về việc người viết hiện nay nấu cho gia đình đông người."
+      },
+      {
+       "q": "Mai used fresh clams in her soup.",
+       "answer": "True",
+       "explain": "Bài viết nói bà dùng nghêu tươi mua ở chợ."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Night of the Charity Show",
+   "text": "Planning our charity dance show took three months. I **wrote the date in my diary** and **marked the deadline on the calendar**, but the **constant updates** in the group chat still drove me mad. The hall owner was **easy to deal with**; he only asked us to **comply with** the fire rules. Ticket sales were another worry, because our early-bird discount would **run out** on Friday.\n\nMy cousin Linh was shy, so I tried to **persuade Linh to join** the show. My **persuasion** failed until our teacher gave a **persuasive** speech about courage. His argument was so **convincing** that she was finally **convinced**. He also managed to **convince her that** the audience would be kind, and nobody else could **convince** her. During rehearsals we began to **get to know each other** much better.\n\nOn the night, Linh wore a pink **tutu** and practised her **dance moves** backstage. Then a **bat** flew in through an open window. Everyone began to **panic**, and Linh **squealed**. The bat landed on the **windowsill**. The caretaker **tiptoed toward** it and **wrapped** it in a towel. A teacher **pulled** a jacket **over** Linh's shoulders. We looked **ridiculous**, hiding under chairs, and when it was safe Linh **hopped down to** the floor from the stage and laughed. Bats **are likely to** enter open windows at night, and that was the most **likely** explanation.\n\nOne angry father asked for his money back, so we **gave him a refund**, and anyone else who was unhappy could **get a refund** too. Most people stayed, and the show raised enough money for the school.",
+   "summary_vi": "Một buổi biểu diễn từ thiện suýt hỗn loạn khi một con dơi bay vào hội trường.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase with its English definition.",
+     "items": [
+      {
+       "word": "easy to deal with",
+       "definition": "not causing problems when you work or talk with them",
+       "explain": "Nghĩa tiếng Việt: dễ làm việc cùng / dễ giao tiếp / dễ hòa hợp, không gây khó khăn."
+      },
+      {
+       "word": "comply with",
+       "definition": "to obey a rule or an order",
+       "explain": "Nghĩa tiếng Việt: Tuân theo, chịu theo, chấp hành, cam kết."
+      },
+      {
+       "word": "run out = expire",
+       "definition": "to come to an end, so that it can no longer be used",
+       "explain": "Nghĩa tiếng Việt: Hết hạn."
+      },
+      {
+       "word": "get to know each other",
+       "definition": "to learn more about one another over time",
+       "explain": "Nghĩa tiếng Việt: Tìm hiểu nhau, dần hiểu nhau hơn."
+      },
+      {
+       "word": "bat",
+       "definition": "a small flying animal that is active at night",
+       "explain": "Nghĩa tiếng Việt: gậy."
+      },
+      {
+       "word": "tiptoe toward",
+       "definition": "to walk quietly on the front of your feet towards something",
+       "explain": "Nghĩa tiếng Việt: đi nhón chân, đi rón rén về phía...."
+      },
+      {
+       "word": "panic",
+       "definition": "to suddenly feel so afraid that you cannot think clearly",
+       "explain": "Nghĩa tiếng Việt: hoảng hốt."
+      },
+      {
+       "word": "squeal",
+       "definition": "to make a long, high sound because of fear or excitement",
+       "explain": "Nghĩa tiếng Việt: kêu ré lên, thét, la."
+      },
+      {
+       "word": "pull...over...",
+       "definition": "to move a piece of cloth so that it covers something",
+       "explain": "Nghĩa tiếng Việt: Trùm/ phủ cái gì lên cái gì."
+      },
+      {
+       "word": "windowsill",
+       "definition": "the flat shelf at the bottom of a window",
+       "explain": "Nghĩa tiếng Việt: Bệ cửa sổ."
+      },
+      {
+       "word": "tutu",
+       "definition": "a short, stiff skirt worn by ballet dancers",
+       "explain": "Nghĩa tiếng Việt: Váy xoè (của vũ nữ)."
+      },
+      {
+       "word": "wrap",
+       "definition": "to cover something completely with cloth or paper",
+       "explain": "Nghĩa tiếng Việt: bao phủ, gói."
+      },
+      {
+       "word": "ridiculous",
+       "definition": "so silly that people laugh at it",
+       "explain": "Nghĩa tiếng Việt: lố bịch; lố lăng."
+      },
+      {
+       "word": "dance moves",
+       "definition": "the steps and body movements of a dance",
+       "explain": "Nghĩa tiếng Việt: các động tác nhảy."
+      },
+      {
+       "word": "hops down to...",
+       "definition": "to jump lightly from a higher place to a lower one",
+       "explain": "Nghĩa tiếng Việt: nhảy xuống đâu."
+      },
+      {
+       "word": "convince",
+       "definition": "to make someone believe that something is true",
+       "explain": "Nghĩa tiếng Việt: Thuyết phục ai đó thay đổi suy nghĩ."
+      },
+      {
+       "word": "convince sb that + Clause",
+       "definition": "to make someone believe a particular fact or idea",
+       "explain": "Nghĩa tiếng Việt: Thuyết phục ai đó rằng...."
+      },
+      {
+       "word": "convincing",
+       "definition": "able to make people believe it (said of an argument or evidence)",
+       "explain": "Nghĩa tiếng Việt: Có sức thuyết phục (Dùng cho sự vật/ sự việc)."
+      },
+      {
+       "word": "convinced",
+       "definition": "completely sure about something because of what you were told",
+       "explain": "Nghĩa tiếng Việt: Bị thuyết phục/ Tin chắc (Dùng cho người)."
+      },
+      {
+       "word": "persuade sb to do st",
+       "definition": "to make someone agree to do something by giving reasons",
+       "explain": "Nghĩa tiếng Việt: Thuyết phục ai đó thay đổi hành vi."
+      },
+      {
+       "word": "persuasion",
+       "definition": "the act of making someone do or believe something by giving reasons",
+       "explain": "Nghĩa tiếng Việt: Sự thuyết phục."
+      },
+      {
+       "word": "persuasive",
+       "definition": "good at making people agree or act",
+       "explain": "Nghĩa tiếng Việt: Có tính thuyết phục."
+      },
+      {
+       "word": "likely",
+       "definition": "probable; expected to be true",
+       "explain": "Nghĩa tiếng Việt: có khả năng."
+      },
+      {
+       "word": "be likely to do sth",
+       "definition": "will probably do something",
+       "explain": "Nghĩa tiếng Việt: có khả năng làm gì."
+      },
+      {
+       "word": "give sb a refund",
+       "definition": "to return money to a customer who is unhappy with what they bought",
+       "explain": "Nghĩa tiếng Việt: hoàn tiền cho ai."
+      },
+      {
+       "word": "get a refund",
+       "definition": "to receive your money back after returning something",
+       "explain": "Nghĩa tiếng Việt: được/nhận lại tiền."
+      },
+      {
+       "word": "mark a deadline on the calendar",
+       "definition": "to write the final date for a task on a wall or desk planner",
+       "explain": "Nghĩa tiếng Việt: đánh dấu hạn chót lên lịch."
+      },
+      {
+       "word": "write something in my diary",
+       "definition": "to note an appointment or event in a personal planner book",
+       "explain": "Nghĩa tiếng Việt: ghi vào / xem lại trong sổ lịch hẹn."
+      },
+      {
+       "word": "constant updates",
+       "definition": "new pieces of information that keep arriving again and again",
+       "explain": "Nghĩa tiếng Việt: những lần cập nhật liên tục, hết lần này đến lần khác."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each new sentence with a word or phrase from the box.",
+     "wordBank": [
+      "convincing",
+      "windowsill",
+      "persuasive",
+      "tutu",
+      "squeal",
+      "ridiculous",
+      "panic",
+      "get a refund"
+     ],
+     "items": [
+      {
+       "q": "When the lights went out, the children began to ____ and ran to their parents.",
+       "answer": "panic",
+       "explain": "Mất điện khiến trẻ hoảng hốt: panic."
+      },
+      {
+       "q": "Her ____ speech about recycling made half the class join the club.",
+       "answer": "persuasive",
+       "explain": "Bài nói khiến nhiều người tham gia nên là persuasive (có sức thuyết phục)."
+      },
+      {
+       "q": "The lawyer's evidence was so ____ that the jury believed him at once.",
+       "answer": "convincing",
+       "explain": "Bằng chứng khiến người ta tin thì dùng convincing (dùng cho sự việc)."
+      },
+      {
+       "q": "The baby began to ____ with joy when she saw the puppy.",
+       "answer": "squeal",
+       "explain": "Trẻ reo ré lên vì vui: squeal."
+      },
+      {
+       "q": "This yoghurt is out of date, so I am going back to the shop to ____.",
+       "answer": "get a refund",
+       "explain": "Đem hàng hỏng trả lại để lấy lại tiền: get a refund."
+      },
+      {
+       "q": "Everyone looked ____ in those huge orange hats, and we couldn't stop laughing.",
+       "answer": "ridiculous",
+       "explain": "Mũ quá to khiến ai cũng buồn cười, lố bịch: ridiculous."
+      },
+      {
+       "q": "The ballerina wore a pink ____ and white shoes for her first performance.",
+       "answer": "tutu",
+       "explain": "Váy xoè của vũ công ba lê là tutu."
+      },
+      {
+       "q": "She left the plant on the ____ so it could get some sunlight.",
+       "answer": "windowsill",
+       "explain": "Để cây ở bệ cửa sổ để có nắng: windowsill."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer, A to D.",
+     "items": [
+      {
+       "q": "What would happen to the early-bird discount on Friday?",
+       "options": [
+        "It would double",
+        "It would end",
+        "It would be extended",
+        "It would start"
+       ],
+       "answer": 1,
+       "explain": "'Run out' ở đây nghĩa là hết hạn, tức giảm giá sẽ kết thúc vào thứ Sáu."
+      },
+      {
+       "q": "Who finally made Linh join the show?",
+       "options": [
+        "Her cousin",
+        "The hall owner",
+        "The teacher",
+        "The caretaker"
+       ],
+       "answer": 2,
+       "explain": "Người kể thất bại, nhưng bài nói thuyết phục của thầy giáo đã khiến Linh tham gia."
+      },
+      {
+       "q": "How was the bat removed from the hall?",
+       "options": [
+        "It flew out by itself",
+        "The caretaker wrapped it in a towel",
+        "A teacher caught it with a net",
+        "Linh carried it outside"
+       ],
+       "answer": 1,
+       "explain": "Bài viết nói người trông coi nhón chân lại gần và bọc nó trong chiếc khăn."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "The hall owner was difficult to work with.",
+       "answer": "False",
+       "explain": "Chủ hội trường 'easy to deal with', tức dễ làm việc cùng."
+      },
+      {
+       "q": "Linh performed wearing a pink tutu.",
+       "answer": "True",
+       "explain": "Bài viết nói Linh mặc váy tutu màu hồng."
+      },
+      {
+       "q": "The show raised more than one thousand dollars.",
+       "answer": "Not Given",
+       "explain": "Bài chỉ nói đủ tiền cho trường, không nêu số tiền cụ thể."
+      },
+      {
+       "q": "The bat landed on the windowsill.",
+       "answer": "True",
+       "explain": "Câu 'The bat landed on the windowsill' xác nhận điều này."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A Village School and a Dangerous Road",
+   "text": "Our village sits **on the banks of the river**, with thick **woods** behind it. The nearest town **is fifteen kilometres away**, so the school road matters to everybody. Last winter a minibus full of children came round **a bend in the road** where the lane **bends to the left**. The driver swerved to avoid a **tractor** and **crashed into** **a parked car** **on the opposite side of the road**. Nobody died, but two people were **injured**, and the bus suffered serious **damage to** its front. The local **GP** treated everyone at the scene.\n\nThe accident made parents think about education. Wealthy families can pay for a **private school** in town, but most villagers **send their children to school** at the small **primary school** by the river, where each **pupil** learns the **alphabet** in the first year. Many want teenagers to **stay at school** until eighteen and then continue into **further education**. Before exams they **do some revision** every evening, and in spring they **do exam preparation** in small groups. **With a bit of luck**, they will **get a place** at a good college.\n\nTeachers are **divided on** how best to teach, though. Some want to **reform** the system, because students **memorize facts** and forget them quickly. They believe the **material** is only useful if pupils **apply what they learn to real problems**. Instead of one final test, they suggest **a portfolio**, **a collection of work** gathered over several years.",
+   "summary_vi": "Một vụ tai nạn xe buýt khiến dân làng bàn về giáo dục và cải cách cách dạy học.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase with its English definition.",
+     "items": [
+      {
+       "word": "on the banks of the river",
+       "definition": "at the land along the edge of a river",
+       "explain": "Nghĩa tiếng Việt: bên bờ sông."
+      },
+      {
+       "word": "woods",
+       "definition": "a small area of land covered with trees",
+       "explain": "Nghĩa tiếng Việt: khu rừng nhỏ, khu cây cối."
+      },
+      {
+       "word": "be khoảng cách + away",
+       "definition": "at a stated distance from a place",
+       "explain": "Nghĩa tiếng Việt: cách đó bao xa."
+      },
+      {
+       "word": "tractor",
+       "definition": "a strong farm vehicle with large wheels",
+       "explain": "Nghĩa tiếng Việt: máy kéo."
+      },
+      {
+       "word": "a bend (in the road)",
+       "definition": "a curved part of a road",
+       "explain": "Nghĩa tiếng Việt: khúc cua."
+      },
+      {
+       "word": "bend (to the left/right)",
+       "definition": "to curve in one direction",
+       "explain": "Nghĩa tiếng Việt: (đường) cua, uốn cong."
+      },
+      {
+       "word": "crash into something",
+       "definition": "to hit something hard while moving",
+       "explain": "Nghĩa tiếng Việt: đâm vào cái gì."
+      },
+      {
+       "word": "a parked car",
+       "definition": "a vehicle that has been left standing by the side of the road",
+       "explain": "Nghĩa tiếng Việt: xe đang đỗ."
+      },
+      {
+       "word": "on the opposite side of the road",
+       "definition": "facing you across the street",
+       "explain": "Nghĩa tiếng Việt: ở phía bên kia đường."
+      },
+      {
+       "word": "injure somebody",
+       "definition": "to hurt a person physically",
+       "explain": "Nghĩa tiếng Việt: làm ai bị thương."
+      },
+      {
+       "word": "damage to something",
+       "definition": "harm that makes something worse or broken",
+       "explain": "Nghĩa tiếng Việt: thiệt hại đối với cái gì."
+      },
+      {
+       "word": "private school",
+       "definition": "a school that parents pay for, not run by the government",
+       "explain": "Nghĩa tiếng Việt: trường tư."
+      },
+      {
+       "word": "send somebody to school",
+       "definition": "to arrange for a child to be educated at a school",
+       "explain": "Nghĩa tiếng Việt: cho ai đi học (ở trường nào)."
+      },
+      {
+       "word": "primary school",
+       "definition": "a school for children from about five to eleven years old",
+       "explain": "Nghĩa tiếng Việt: trường tiểu học."
+      },
+      {
+       "word": "pupil",
+       "definition": "a child who goes to school",
+       "explain": "Nghĩa tiếng Việt: học sinh (Anh-Anh)."
+      },
+      {
+       "word": "stay at school",
+       "definition": "to continue studying instead of leaving",
+       "explain": "Nghĩa tiếng Việt: ở lại trường học tiếp."
+      },
+      {
+       "word": "further education",
+       "definition": "study at a college after finishing school, often for a job",
+       "explain": "Nghĩa tiếng Việt: giáo dục tiếp tục (học nghề, cao đẳng sau phổ thông)."
+      },
+      {
+       "word": "alphabet",
+       "definition": "the set of letters used to write a language",
+       "explain": "Nghĩa tiếng Việt: bảng chữ cái."
+      },
+      {
+       "word": "do some revision",
+       "definition": "to study again what you have learned before an exam",
+       "explain": "Nghĩa tiếng Việt: ôn tập (một chút)."
+      },
+      {
+       "word": "do exam preparation",
+       "definition": "to get ready for a test by practising",
+       "explain": "Nghĩa tiếng Việt: luyện thi, chuẩn bị cho kỳ thi."
+      },
+      {
+       "word": "with a bit of luck",
+       "definition": "if things go well for you",
+       "explain": "Nghĩa tiếng Việt: nếu may mắn một chút."
+      },
+      {
+       "word": "material",
+       "definition": "the information or content that students need to learn",
+       "explain": "Nghĩa tiếng Việt: Tài liệu học tập; nội dung hoặc kiến thức cần học."
+      },
+      {
+       "word": "get a place (at somewhere)",
+       "definition": "to be accepted as a student by a school or college",
+       "explain": "Nghĩa tiếng Việt: đỗ / có suất học (ở trường nào)."
+      },
+      {
+       "word": "GP (general practitioner)",
+       "definition": "a family doctor who does not work in a hospital",
+       "explain": "Nghĩa tiếng Việt: bác sĩ đa khoa/bác sĩ gia đình (không làm ở bệnh viện)."
+      },
+      {
+       "word": "be divided on something",
+       "definition": "to have different opinions about something",
+       "explain": "Nghĩa tiếng Việt: bị chia rẽ ý kiến về."
+      },
+      {
+       "word": "reform something",
+       "definition": "to change a system in order to improve it",
+       "explain": "Nghĩa tiếng Việt: cải cách, cải tổ cái gì đó."
+      },
+      {
+       "word": "memorize facts",
+       "definition": "to learn information by heart",
+       "explain": "Nghĩa tiếng Việt: học thuộc lòng các dữ kiện."
+      },
+      {
+       "word": "apply something to something",
+       "definition": "to use an idea or skill in a particular situation",
+       "explain": "Nghĩa tiếng Việt: áp dụng vào."
+      },
+      {
+       "word": "a portfolio",
+       "definition": "a set of work samples that shows what someone can do",
+       "explain": "Nghĩa tiếng Việt: tập hồ sơ các bài đã làm (trong bài); danh mục đầu tư."
+      },
+      {
+       "word": "a collection of work",
+       "definition": "a group of finished pieces gathered together",
+       "explain": "Nghĩa tiếng Việt: tập hợp các bài làm, sản phẩm đã hoàn thành."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each new sentence with a word or phrase from the box.",
+     "wordBank": [
+      "GP",
+      "do some revision",
+      "damage to",
+      "get a place",
+      "bends",
+      "alphabet",
+      "crashed into",
+      "tractor"
+     ],
+     "items": [
+      {
+       "q": "The driver lost control and ____ a tree beside the road.",
+       "answer": "crashed into",
+       "explain": "Xe đâm vào cây: crash into (chia quá khứ crashed into)."
+      },
+      {
+       "q": "The road ____ sharply just after the church, so drive slowly.",
+       "answer": "bends",
+       "explain": "Con đường cua gấp: bend, chia số ít là bends."
+      },
+      {
+       "q": "A farmer drove his ____ slowly across the muddy field.",
+       "answer": "tractor",
+       "explain": "Phương tiện nông nghiệp lớn là tractor (máy kéo)."
+      },
+      {
+       "q": "The storm caused serious ____ the roof of our house.",
+       "answer": "damage to",
+       "explain": "Cấu trúc damage to + vật bị hư hại."
+      },
+      {
+       "q": "Children usually learn the ____ in their first year at school.",
+       "answer": "alphabet",
+       "explain": "Bảng chữ cái là alphabet."
+      },
+      {
+       "q": "She hopes to ____ at a university in London next year.",
+       "answer": "get a place",
+       "explain": "Được nhận vào trường là get a place."
+      },
+      {
+       "q": "If you have a high fever, make an appointment with your ____.",
+       "answer": "GP",
+       "explain": "Bác sĩ gia đình là GP."
+      },
+      {
+       "q": "Students who ____ every evening usually feel calmer before exams.",
+       "answer": "do some revision",
+       "explain": "Ôn bài lại trước kỳ thi là do some revision."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer, A to D.",
+     "items": [
+      {
+       "q": "What caused the minibus accident?",
+       "options": [
+        "Heavy snow",
+        "The driver swerved to avoid a tractor",
+        "A broken brake",
+        "A deer from the woods"
+       ],
+       "answer": 1,
+       "explain": "Bài nói tài xế đánh lái tránh một chiếc máy kéo rồi đâm vào xe đang đỗ."
+      },
+      {
+       "q": "Where do most villagers send their children?",
+       "options": [
+        "To a private school in town",
+        "To a boarding school",
+        "To the small primary school by the river",
+        "To a school abroad"
+       ],
+       "answer": 2,
+       "explain": "Đa số dân làng cho con học ở trường tiểu học nhỏ bên sông."
+      },
+      {
+       "q": "Why do some teachers want to reform the system?",
+       "options": [
+        "Students memorize facts and forget them quickly",
+        "The school is too far away",
+        "There are too few pupils",
+        "Exams are too easy"
+       ],
+       "answer": 0,
+       "explain": "Họ cho rằng học sinh học thuộc rồi nhanh quên nên muốn cải cách."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "The village is very close to the nearest town.",
+       "answer": "False",
+       "explain": "Thị trấn gần nhất cách đó mười lăm cây số, không phải gần."
+      },
+      {
+       "q": "Nobody was killed in the accident.",
+       "answer": "True",
+       "explain": "Bài nói 'Nobody died' và chỉ có hai người bị thương."
+      },
+      {
+       "q": "The private school in town charges very high fees.",
+       "answer": "Not Given",
+       "explain": "Bài không đề cập học phí của trường tư."
+      },
+      {
+       "q": "Some teachers suggest replacing one final test with a portfolio.",
+       "answer": "True",
+       "explain": "Họ gợi ý dùng hồ sơ bài làm thay cho một bài kiểm tra cuối kỳ."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Minh and the Long Road to a Meaningful Job",
+   "text": "Minh **dreamed of** owning a business, but success does not **happen overnight**. After university he sent **a job application** to every advertisement and **applied for** dozens of positions. He also **applied to** several banks, and **eventually** one **hired** him as a clerk. The **starting salary** was low, but he was proud to **work for** an international company. He **went on a training course** to build his **professional skills**, and the daily work gave him **practical experience**. After two years he was able to **get a promotion**: the manager **promoted** him to supervisor, and he received **a pay rise**. He agreed to **take on more responsibilities**, although he had to **take time off** when his mother became ill.\n\nThen the economy slowed. The bank **laid** forty employees **off**, and it **sacked** two more for breaking the rules. His friend Tuan **was given the sack** and stayed **unemployed** for months, **out of work** and anxious. **This is especially the case for** young workers, Minh thought, who have little money saved.\n\nMinh decided to **resign**. He handed in **a letter of resignation** because he wanted to **gain international experience**, and **at the age of** twenty-eight he moved abroad. Later he started **an accounting consultancy**. He **gradually employed** ten people and **was willing to face difficulties** such as late payments and long hours. Most of all, he found the work **meaningful**.",
+   "summary_vi": "Hành trình sự nghiệp của Minh từ nhân viên ngân hàng đến chủ công ty tư vấn kế toán.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase with its English definition.",
+     "items": [
+      {
+       "word": "work for something / somebody",
+       "definition": "to be employed by a company or a person",
+       "explain": "Nghĩa tiếng Việt: làm việc cho (công ty / người nào)."
+      },
+      {
+       "word": "get a promotion",
+       "definition": "to be moved to a higher, better job",
+       "explain": "Nghĩa tiếng Việt: được thăng chức."
+      },
+      {
+       "word": "This is especially the case for somebody / something.",
+       "definition": "a pattern used to say a statement is most true for one group",
+       "explain": "Nghĩa tiếng Việt: Điều này đặc biệt đúng với ai / trường hợp nào."
+      },
+      {
+       "word": "take time off",
+       "definition": "to be away from work or school for a period",
+       "explain": "Nghĩa tiếng Việt: Nghỉ làm/nghỉ học."
+      },
+      {
+       "word": "a job application",
+       "definition": "a form or letter you send to ask for a job",
+       "explain": "Nghĩa tiếng Việt: đơn xin việc, hồ sơ ứng tuyển."
+      },
+      {
+       "word": "apply for something",
+       "definition": "to formally ask for a job, grant or visa",
+       "explain": "Nghĩa tiếng Việt: nộp đơn xin (việc, học bổng, visa)."
+      },
+      {
+       "word": "apply to somebody / something",
+       "definition": "to send a request to join a company, school or organisation",
+       "explain": "Nghĩa tiếng Việt: nộp đơn vào (công ty, trường, tổ chức)."
+      },
+      {
+       "word": "hire somebody as something",
+       "definition": "to give a person a job in a particular position",
+       "explain": "Nghĩa tiếng Việt: thuê, tuyển ai vào vị trí gì."
+      },
+      {
+       "word": "a starting salary",
+       "definition": "the pay you receive when you first begin a job",
+       "explain": "Nghĩa tiếng Việt: mức lương khởi điểm."
+      },
+      {
+       "word": "go on a training course",
+       "definition": "to attend lessons that teach you job skills",
+       "explain": "Nghĩa tiếng Việt: tham gia một khóa đào tạo."
+      },
+      {
+       "word": "professional skills",
+       "definition": "abilities needed to do a particular job well",
+       "explain": "Nghĩa tiếng Việt: kỹ năng chuyên môn, kỹ năng nghề nghiệp."
+      },
+      {
+       "word": "practical experience",
+       "definition": "knowledge gained by doing real work, not just studying",
+       "explain": "Nghĩa tiếng Việt: kinh nghiệm thực tế."
+      },
+      {
+       "word": "promote somebody (to something)",
+       "definition": "to give someone a more important job",
+       "explain": "Nghĩa tiếng Việt: thăng chức cho ai (lên vị trí gì)."
+      },
+      {
+       "word": "a pay rise",
+       "definition": "an increase in the money you earn",
+       "explain": "Nghĩa tiếng Việt: sự tăng lương."
+      },
+      {
+       "word": "take on more responsibilities",
+       "definition": "to accept extra duties at work",
+       "explain": "Nghĩa tiếng Việt: nhận thêm trách nhiệm."
+      },
+      {
+       "word": "sack somebody",
+       "definition": "to force someone to leave their job (informal)",
+       "explain": "Nghĩa tiếng Việt: sa thải ai (thân mật)."
+      },
+      {
+       "word": "lay somebody off",
+       "definition": "to stop employing a worker because there is not enough work",
+       "explain": "Nghĩa tiếng Việt: cho ai nghỉ việc (do cắt giảm nhân sự)."
+      },
+      {
+       "word": "be given the sack",
+       "definition": "to be told to leave your job",
+       "explain": "Nghĩa tiếng Việt: bị sa thải."
+      },
+      {
+       "word": "unemployed",
+       "definition": "not having a paid job",
+       "explain": "Nghĩa tiếng Việt: thất nghiệp."
+      },
+      {
+       "word": "be out of work",
+       "definition": "without a job at the moment",
+       "explain": "Nghĩa tiếng Việt: không có việc làm."
+      },
+      {
+       "word": "gain international experience",
+       "definition": "to learn from working in other countries",
+       "explain": "Nghĩa tiếng Việt: tích lũy kinh nghiệm quốc tế."
+      },
+      {
+       "word": "resign (from something)",
+       "definition": "to officially leave your job",
+       "explain": "Nghĩa tiếng Việt: từ chức, xin nghỉ việc."
+      },
+      {
+       "word": "a letter of resignation",
+       "definition": "a written notice that you are leaving your job",
+       "explain": "Nghĩa tiếng Việt: đơn xin thôi việc."
+      },
+      {
+       "word": "dream of doing something",
+       "definition": "to want very much to achieve something in the future",
+       "explain": "Nghĩa tiếng Việt: mơ ước được làm gì."
+      },
+      {
+       "word": "an accounting consultancy",
+       "definition": "a company that gives professional advice about money records",
+       "explain": "Nghĩa tiếng Việt: công ty tư vấn kế toán."
+      },
+      {
+       "word": "gradually employ somebody",
+       "definition": "to give people jobs slowly, one after another",
+       "explain": "Nghĩa tiếng Việt: từng bước tuyển dụng ai."
+      },
+      {
+       "word": "be willing to face difficulties",
+       "definition": "to be ready to deal with problems",
+       "explain": "Nghĩa tiếng Việt: sẵn sàng đối mặt với khó khăn."
+      },
+      {
+       "word": "happen overnight",
+       "definition": "to take place suddenly, in a very short time",
+       "explain": "Nghĩa tiếng Việt: xảy ra chỉ sau một đêm, xảy ra nhanh chóng."
+      },
+      {
+       "word": "at the age of + number",
+       "definition": "when someone is a particular number of years old",
+       "explain": "Nghĩa tiếng Việt: ở tuổi...."
+      },
+      {
+       "word": "eventually",
+       "definition": "finally, after a long time or a lot of effort",
+       "explain": "Nghĩa tiếng Việt: cuối cùng, rốt cuộc (sau một thời gian dài)."
+      },
+      {
+       "word": "meaningful",
+       "definition": "important and worth doing, with a real purpose",
+       "explain": "Nghĩa tiếng Việt: có ý nghĩa."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each new sentence with a word or phrase from the box.",
+     "wordBank": [
+      "happen overnight",
+      "a pay rise",
+      "out of work",
+      "laid off",
+      "a letter of resignation",
+      "practical experience",
+      "work for",
+      "starting salary"
+     ],
+     "items": [
+      {
+       "q": "After ten years in the same job, he asked for ____, but the boss refused.",
+       "answer": "a pay rise",
+       "explain": "Xin tăng lương: a pay rise."
+      },
+      {
+       "q": "The factory closed and two hundred workers were ____.",
+       "answer": "laid off",
+       "explain": "Công nhân bị cho nghỉ do cắt giảm nhân sự: laid off."
+      },
+      {
+       "q": "He handed in ____ after a long argument with his manager.",
+       "answer": "a letter of resignation",
+       "explain": "Đơn xin thôi việc là a letter of resignation."
+      },
+      {
+       "q": "She has been ____ since March and is looking for something new.",
+       "answer": "out of work",
+       "explain": "Không có việc làm: out of work."
+      },
+      {
+       "q": "Graduates with ____ are easier to hire than those with only theory.",
+       "answer": "practical experience",
+       "explain": "Kinh nghiệm thực tế là practical experience."
+      },
+      {
+       "q": "I would like to ____ an international company after I graduate.",
+       "answer": "work for",
+       "explain": "Làm việc cho một công ty: work for."
+      },
+      {
+       "q": "Success does not ____; it takes years of effort.",
+       "answer": "happen overnight",
+       "explain": "Thành công không đến chỉ sau một đêm: happen overnight."
+      },
+      {
+       "q": "The ____ for graduates is quite low, but it grows quickly.",
+       "answer": "starting salary",
+       "explain": "Mức lương khởi điểm là starting salary (a starting salary)."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer, A to D.",
+     "items": [
+      {
+       "q": "What did Minh receive after two years at the bank?",
+       "options": [
+        "A lower salary",
+        "A promotion and a pay rise",
+        "A scholarship",
+        "A transfer abroad"
+       ],
+       "answer": 1,
+       "explain": "Bài nói ông quản lý thăng chức cho Minh và anh được tăng lương."
+      },
+      {
+       "q": "Why did Minh resign?",
+       "options": [
+        "He was sacked",
+        "His mother was ill",
+        "He wanted to gain international experience",
+        "The salary was too low"
+       ],
+       "answer": 2,
+       "explain": "Anh nộp đơn thôi việc vì muốn tích lũy kinh nghiệm quốc tế."
+      },
+      {
+       "q": "What happened to Tuan?",
+       "options": [
+        "He was given the sack",
+        "He became a manager",
+        "He moved abroad",
+        "He started a company"
+       ],
+       "answer": 0,
+       "explain": "Bài nói Tuan bị sa thải rồi thất nghiệp nhiều tháng."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "Minh's first job was as a clerk.",
+       "answer": "True",
+       "explain": "Một ngân hàng đã thuê Minh làm nhân viên văn thư (clerk)."
+      },
+      {
+       "q": "The bank laid off forty employees.",
+       "answer": "True",
+       "explain": "Bài viết nói ngân hàng cho bốn mươi nhân viên nghỉ việc."
+      },
+      {
+       "q": "Minh moved to Australia.",
+       "answer": "Not Given",
+       "explain": "Bài chỉ nói anh chuyển ra nước ngoài, không nêu nước nào."
+      },
+      {
+       "q": "Minh never took time off from work.",
+       "answer": "False",
+       "explain": "Anh phải nghỉ làm khi mẹ anh bị ốm, nên câu này sai."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
