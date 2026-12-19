@@ -1,0 +1,2324 @@
+{
+ "words": [
+  {
+   "word": "easy to deal with",
+   "ipa": "",
+   "pos": "Phrase V",
+   "meaning": "dễ làm việc cùng / dễ giao tiếp / dễ hòa hợp, không gây khó khăn"
+  },
+  {
+   "word": "comply with",
+   "ipa": "/kəmˈplaɪ/",
+   "pos": "Verb",
+   "meaning": "Tuân theo, chịu theo, chấp hành, cam kết"
+  },
+  {
+   "word": "run out = expire",
+   "ipa": "",
+   "pos": "Verb",
+   "meaning": "Hết hạn"
+  },
+  {
+   "word": "get to know each other",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "Tìm hiểu nhau, dần hiểu nhau hơn"
+  },
+  {
+   "word": "bat",
+   "ipa": "/bæt/",
+   "pos": "Noun",
+   "meaning": "gậy"
+  },
+  {
+   "word": "tiptoe toward",
+   "ipa": "ˈtɪp.toʊ/",
+   "pos": "Verb",
+   "meaning": "đi nhón chân, đi rón rén về phía..."
+  },
+  {
+   "word": "panic",
+   "ipa": "/ˈpænɪk/",
+   "pos": "Verb",
+   "meaning": "hoảng hốt"
+  },
+  {
+   "word": "squeal",
+   "ipa": "/skwilz/",
+   "pos": "Verb",
+   "meaning": "kêu ré lên, thét, la"
+  },
+  {
+   "word": "pull...over...",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "Trùm/ phủ cái gì lên cái gì"
+  },
+  {
+   "word": "windowsill",
+   "ipa": "/ˈwɪndoʊsɪl/",
+   "pos": "Noun",
+   "meaning": "Bệ cửa sổ"
+  },
+  {
+   "word": "tutu",
+   "ipa": "/'tu:tu:/",
+   "pos": "Noun",
+   "meaning": "Váy xoè (của vũ nữ)"
+  },
+  {
+   "word": "wrap",
+   "ipa": "/ræp/",
+   "pos": "Verb",
+   "meaning": "bao phủ, gói"
+  },
+  {
+   "word": "ridiculous",
+   "ipa": "/rɪˈdɪkjələs/",
+   "pos": "Adj",
+   "meaning": "lố bịch; lố lăng"
+  },
+  {
+   "word": "dance moves",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "các động tác nhảy"
+  },
+  {
+   "word": "hops down to...",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "nhảy xuống đâu"
+  },
+  {
+   "word": "convince",
+   "ipa": "/kənˈvɪns/",
+   "pos": "Verb",
+   "meaning": "Thuyết phục ai đó thay đổi suy nghĩ"
+  },
+  {
+   "word": "convince sb that + Clause",
+   "ipa": "",
+   "pos": "",
+   "meaning": "Thuyết phục ai đó rằng..."
+  },
+  {
+   "word": "convincing",
+   "ipa": "/kənˈvɪn.sɪŋ/",
+   "pos": "Adj",
+   "meaning": "Có sức thuyết phục (Dùng cho sự vật/ sự việc)"
+  },
+  {
+   "word": "convinced",
+   "ipa": "/kənˈvɪnst/",
+   "pos": "Adj",
+   "meaning": "Bị thuyết phục/ Tin chắc (Dùng cho người)"
+  },
+  {
+   "word": "persuade sb to do st",
+   "ipa": "/pɚˈsweɪd/",
+   "pos": "Verb",
+   "meaning": "Thuyết phục ai đó thay đổi hành vi"
+  },
+  {
+   "word": "persuasion",
+   "ipa": "/pɚˈsweɪ.ʒən/",
+   "pos": "",
+   "meaning": "Sự thuyết phục"
+  },
+  {
+   "word": "persuasive",
+   "ipa": "/pɚˈsweɪ.sɪv/",
+   "pos": "",
+   "meaning": "Có tính thuyết phục"
+  },
+  {
+   "word": "cupboard",
+   "ipa": "/ˈkʌb.ɚd/",
+   "pos": "Noun",
+   "meaning": "tủ đựng đồ"
+  },
+  {
+   "word": "sheet",
+   "ipa": "/ʃiːt/",
+   "pos": "",
+   "meaning": "ga trải giường"
+  },
+  {
+   "word": "a one-bedroom flat",
+   "ipa": "",
+   "pos": "",
+   "meaning": "căn hộ có một phòng ngủ"
+  },
+  {
+   "word": "live in a four-bedroom house",
+   "ipa": "",
+   "pos": "",
+   "meaning": "sống trong một căn nhà có bốn phòng ngủ"
+  },
+  {
+   "word": "a bedroom with an en-suite bathroom",
+   "ipa": "/ˌɑːn ˈswiːt/",
+   "pos": "",
+   "meaning": "phòng ngủ có phòng tắm riêng bên trong/nối liền"
+  },
+  {
+   "word": "turn on the tap",
+   "ipa": "",
+   "pos": "",
+   "meaning": "mở vòi nước"
+  },
+  {
+   "word": "turn off the tap",
+   "ipa": "",
+   "pos": "",
+   "meaning": "tắt vòi nước"
+  },
+  {
+   "word": "keep something in the fridge",
+   "ipa": "/frɪdʒ/",
+   "pos": "",
+   "meaning": "để/bảo quản thứ gì trong tủ lạnh"
+  },
+  {
+   "word": "put something in the freezer",
+   "ipa": "",
+   "pos": "",
+   "meaning": "cho/để thứ gì vào ngăn đông"
+  },
+  {
+   "word": "a fridge-freezer",
+   "ipa": "/ˌfrɪdʒˈfriː.zɚ/",
+   "pos": "",
+   "meaning": "tủ lạnh kết hợp ngăn/tủ đông"
+  },
+  {
+   "word": "a electric cooker",
+   "ipa": "",
+   "pos": "",
+   "meaning": "bếp ga / bếp điện"
+  },
+  {
+   "word": "put something in the oven",
+   "ipa": "",
+   "pos": "",
+   "meaning": "cho thứ gì vào lò nướng"
+  },
+  {
+   "word": "heat something in the microwave",
+   "ipa": "",
+   "pos": "",
+   "meaning": "hâm/làm nóng thứ gì bằng lò vi sóng"
+  },
+  {
+   "word": "kitchen cupboard",
+   "ipa": "",
+   "pos": "",
+   "meaning": "tủ đựng đồ trong bếp"
+  },
+  {
+   "word": "a big soft sofa",
+   "ipa": "",
+   "pos": "",
+   "meaning": "một chiếc sofa lớn, mềm"
+  },
+  {
+   "word": "fiber",
+   "ipa": "/ˈfaɪ.bɚ/",
+   "pos": "Noun",
+   "meaning": "Chất xơ"
+  },
+  {
+   "word": "Bucks",
+   "ipa": "/bʌk/",
+   "pos": "Noun",
+   "meaning": "Tiền đô la (cách nói lóng của \"dollars\")"
+  },
+  {
+   "word": "base price",
+   "ipa": "",
+   "pos": "Noun",
+   "meaning": "Giá cơ bản/ Giá gốc"
+  },
+  {
+   "word": "manage to + V",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "xoay xở/thành công làm được (Kể một việc khó nhưng đã hoàn thành)"
+  },
+  {
+   "word": "be interested in + N/V-ing",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "quan tâm đến (Nói về sở thích, lĩnh vực quan tâm)"
+  },
+  {
+   "word": "I don’t have enough + N + to V",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "Tôi không có đủ… để… (Nói về hạn chế thời gian/tiền/năng lượng)"
+  },
+  {
+   "word": "need time to recover",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "cần thời gian hồi phục (Chủ đề sức khỏe, thể thao)"
+  },
+  {
+   "word": "likely",
+   "ipa": "/ˈlaɪ.kli/",
+   "pos": "Adjective",
+   "meaning": "có khả năng"
+  },
+  {
+   "word": "be likely to do sth",
+   "ipa": "/biː ˈlaɪ.kli tə duː ˌsʌm.θɪŋ/",
+   "pos": "Collocation",
+   "meaning": "có khả năng làm gì"
+  },
+  {
+   "word": "give sb a refund",
+   "ipa": "/ɡɪv ˌsʌm.bə.di ə ˈriː.fʌnd/",
+   "pos": "Collocation",
+   "meaning": "hoàn tiền cho ai"
+  },
+  {
+   "word": "get a refund",
+   "ipa": "/ɡet ə ˈriː.fʌnd/",
+   "pos": "Collocation",
+   "meaning": "được/nhận lại tiền"
+  },
+  {
+   "word": "celery",
+   "ipa": "/ˈsel.ɚ.i/",
+   "pos": "Noun",
+   "meaning": "cần tây"
+  },
+  {
+   "word": "a wide range of vegetables",
+   "ipa": "/ə waɪd reɪndʒ əv ˈvedʒ.tə.bəlz/",
+   "pos": "Collocation",
+   "meaning": "nhiều loại rau củ đa dạng"
+  },
+  {
+   "word": "broth mix",
+   "ipa": "/brɔːθ mɪks/",
+   "pos": "Noun",
+   "meaning": "gia vị/hỗn hợp dùng để nấu nước dùng"
+  },
+  {
+   "word": "spice",
+   "ipa": "/spaɪs/",
+   "pos": "Noun",
+   "meaning": "gia vị"
+  },
+  {
+   "word": "vinegar",
+   "ipa": "/ˈvɪn.ɪ.ɡɚ/",
+   "pos": "Noun",
+   "meaning": "giấm"
+  },
+  {
+   "word": "salty",
+   "ipa": "/ˈsɔːl.ti/",
+   "pos": "Adj",
+   "meaning": "mặn"
+  },
+  {
+   "word": "mackerel",
+   "ipa": "/ˈmækrəl/",
+   "pos": "Noun",
+   "meaning": "cá thu"
+  },
+  {
+   "word": "clam",
+   "ipa": "/klæm/",
+   "pos": "Noun",
+   "meaning": "nghêu/ngao"
+  },
+  {
+   "word": "spend time/ money V_ing",
+   "ipa": "",
+   "pos": "Collocation",
+   "meaning": "dành thời gian hoặc tiền làm gì"
+  },
+  {
+   "word": "be nowhere to park",
+   "ipa": "/ˈnəʊweə tə pɑːk/",
+   "pos": "Collocation",
+   "meaning": "không có chỗ đậu xe"
+  },
+  {
+   "word": "boil something (in a saucepan)",
+   "ipa": "/bɔɪl ˈsʌmθɪŋ/",
+   "pos": "Collocation",
+   "meaning": "luộc, đun sôi cái gì (trong nồi)"
+  },
+  {
+   "word": "fry something (in a frying pan)",
+   "ipa": "/fraɪ ˈsʌmθɪŋ/",
+   "pos": "Collocation",
+   "meaning": "chiên, rán cái gì (trong chảo)"
+  },
+  {
+   "word": "grill something (under a grill)",
+   "ipa": "/ɡrɪl ˈsʌmθɪŋ/",
+   "pos": "Collocation",
+   "meaning": "nướng vỉ cái gì (nhiệt từ phía trên)"
+  },
+  {
+   "word": "roast something (in the oven)",
+   "ipa": "/rəʊst ˈsʌmθɪŋ/",
+   "pos": "Collocation",
+   "meaning": "quay cái gì trong lò (có dầu/mỡ)"
+  },
+  {
+   "word": "bake something (in the oven)",
+   "ipa": "/beɪk ˈsʌmθɪŋ/",
+   "pos": "Collocation",
+   "meaning": "nướng cái gì trong lò (bánh, không dầu)"
+  },
+  {
+   "word": "follow a recipe",
+   "ipa": "/ˈfɒləʊ ə ˈresəpi/",
+   "pos": "Collocation",
+   "meaning": "làm theo công thức"
+  },
+  {
+   "word": "a good cook",
+   "ipa": "/ə ɡʊd kʊk/",
+   "pos": "Noun",
+   "meaning": "người nấu ăn giỏi"
+  },
+  {
+   "word": "on the banks of the river",
+   "ipa": "/ɒn ðə bæŋks əv ðə ˈrɪv.ər/",
+   "pos": "Collocation",
+   "meaning": "bên bờ sông"
+  },
+  {
+   "word": "woods",
+   "ipa": "/wʊdz/",
+   "pos": "Noun",
+   "meaning": "khu rừng nhỏ, khu cây cối"
+  },
+  {
+   "word": "be khoảng cách + away",
+   "ipa": "/əˈweɪ/",
+   "pos": "Phrase",
+   "meaning": "cách đó bao xa"
+  },
+  {
+   "word": "tractor",
+   "ipa": "/ˈtræk.tər/",
+   "pos": "Noun",
+   "meaning": "máy kéo"
+  },
+  {
+   "word": "a bend (in the road)",
+   "ipa": "/bend/",
+   "pos": "Noun",
+   "meaning": "khúc cua"
+  },
+  {
+   "word": "bend (to the left/right)",
+   "ipa": "/bend/",
+   "pos": "Verb",
+   "meaning": "(đường) cua, uốn cong"
+  },
+  {
+   "word": "on my way to somewhere",
+   "ipa": "/ɒn maɪ weɪ tə/",
+   "pos": "Collocation",
+   "meaning": "trên đường tới (nơi nào)"
+  },
+  {
+   "word": "take the wrong turning",
+   "ipa": "/teɪk ðə rɒŋ ˈtɜːnɪŋ/",
+   "pos": "Phrase V",
+   "meaning": "rẽ nhầm đường"
+  },
+  {
+   "word": "ask somebody the way (to somewhere)",
+   "ipa": "/ɑːsk ðə weɪ/",
+   "pos": "Collocation",
+   "meaning": "hỏi đường ai đó"
+  },
+  {
+   "word": "direct somebody to somewhere",
+   "ipa": "/dəˈrekt/",
+   "pos": "Verb",
+   "meaning": "chỉ đường cho ai tới đâu"
+  },
+  {
+   "word": "follow signs to somewhere",
+   "ipa": "/ˈfɒləʊ saɪnz fə/",
+   "pos": "Phrase V",
+   "meaning": "đi theo biển chỉ dẫn tới (nơi nào)"
+  },
+  {
+   "word": "approach (something/somebody)",
+   "ipa": "/əˈprəʊtʃ/",
+   "pos": "Verb",
+   "meaning": "tiến lại gần"
+  },
+  {
+   "word": "swerve (to avoid something)",
+   "ipa": "/swɜːv/",
+   "pos": "Verb",
+   "meaning": "đánh lái đột ngột (mất kiểm soát)"
+  },
+  {
+   "word": "crash into something",
+   "ipa": "/kræʃ ˈɪntuː/",
+   "pos": "Verb",
+   "meaning": "đâm vào cái gì"
+  },
+  {
+   "word": "a parked car",
+   "ipa": "/ə pɑːkt kɑː/",
+   "pos": "Phrase N",
+   "meaning": "xe đang đỗ"
+  },
+  {
+   "word": "on the opposite side of the road",
+   "ipa": "/ɒn ðə ˈɒpəzɪt saɪd əv ðə rəʊd/",
+   "pos": "Prep",
+   "meaning": "ở phía bên kia đường"
+  },
+  {
+   "word": "injure somebody",
+   "ipa": "/ˈɪndʒə/",
+   "pos": "Verb",
+   "meaning": "làm ai bị thương"
+  },
+  {
+   "word": "damage to something",
+   "ipa": "/ˈdæmɪdʒ tuː/",
+   "pos": "Noun",
+   "meaning": "thiệt hại đối với cái gì"
+  },
+  {
+   "word": "private school",
+   "ipa": "/ˈpraɪvət skuːl/",
+   "pos": "Noun",
+   "meaning": "trường tư"
+  },
+  {
+   "word": "send somebody to school",
+   "ipa": "/send/",
+   "pos": "Verb phrase",
+   "meaning": "cho ai đi học (ở trường nào)"
+  },
+  {
+   "word": "primary school",
+   "ipa": "/ˈpraɪməri skuːl/",
+   "pos": "Noun",
+   "meaning": "trường tiểu học"
+  },
+  {
+   "word": "pupil",
+   "ipa": "/ˈpjuːpl/",
+   "pos": "Noun",
+   "meaning": "học sinh (Anh-Anh)"
+  },
+  {
+   "word": "stay at school",
+   "ipa": "/steɪ ət skuːl/",
+   "pos": "Verb phrase",
+   "meaning": "ở lại trường học tiếp"
+  },
+  {
+   "word": "further education",
+   "ipa": "/ˌfɜːðər ˌedjuˈkeɪʃn/",
+   "pos": "Noun",
+   "meaning": "giáo dục tiếp tục (học nghề, cao đẳng sau phổ thông)"
+  },
+  {
+   "word": "alphabet",
+   "ipa": "/ˈælfəbet/",
+   "pos": "Noun",
+   "meaning": "bảng chữ cái"
+  },
+  {
+   "word": "do your best",
+   "ipa": "/duː jɔː best/",
+   "pos": "Verb phrase",
+   "meaning": "cố gắng hết sức"
+  },
+  {
+   "word": "try your best",
+   "ipa": "/traɪ jɔː best/",
+   "pos": "Verb phrase",
+   "meaning": "cố gắng hết sức (đồng nghĩa với do your best)"
+  },
+  {
+   "word": "do some revision",
+   "ipa": "/duː səm rɪˈvɪʒn/",
+   "pos": "Verb phrase",
+   "meaning": "ôn tập (một chút)"
+  },
+  {
+   "word": "do exam preparation",
+   "ipa": "/duː ɪɡˈzæm ˌprepəˈreɪʃn/",
+   "pos": "Verb phrase",
+   "meaning": "luyện thi, chuẩn bị cho kỳ thi"
+  },
+  {
+   "word": "with a bit of luck",
+   "ipa": "/wɪð ə bɪt əv lʌk/",
+   "pos": "Phrase",
+   "meaning": "nếu may mắn một chút"
+  },
+  {
+   "word": "exam preparation",
+   "ipa": "/ˌprepəˈreɪʃn/",
+   "pos": "Noun",
+   "meaning": "việc chuẩn bị / luyện thi"
+  },
+  {
+   "word": "go into business",
+   "ipa": "/ɡəʊ ˈɪntə ˈbɪznəs/",
+   "pos": "Verb phrase",
+   "meaning": "bước vào kinh doanh"
+  },
+  {
+   "word": "engineering",
+   "ipa": "/ˌendʒɪˈnɪərɪŋ/",
+   "pos": "Noun",
+   "meaning": "ngành kỹ thuật"
+  },
+  {
+   "word": "an engineer",
+   "ipa": "/ˌendʒɪˈnɪə/",
+   "pos": "Noun",
+   "meaning": "kỹ sư"
+  },
+  {
+   "word": "architecture",
+   "ipa": "/ˈɑːkɪtektʃə/",
+   "pos": "Noun",
+   "meaning": "ngành kiến trúc"
+  },
+  {
+   "word": "an architect",
+   "ipa": "/ˈɑːkɪtekt/",
+   "pos": "Noun",
+   "meaning": "kiến trúc sư"
+  },
+  {
+   "word": "psychology",
+   "ipa": "/saɪˈkɒlədʒi/",
+   "pos": "Noun",
+   "meaning": "tâm lý học"
+  },
+  {
+   "word": "a psychologist",
+   "ipa": "/saɪˈkɒlədʒɪst/",
+   "pos": "Noun",
+   "meaning": "nhà tâm lý học"
+  },
+  {
+   "word": "material",
+   "ipa": "/məˈtɪə.ri.əl/",
+   "pos": "Noun (uncountable, trong nghĩa này)",
+   "meaning": "Tài liệu học tập; nội dung hoặc kiến thức cần học"
+  },
+  {
+   "word": "get a place (at somewhere)",
+   "ipa": "/ɡet ə pleɪs/",
+   "pos": "Verb phrase",
+   "meaning": "đỗ / có suất học (ở trường nào)"
+  },
+  {
+   "word": "GP (general practitioner)",
+   "ipa": "/ˌdʒiː ˈpiː/",
+   "pos": "Noun",
+   "meaning": "bác sĩ đa khoa/bác sĩ gia đình (không làm ở bệnh viện)"
+  },
+  {
+   "word": "work for something / somebody",
+   "ipa": "/wɜːk fɔː/",
+   "pos": "Verb phrase",
+   "meaning": "làm việc cho (công ty / người nào)"
+  },
+  {
+   "word": "get a promotion",
+   "ipa": "/ɡet ə prəˈməʊʃn/",
+   "pos": "Verb phrase",
+   "meaning": "được thăng chức"
+  },
+  {
+   "word": "This is especially the case for somebody / something.",
+   "ipa": "/ðɪs ɪz ɪˈspeʃəli ðə keɪs fə/",
+   "pos": "Sentence pattern",
+   "meaning": "Điều này đặc biệt đúng với ai / trường hợp nào"
+  },
+  {
+   "word": "be divided on something",
+   "ipa": "/bi dɪˈvaɪdɪd ɒn/",
+   "pos": "Verb phrase",
+   "meaning": "bị chia rẽ ý kiến về"
+  },
+  {
+   "word": "reform something",
+   "ipa": "/rɪˈfɔːm/",
+   "pos": "Verb",
+   "meaning": "cải cách, cải tổ cái gì đó"
+  },
+  {
+   "word": "memorize facts",
+   "ipa": "/ˈmeməraɪz fækts/",
+   "pos": "Verb phrase",
+   "meaning": "học thuộc lòng các dữ kiện"
+  },
+  {
+   "word": "apply something to something",
+   "ipa": "/əˈplaɪ tuː/",
+   "pos": "Verb",
+   "meaning": "áp dụng vào"
+  },
+  {
+   "word": "a portfolio",
+   "ipa": "/pɔːtˈfəʊliəʊ/",
+   "pos": "Noun",
+   "meaning": "tập hồ sơ các bài đã làm (trong bài); danh mục đầu tư"
+  },
+  {
+   "word": "a collection of work",
+   "ipa": "/ə kəˈlekʃn əv wɜːk/",
+   "pos": "Noun phrase",
+   "meaning": "tập hợp các bài làm, sản phẩm đã hoàn thành"
+  },
+  {
+   "word": "take time off",
+   "ipa": "",
+   "pos": "Verb",
+   "meaning": "Nghỉ làm/nghỉ học"
+  },
+  {
+   "word": "a job application",
+   "ipa": "/ə dʒɒb ˌæplɪˈkeɪʃn/",
+   "pos": "Noun phrase",
+   "meaning": "đơn xin việc, hồ sơ ứng tuyển"
+  },
+  {
+   "word": "apply for something",
+   "ipa": "/əˈplaɪ fɔː/",
+   "pos": "Verb",
+   "meaning": "nộp đơn xin (việc, học bổng, visa)"
+  },
+  {
+   "word": "apply to somebody / something",
+   "ipa": "/əˈplaɪ tuː/",
+   "pos": "Verb",
+   "meaning": "nộp đơn vào (công ty, trường, tổ chức)"
+  },
+  {
+   "word": "hire somebody as something",
+   "ipa": "/ˈhaɪə ˈsʌmbədi æz/",
+   "pos": "Verb phrase",
+   "meaning": "thuê, tuyển ai vào vị trí gì"
+  },
+  {
+   "word": "a starting salary",
+   "ipa": "/ə ˈstɑːtɪŋ ˈsæləri/",
+   "pos": "Noun phrase",
+   "meaning": "mức lương khởi điểm"
+  },
+  {
+   "word": "go on a training course",
+   "ipa": "/ɡəʊ ɒn ə ˈtreɪnɪŋ kɔːs/",
+   "pos": "Verb phrase",
+   "meaning": "tham gia một khóa đào tạo"
+  },
+  {
+   "word": "professional skills",
+   "ipa": "/prəˈfeʃənl skɪlz/",
+   "pos": "Noun phrase",
+   "meaning": "kỹ năng chuyên môn, kỹ năng nghề nghiệp"
+  },
+  {
+   "word": "practical experience",
+   "ipa": "/ˈpræktɪkl ɪkˈspɪəriəns/",
+   "pos": "Noun phrase",
+   "meaning": "kinh nghiệm thực tế"
+  },
+  {
+   "word": "promote somebody (to something)",
+   "ipa": "/prəˈməʊt/",
+   "pos": "Verb",
+   "meaning": "thăng chức cho ai (lên vị trí gì)"
+  },
+  {
+   "word": "a pay rise",
+   "ipa": "/ə peɪ raɪz/",
+   "pos": "Noun phrase",
+   "meaning": "sự tăng lương"
+  },
+  {
+   "word": "take on more responsibilities",
+   "ipa": "/teɪk ɒn mɔː rɪˌspɒnsəˈbɪlətiz/",
+   "pos": "Verb phrase",
+   "meaning": "nhận thêm trách nhiệm"
+  },
+  {
+   "word": "sack somebody",
+   "ipa": "/sæk/",
+   "pos": "Verb",
+   "meaning": "sa thải ai (thân mật)"
+  },
+  {
+   "word": "lay somebody off",
+   "ipa": "/leɪ ˈsʌmbədi ɒf/",
+   "pos": "Verb phrase",
+   "meaning": "cho ai nghỉ việc (do cắt giảm nhân sự)"
+  },
+  {
+   "word": "be given the sack",
+   "ipa": "/bi ˈɡɪvn ðə sæk/",
+   "pos": "Verb phrase",
+   "meaning": "bị sa thải"
+  },
+  {
+   "word": "unemployed",
+   "ipa": "/ˌʌnɪmˈplɔɪd/",
+   "pos": "Adjective",
+   "meaning": "thất nghiệp"
+  },
+  {
+   "word": "be out of work",
+   "ipa": "/bi aʊt əv wɜːk/",
+   "pos": "Adjective phrase",
+   "meaning": "không có việc làm"
+  },
+  {
+   "word": "gain international experience",
+   "ipa": "/ɡeɪn ˌɪntəˈnæʃnəl ɪkˈspɪəriəns/",
+   "pos": "Verb phrase",
+   "meaning": "tích lũy kinh nghiệm quốc tế"
+  },
+  {
+   "word": "resign (from something)",
+   "ipa": "/rɪˈzaɪn/",
+   "pos": "Verb",
+   "meaning": "từ chức, xin nghỉ việc"
+  },
+  {
+   "word": "a letter of resignation",
+   "ipa": "/ə ˈletər əv ˌrezɪɡˈneɪʃn/",
+   "pos": "Noun phrase",
+   "meaning": "đơn xin thôi việc"
+  },
+  {
+   "word": "dream of doing something",
+   "ipa": "/driːm əv/",
+   "pos": "Verb phrase",
+   "meaning": "mơ ước được làm gì"
+  },
+  {
+   "word": "an accounting consultancy",
+   "ipa": "/ən əˈkaʊntɪŋ kənˈsʌltənsi/",
+   "pos": "Noun phrase",
+   "meaning": "công ty tư vấn kế toán"
+  },
+  {
+   "word": "gradually employ somebody",
+   "ipa": "/ˈɡrædʒuəli ɪmˈplɔɪ/",
+   "pos": "Verb phrase",
+   "meaning": "từng bước tuyển dụng ai"
+  },
+  {
+   "word": "be willing to face difficulties",
+   "ipa": "/bi ˈwɪlɪŋ tuː feɪs ˈdɪfɪkltiz/",
+   "pos": "Verb phrase",
+   "meaning": "sẵn sàng đối mặt với khó khăn"
+  },
+  {
+   "word": "happen overnight",
+   "ipa": "/ˈhæpən ˌəʊvəˈnaɪt/",
+   "pos": "Verb phrase",
+   "meaning": "xảy ra chỉ sau một đêm, xảy ra nhanh chóng"
+  },
+  {
+   "word": "at the age of + number",
+   "ipa": "/æt ði eɪdʒ əv/",
+   "pos": "Phrase",
+   "meaning": "ở tuổi..."
+  },
+  {
+   "word": "eventually",
+   "ipa": "/ɪˈventʃuəli/",
+   "pos": "Adverb",
+   "meaning": "cuối cùng, rốt cuộc (sau một thời gian dài)"
+  },
+  {
+   "word": "meaningful",
+   "ipa": "/ˈmiːnɪŋfl/",
+   "pos": "Adjective",
+   "meaning": "có ý nghĩa"
+  },
+  {
+   "word": "be more likely to do something",
+   "ipa": "/bi mɔː ˈlaɪkli tə/",
+   "pos": "Phrase",
+   "meaning": "có nhiều khả năng làm gì hơn"
+  },
+  {
+   "word": "mark a deadline on the calendar",
+   "ipa": "/mɑːk ə ˈdedlaɪn ɒn ðə ˈkælɪndə/",
+   "pos": "cụm động từ (calendar: n)",
+   "meaning": "đánh dấu hạn chót lên lịch"
+  },
+  {
+   "word": "write something in my diary",
+   "ipa": "/raɪt / tʃek ˈsʌmθɪŋ ɪn maɪ ˈdaɪəri/",
+   "pos": "cụm động từ (diary: n)",
+   "meaning": "ghi vào / xem lại trong sổ lịch hẹn"
+  },
+  {
+   "word": "keep files in a filing cabinet",
+   "ipa": "/kiːp faɪlz ɪn ə ˈfaɪlɪŋ ˈkæbɪnət/",
+   "pos": "cụm động từ (filing cabinet: n)",
+   "meaning": "cất hồ sơ trong tủ hồ sơ"
+  },
+  {
+   "word": "keep a file on a client",
+   "ipa": "/kiːp ə faɪl ɒn ə ˈklaɪənt/",
+   "pos": "cụm động từ (file: n)",
+   "meaning": "lưu hồ sơ về một khách hàng"
+  },
+  {
+   "word": "make a photocopy of a document",
+   "ipa": "/meɪk ə ˈfəʊtəʊkɒpi əv ə ˈdɒkjumənt/",
+   "pos": "cụm động từ (photocopier: n)",
+   "meaning": "photocopy một tài liệu"
+  },
+  {
+   "word": "type on a keyboard",
+   "ipa": "/taɪp ɒn ə ˈkiːbɔːd/",
+   "pos": "cụm động từ (keyboard: n)",
+   "meaning": "gõ trên bàn phím"
+  },
+  {
+   "word": "check figures with a calculator",
+   "ipa": "/tʃek ˈfɪɡəz wɪð ə ˈkælkjuleɪtə/",
+   "pos": "cụm động từ (calculator: n)",
+   "meaning": "kiểm tra số liệu bằng máy tính"
+  },
+  {
+   "word": "put up a notice on the noticeboard",
+   "ipa": "/pʊt ʌp ə ˈnəʊtɪs ɒn ðə ˈnəʊtɪsbɔːd/",
+   "pos": "cụm động từ (noticeboard: n)",
+   "meaning": "dán thông báo lên bảng thông báo"
+  },
+  {
+   "word": "throw something in the rubbish",
+   "ipa": "/θrəʊ ˈsʌmθɪŋ ɪn ðə ˈrʌbɪʃ bɪn/",
+   "pos": "cụm động từ (bin: n)",
+   "meaning": "vứt cái gì vào thùng rác"
+  },
+  {
+   "word": "internal regulations",
+   "ipa": "/ɪnˈtɜːnl ˌreɡjuˈleɪʃnz/",
+   "pos": "cụm danh từ",
+   "meaning": "quy chế nội bộ, quy định nội bộ của công ty hoặc tổ chức"
+  },
+  {
+   "word": "constant",
+   "ipa": "/ˈkɒnstənt/",
+   "pos": "tính từ (adj)",
+   "meaning": "lặp đi lặp lại thường xuyên, có thể có khoảng nghỉ nhỏ giữa các lần. Thường mang cảm giác hơi phiền hoặc áp lực"
+  },
+  {
+   "word": "constant updates",
+   "ipa": "/ˈkɒnstənt ʌpˈdeɪts/",
+   "pos": "cụm danh từ",
+   "meaning": "những lần cập nhật liên tục, hết lần này đến lần khác"
+  },
+  {
+   "word": "constant changes",
+   "ipa": "/ˈkɒnstənt ˈtʃeɪndʒɪz/",
+   "pos": "cụm danh từ",
+   "meaning": "những thay đổi liên tục, hết lần này đến lần khác"
+  },
+  {
+   "word": "constantly",
+   "ipa": "/ˈkɒnstəntli/",
+   "pos": "trạng từ (adv)",
+   "meaning": "một cách liên tục, lặp đi lặp lại không ngừng (thường hơi phiền)"
+  },
+  {
+   "word": "continuous",
+   "ipa": "/kənˈtɪnjuəs/",
+   "pos": "tính từ (adj)",
+   "meaning": "kéo dài không gián đoạn, không có khoảng nghỉ"
+  },
+  {
+   "word": "continuously",
+   "ipa": "/kənˈtɪnjuəsli/",
+   "pos": "trạng từ (adv)",
+   "meaning": "một cách liên tục, kéo dài không gián đoạn, không có khoảng nghỉ"
+  },
+  {
+   "word": "frequent",
+   "ipa": "/ˈfriːkwənt/",
+   "pos": "tính từ (adj)",
+   "meaning": "xảy ra nhiều lần, khá thường xuyên, nhưng vẫn có khoảng cách rõ ràng giữa các lần"
+  },
+  {
+   "word": "frequently",
+   "ipa": "/ˈfriːkwəntli/",
+   "pos": "trạng từ (adv)",
+   "meaning": "một cách thường xuyên, nhiều lần"
+  }
+ ],
+ "passages": [
+  {
+   "title": "My First Flat and the Kitchen Lessons",
+   "text": "When I left my parents' house last year, I rented **a one-bedroom flat** near the market. My family had always **lived in a four-bedroom house** with a huge garden, so my new home felt very small. Still, it has **a bedroom with an en-suite bathroom**, and the living room just fits **a big soft sofa**. On the first night I put a clean **sheet** on the bed and stored my towels in the hall **cupboard**.\n\nThe kitchen taught me the most. Every **kitchen cupboard** was empty, so I made a long shopping list. The landlord had left **a fridge-freezer** and **an electric cooker**, which was lucky. I learned to **keep leftovers in the fridge**, to **put soup in the freezer** for busy days, and to **heat rice in the microwave** when I get home late. The old sink leaks, so I always **turn on the tap** slowly and **turn off the tap** firmly.\n\nShopping was another lesson. The supermarket is far away and there is **nowhere to park**, so I started going to the street market. There I pay only a few **bucks** for **a wide range of vegetables**, and a bunch of **celery** costs almost nothing. The **base price** of fresh fish is low too, and the stallholder often drops it further. I try to eat plenty of **fiber**, so beans and greens fill my basket. For flavour I buy **broth mix**, a little **vinegar** and every kind of **spice** I can find. My cooking used to be far too **salty**, but now I balance it. My favourite fish is **mackerel**, and at weekends I buy **clam** for soup.\n\nI decided to **follow a recipe** from my aunt, who is **a good cook**. These days I **spend time cooking** every evening. I **boil potatoes** in a saucepan, **fry an egg** in a frying pan, **grill sausages** under the grill, **roast a chicken** and **put a pie in the oven** to **bake a cake** for dessert.\n\nOf course, not everything works. Last month an online shop sent me a broken pan, but after I complained, they **gave me a refund**. It is easy to **get a refund** if you keep the receipt.",
+   "summary_vi": "Một người trẻ kể về căn hộ đầu tiên, việc học nấu ăn, đi chợ và xin hoàn tiền khi mua phải đồ hỏng.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase to its English definition.",
+     "items": [
+      {
+       "word": "cupboard",
+       "definition": "a piece of furniture with doors and shelves for storing things",
+       "explain": "\"cupboard\" có nghĩa là: tủ đựng đồ."
+      },
+      {
+       "word": "sheet",
+       "definition": "a large piece of cloth that you put on a bed",
+       "explain": "\"sheet\" có nghĩa là: ga trải giường."
+      },
+      {
+       "word": "a one-bedroom flat",
+       "definition": "an apartment that has only one room for sleeping",
+       "explain": "\"a one-bedroom flat\" có nghĩa là: căn hộ có một phòng ngủ."
+      },
+      {
+       "word": "live in a four-bedroom house",
+       "definition": "to have your home in a house with four rooms for sleeping",
+       "explain": "\"live in a four-bedroom house\" có nghĩa là: sống trong một căn nhà có bốn phòng ngủ."
+      },
+      {
+       "word": "a bedroom with an en-suite bathroom",
+       "definition": "a bedroom with its own bathroom joined to it",
+       "explain": "\"a bedroom with an en-suite bathroom\" có nghĩa là: phòng ngủ có phòng tắm riêng bên trong/nối liền."
+      },
+      {
+       "word": "turn on the tap",
+       "definition": "to make water start to flow from a pipe",
+       "explain": "\"turn on the tap\" có nghĩa là: mở vòi nước."
+      },
+      {
+       "word": "turn off the tap",
+       "definition": "to stop water flowing from a pipe",
+       "explain": "\"turn off the tap\" có nghĩa là: tắt vòi nước."
+      },
+      {
+       "word": "keep something in the fridge",
+       "definition": "to store food in a cold machine so it stays fresh",
+       "explain": "\"keep something in the fridge\" có nghĩa là: để/bảo quản thứ gì trong tủ lạnh."
+      },
+      {
+       "word": "put something in the freezer",
+       "definition": "to store food at a very low temperature so it turns hard",
+       "explain": "\"put something in the freezer\" có nghĩa là: cho/để thứ gì vào ngăn đông."
+      },
+      {
+       "word": "a fridge-freezer",
+       "definition": "one tall machine that has both a fridge and a freezer",
+       "explain": "\"a fridge-freezer\" có nghĩa là: tủ lạnh kết hợp ngăn/tủ đông."
+      },
+      {
+       "word": "a electric cooker",
+       "definition": "a kitchen appliance that heats food using electricity",
+       "explain": "\"a electric cooker\" có nghĩa là: bếp ga / bếp điện."
+      },
+      {
+       "word": "put something in the oven",
+       "definition": "to place food inside the closed box that cooks it with heat",
+       "explain": "\"put something in the oven\" có nghĩa là: cho thứ gì vào lò nướng."
+      },
+      {
+       "word": "heat something in the microwave",
+       "definition": "to warm food quickly in a machine that uses waves",
+       "explain": "\"heat something in the microwave\" có nghĩa là: hâm/làm nóng thứ gì bằng lò vi sóng."
+      },
+      {
+       "word": "kitchen cupboard",
+       "definition": "a storage cupboard where kitchen items are kept",
+       "explain": "\"kitchen cupboard\" có nghĩa là: tủ đựng đồ trong bếp."
+      },
+      {
+       "word": "a big soft sofa",
+       "definition": "a large, comfortable seat for several people",
+       "explain": "\"a big soft sofa\" có nghĩa là: một chiếc sofa lớn, mềm."
+      },
+      {
+       "word": "fiber",
+       "definition": "the part of plant food that helps your body digest",
+       "explain": "\"fiber\" có nghĩa là: Chất xơ."
+      },
+      {
+       "word": "Bucks",
+       "definition": "an informal word for dollars",
+       "explain": "\"Bucks\" có nghĩa là: Tiền đô la (cách nói lóng của \"dollars\")."
+      },
+      {
+       "word": "base price",
+       "definition": "the basic price before any extra costs are added",
+       "explain": "\"base price\" có nghĩa là: Giá cơ bản/ Giá gốc."
+      },
+      {
+       "word": "celery",
+       "definition": "a green vegetable with long, crunchy stems",
+       "explain": "\"celery\" có nghĩa là: cần tây."
+      },
+      {
+       "word": "a wide range of vegetables",
+       "definition": "many different kinds of vegetables to choose from",
+       "explain": "\"a wide range of vegetables\" có nghĩa là: nhiều loại rau củ đa dạng."
+      },
+      {
+       "word": "broth mix",
+       "definition": "a ready-made mixture used to make soup stock",
+       "explain": "\"broth mix\" có nghĩa là: gia vị/hỗn hợp dùng để nấu nước dùng."
+      },
+      {
+       "word": "spice",
+       "definition": "a strong-tasting powder or seed used to flavour food",
+       "explain": "\"spice\" có nghĩa là: gia vị."
+      },
+      {
+       "word": "vinegar",
+       "definition": "a sour liquid used on salads or for pickling",
+       "explain": "\"vinegar\" có nghĩa là: giấm."
+      },
+      {
+       "word": "salty",
+       "definition": "tasting of, or containing, a lot of salt",
+       "explain": "\"salty\" có nghĩa là: mặn."
+      },
+      {
+       "word": "mackerel",
+       "definition": "an oily sea fish with a striped back",
+       "explain": "\"mackerel\" có nghĩa là: cá thu."
+      },
+      {
+       "word": "clam",
+       "definition": "a shellfish with two hard shells that lives in sand",
+       "explain": "\"clam\" có nghĩa là: nghêu/ngao."
+      },
+      {
+       "word": "spend time/ money V_ing",
+       "definition": "to use your time or money doing an activity",
+       "explain": "\"spend time/ money V_ing\" có nghĩa là: dành thời gian hoặc tiền làm gì."
+      },
+      {
+       "word": "be nowhere to park",
+       "definition": "to have no place to leave your car",
+       "explain": "\"be nowhere to park\" có nghĩa là: không có chỗ đậu xe."
+      },
+      {
+       "word": "boil something (in a saucepan)",
+       "definition": "to cook food in water that is bubbling hot",
+       "explain": "\"boil something (in a saucepan)\" có nghĩa là: luộc, đun sôi cái gì (trong nồi)."
+      },
+      {
+       "word": "fry something (in a frying pan)",
+       "definition": "to cook food in hot oil or fat",
+       "explain": "\"fry something (in a frying pan)\" có nghĩa là: chiên, rán cái gì (trong chảo)."
+      },
+      {
+       "word": "grill something (under a grill)",
+       "definition": "to cook food with strong heat from above",
+       "explain": "\"grill something (under a grill)\" có nghĩa là: nướng vỉ cái gì (nhiệt từ phía trên)."
+      },
+      {
+       "word": "roast something (in the oven)",
+       "definition": "to cook meat or vegetables in an oven with fat",
+       "explain": "\"roast something (in the oven)\" có nghĩa là: quay cái gì trong lò (có dầu/mỡ)."
+      },
+      {
+       "word": "bake something (in the oven)",
+       "definition": "to cook bread or cakes in an oven with dry heat",
+       "explain": "\"bake something (in the oven)\" có nghĩa là: nướng cái gì trong lò (bánh, không dầu)."
+      },
+      {
+       "word": "follow a recipe",
+       "definition": "to cook by using written instructions",
+       "explain": "\"follow a recipe\" có nghĩa là: làm theo công thức."
+      },
+      {
+       "word": "a good cook",
+       "definition": "a person who is skilled at preparing food",
+       "explain": "\"a good cook\" có nghĩa là: người nấu ăn giỏi."
+      },
+      {
+       "word": "give sb a refund",
+       "definition": "to return someone's money for something they bought",
+       "explain": "\"give sb a refund\" có nghĩa là: hoàn tiền cho ai."
+      },
+      {
+       "word": "get a refund",
+       "definition": "to receive your money back after returning something",
+       "explain": "\"get a refund\" có nghĩa là: được/nhận lại tiền."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word from the word bank.",
+     "wordBank": [
+      "sheet",
+      "cupboard",
+      "fiber",
+      "salty",
+      "vinegar",
+      "bake",
+      "mackerel",
+      "celery"
+     ],
+     "items": [
+      {
+       "q": "Please change the ____ on your bed; it has not been washed for a month.",
+       "answer": "sheet",
+       "explain": "Ga trải giường là \"sheet\"."
+      },
+      {
+       "q": "Put the plates back in the ____ when you finish drying them.",
+       "answer": "cupboard",
+       "explain": "Tủ đựng đồ là \"cupboard\"."
+      },
+      {
+       "q": "Brown rice and beans are rich in ____, which is good for digestion.",
+       "answer": "fiber",
+       "explain": "Chất xơ giúp tiêu hóa là \"fiber\"."
+      },
+      {
+       "q": "Don't add more soy sauce; the soup is already too ____.",
+       "answer": "salty",
+       "explain": "Quá nhiều muối thì món ăn bị \"salty\" (mặn)."
+      },
+      {
+       "q": "To make a quick salad dressing, mix olive oil with a spoonful of ____.",
+       "answer": "vinegar",
+       "explain": "Nước sốt salad thường dùng giấm \"vinegar\"."
+      },
+      {
+       "q": "My grandmother likes to ____ bread every Sunday morning.",
+       "answer": "bake",
+       "explain": "Nướng bánh trong lò là \"bake\"."
+      },
+      {
+       "q": "Sam is allergic to fish, so he never orders grilled ____.",
+       "answer": "mackerel",
+       "explain": "\"Mackerel\" là cá thu, một loại cá."
+      },
+      {
+       "q": "Chop some ____ and carrots and add them to the stew.",
+       "answer": "celery",
+       "explain": "Rau thêm vào món hầm cùng cà rốt: \"celery\" (cần tây)."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer.",
+     "items": [
+      {
+       "q": "Why did the writer's new flat feel small?",
+       "options": [
+        "It had no kitchen",
+        "The family home had been much bigger",
+        "The sofa was tiny",
+        "It was in the countryside"
+       ],
+       "answer": 1,
+       "explain": "Bài viết nói gia đình từng sống trong nhà bốn phòng ngủ có vườn lớn nên căn hộ mới thấy nhỏ."
+      },
+      {
+       "q": "Why does the writer buy food at the street market?",
+       "options": [
+        "It sells only cheap fish",
+        "The market is far from the flat",
+        "The supermarket is far and there is nowhere to park",
+        "The landlord told them to"
+       ],
+       "answer": 2,
+       "explain": "Siêu thị ở xa và không có chỗ đậu xe nên tác giả ra chợ."
+      },
+      {
+       "q": "What happened after the writer complained about the broken pan?",
+       "options": [
+        "The shop sent a new pan",
+        "The shop gave a refund",
+        "The shop ignored the complaint",
+        "The writer repaired it"
+       ],
+       "answer": 1,
+       "explain": "Cửa hàng \"gave me a refund\" – hoàn tiền."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "The writer's flat has two bedrooms.",
+       "answer": "False",
+       "explain": "Căn hộ là \"a one-bedroom flat\", chỉ có một phòng ngủ."
+      },
+      {
+       "q": "The landlord left an electric cooker in the kitchen.",
+       "answer": "True",
+       "explain": "Bài viết: chủ nhà để lại tủ lạnh-đông và bếp điện."
+      },
+      {
+       "q": "The writer's aunt cooks well.",
+       "answer": "True",
+       "explain": "Bài viết nói dì là \"a good cook\"."
+      },
+      {
+       "q": "The writer plans to buy a car soon.",
+       "answer": "Not Given",
+       "explain": "Bài không nhắc đến việc mua xe."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Night of the Bat",
+   "text": "When Mai and I first shared a flat, we agreed to **get to know each other** slowly. Mai is **easy to deal with**, and our landlord is strict but fair. We must **comply with** his no-pets rule, and our lease will **run out** in March.\n\nOne night a loud crash comes from the kitchen. Mai grabs a **bat** from the corner and we **tiptoe toward** the door. I begin to **panic**, and Mai starts to **squeal** when she sees a dark shape. She **pulls a blanket over** her head, but I turn on the light. On the **windowsill** sits the neighbour's cat, wearing a pink **tutu**! The poor animal is shaking, so I **wrap** it in a towel. It looks **ridiculous**, but as soon as it warms up it shows off its best **dance moves**, and then it **hops down to** the floor as if the kitchen were a stage.\n\nIn the morning the landlord arrives, angry about the noise. Mai wants to **convince** him to forgive us, so she tries to **convince him that** the cat belongs to the girl next door. Her story is **convincing**, and after a while he is **convinced**. Mai is a master of **persuasion**: her voice is calm and **persuasive**, and she **persuades the landlord to** keep our contract. We **manage to** stay, and now he **is interested in** the whole story. After such a night **I don't have enough energy to** argue, and I **need time to recover**. Still, it is a **likely** tale for the building to remember, and the cat **is likely to** return.\n\nSince that night life here is different. The group chat gets **constant updates** about the cat, and the landlord announces **constant changes** to the rules. Mai is **constantly** laughing about it, but for me the noise is a **constant** worry. A **continuous** hum from the old lift runs all night, and it has **continuously** broken down since January. We also get **frequent** visitors from other floors, who **frequently** stop to ask about the cat.",
+   "summary_vi": "Hai người bạn cùng phòng gặp một con mèo mặc váy tutu giữa đêm, rồi thuyết phục chủ nhà và đối mặt với những thay đổi liên tục trong tòa nhà.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase to its English definition.",
+     "items": [
+      {
+       "word": "easy to deal with",
+       "definition": "pleasant and not difficult to work or live with",
+       "explain": "\"easy to deal with\" có nghĩa là: dễ làm việc cùng / dễ giao tiếp / dễ hòa hợp, không gây khó khăn."
+      },
+      {
+       "word": "comply with",
+       "definition": "to obey a rule or an order",
+       "explain": "\"comply with\" có nghĩa là: Tuân theo, chịu theo, chấp hành, cam kết."
+      },
+      {
+       "word": "run out = expire",
+       "definition": "to come to an end, as a contract or a time limit does",
+       "explain": "\"run out = expire\" có nghĩa là: Hết hạn."
+      },
+      {
+       "word": "get to know each other",
+       "definition": "to gradually learn about one another",
+       "explain": "\"get to know each other\" có nghĩa là: Tìm hiểu nhau, dần hiểu nhau hơn."
+      },
+      {
+       "word": "bat",
+       "definition": "a wooden stick used to hit a ball",
+       "explain": "\"bat\" có nghĩa là: gậy."
+      },
+      {
+       "word": "tiptoe toward",
+       "definition": "to walk quietly on your toes in the direction of something",
+       "explain": "\"tiptoe toward\" có nghĩa là: đi nhón chân, đi rón rén về phía...."
+      },
+      {
+       "word": "panic",
+       "definition": "to suddenly feel so frightened that you cannot think clearly",
+       "explain": "\"panic\" có nghĩa là: hoảng hốt."
+      },
+      {
+       "word": "squeal",
+       "definition": "to make a long, high, loud sound",
+       "explain": "\"squeal\" có nghĩa là: kêu ré lên, thét, la."
+      },
+      {
+       "word": "pull...over...",
+       "definition": "to move a cover so that it lies on top of something",
+       "explain": "\"pull...over...\" có nghĩa là: Trùm/ phủ cái gì lên cái gì."
+      },
+      {
+       "word": "windowsill",
+       "definition": "the flat shelf at the bottom of a window",
+       "explain": "\"windowsill\" có nghĩa là: Bệ cửa sổ."
+      },
+      {
+       "word": "tutu",
+       "definition": "a short stiff skirt worn by ballet dancers",
+       "explain": "\"tutu\" có nghĩa là: Váy xoè (của vũ nữ)."
+      },
+      {
+       "word": "wrap",
+       "definition": "to cover something completely with cloth or paper",
+       "explain": "\"wrap\" có nghĩa là: bao phủ, gói."
+      },
+      {
+       "word": "ridiculous",
+       "definition": "so silly that it makes people laugh",
+       "explain": "\"ridiculous\" có nghĩa là: lố bịch; lố lăng."
+      },
+      {
+       "word": "dance moves",
+       "definition": "the steps and movements used when dancing",
+       "explain": "\"dance moves\" có nghĩa là: các động tác nhảy."
+      },
+      {
+       "word": "hops down to...",
+       "definition": "to jump lightly down to a lower place",
+       "explain": "\"hops down to...\" có nghĩa là: nhảy xuống đâu."
+      },
+      {
+       "word": "convince",
+       "definition": "to make someone believe or decide something",
+       "explain": "\"convince\" có nghĩa là: Thuyết phục ai đó thay đổi suy nghĩ."
+      },
+      {
+       "word": "convince sb that + Clause",
+       "definition": "to make someone believe that something is true",
+       "explain": "\"convince sb that + Clause\" có nghĩa là: Thuyết phục ai đó rằng...."
+      },
+      {
+       "word": "convincing",
+       "definition": "able to make people believe it (used for things)",
+       "explain": "\"convincing\" có nghĩa là: Có sức thuyết phục (Dùng cho sự vật/ sự việc)."
+      },
+      {
+       "word": "convinced",
+       "definition": "completely sure about something (used for people)",
+       "explain": "\"convinced\" có nghĩa là: Bị thuyết phục/ Tin chắc (Dùng cho người)."
+      },
+      {
+       "word": "persuade sb to do st",
+       "definition": "to make someone agree to do something by giving reasons",
+       "explain": "\"persuade sb to do st\" có nghĩa là: Thuyết phục ai đó thay đổi hành vi."
+      },
+      {
+       "word": "persuasion",
+       "definition": "the act of making someone do or believe something",
+       "explain": "\"persuasion\" có nghĩa là: Sự thuyết phục."
+      },
+      {
+       "word": "persuasive",
+       "definition": "good at making people agree with you",
+       "explain": "\"persuasive\" có nghĩa là: Có tính thuyết phục."
+      },
+      {
+       "word": "manage to + V",
+       "definition": "to succeed in doing something difficult",
+       "explain": "\"manage to + V\" có nghĩa là: xoay xở/thành công làm được (Kể một việc khó nhưng đã hoàn thành)."
+      },
+      {
+       "word": "be interested in + N/V-ing",
+       "definition": "to want to know or learn more about something",
+       "explain": "\"be interested in + N/V-ing\" có nghĩa là: quan tâm đến (Nói về sở thích, lĩnh vực quan tâm)."
+      },
+      {
+       "word": "I don’t have enough + N + to V",
+       "definition": "a way of saying that you lack something needed to do an action",
+       "explain": "\"I don’t have enough + N + to V\" có nghĩa là: Tôi không có đủ… để… (Nói về hạn chế thời gian/tiền/năng lượng)."
+      },
+      {
+       "word": "need time to recover",
+       "definition": "to require a period to become well or strong again",
+       "explain": "\"need time to recover\" có nghĩa là: cần thời gian hồi phục (Chủ đề sức khỏe, thể thao)."
+      },
+      {
+       "word": "likely",
+       "definition": "probable; expected to happen or be true",
+       "explain": "\"likely\" có nghĩa là: có khả năng."
+      },
+      {
+       "word": "be likely to do sth",
+       "definition": "expected to do something in the future",
+       "explain": "\"be likely to do sth\" có nghĩa là: có khả năng làm gì."
+      },
+      {
+       "word": "constant",
+       "definition": "happening again and again, often in an annoying way",
+       "explain": "\"constant\" có nghĩa là: lặp đi lặp lại thường xuyên, có thể có khoảng nghỉ nhỏ giữa các lần. Thường mang cảm giác hơi phiền hoặc áp lực."
+      },
+      {
+       "word": "constant updates",
+       "definition": "new pieces of information that keep arriving",
+       "explain": "\"constant updates\" có nghĩa là: những lần cập nhật liên tục, hết lần này đến lần khác."
+      },
+      {
+       "word": "constant changes",
+       "definition": "changes that keep happening one after another",
+       "explain": "\"constant changes\" có nghĩa là: những thay đổi liên tục, hết lần này đến lần khác."
+      },
+      {
+       "word": "constantly",
+       "definition": "again and again, often annoyingly",
+       "explain": "\"constantly\" có nghĩa là: một cách liên tục, lặp đi lặp lại không ngừng (thường hơi phiền)."
+      },
+      {
+       "word": "continuous",
+       "definition": "going on without any break",
+       "explain": "\"continuous\" có nghĩa là: kéo dài không gián đoạn, không có khoảng nghỉ."
+      },
+      {
+       "word": "continuously",
+       "definition": "in a way that never stops",
+       "explain": "\"continuously\" có nghĩa là: một cách liên tục, kéo dài không gián đoạn, không có khoảng nghỉ."
+      },
+      {
+       "word": "frequent",
+       "definition": "happening often, with clear gaps in between",
+       "explain": "\"frequent\" có nghĩa là: xảy ra nhiều lần, khá thường xuyên, nhưng vẫn có khoảng cách rõ ràng giữa các lần."
+      },
+      {
+       "word": "frequently",
+       "definition": "often; many times",
+       "explain": "\"frequently\" có nghĩa là: một cách thường xuyên, nhiều lần."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word from the word bank.",
+     "wordBank": [
+      "bat",
+      "panic",
+      "windowsill",
+      "ridiculous",
+      "convincing",
+      "persuasion",
+      "constantly",
+      "frequently"
+     ],
+     "items": [
+      {
+       "q": "The cricketer swung the ____ and hit the ball over the fence.",
+       "answer": "bat",
+       "explain": "Gậy đánh bóng là \"bat\"."
+      },
+      {
+       "q": "Don't ____ - stay calm and call the emergency number.",
+       "answer": "panic",
+       "explain": "\"Panic\" là hoảng hốt, cần giữ bình tĩnh."
+      },
+      {
+       "q": "She left a pot of basil on the ____ so it could get sunlight.",
+       "answer": "windowsill",
+       "explain": "Chậu cây đặt ở bệ cửa sổ là \"windowsill\"."
+      },
+      {
+       "q": "It would look ____ to wear a winter coat on a hot beach.",
+       "answer": "ridiculous",
+       "explain": "Mặc áo ấm ở bãi biển nóng trông \"ridiculous\" (lố bịch)."
+      },
+      {
+       "q": "His excuse was not very ____, so nobody believed him.",
+       "answer": "convincing",
+       "explain": "Lý do không thuyết phục: \"convincing\" dùng cho sự việc."
+      },
+      {
+       "q": "Good advertising relies on the power of ____.",
+       "answer": "persuasion",
+       "explain": "Danh từ chỉ sự thuyết phục là \"persuasion\"."
+      },
+      {
+       "q": "My phone is ____ buzzing with messages from the group chat.",
+       "answer": "constantly",
+       "explain": "Trạng từ \"constantly\": liên tục, lặp đi lặp lại."
+      },
+      {
+       "q": "He travels ____ for work, almost every week.",
+       "answer": "frequently",
+       "explain": "\"Frequently\" nghĩa là thường xuyên, nhiều lần."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer.",
+     "items": [
+      {
+       "q": "What does Mai pick up when they hear the crash?",
+       "options": [
+        "A broom",
+        "A bat",
+        "A pan",
+        "A phone"
+       ],
+       "answer": 1,
+       "explain": "Bài viết: \"Mai grabs a bat from the corner\"."
+      },
+      {
+       "q": "What do the girls find on the windowsill?",
+       "options": [
+        "A thief",
+        "A bat flying",
+        "The neighbour's cat in a tutu",
+        "The landlord"
+       ],
+       "answer": 2,
+       "explain": "Trên bệ cửa sổ là con mèo của hàng xóm mặc váy tutu hồng."
+      },
+      {
+       "q": "What is the landlord's final reaction?",
+       "options": [
+        "He ends the contract",
+        "He is convinced and lets them stay",
+        "He calls the police",
+        "He raises the rent"
+       ],
+       "answer": 1,
+       "explain": "Bài viết: ông ấy bị thuyết phục và họ vẫn được ở lại."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "The flatmates are allowed to keep pets.",
+       "answer": "False",
+       "explain": "Có quy định \"no-pets rule\" nên không được nuôi thú cưng."
+      },
+      {
+       "q": "The cat on the windowsill is wearing a pink tutu.",
+       "answer": "True",
+       "explain": "Bài viết nêu rõ mèo mặc \"a pink tutu\"."
+      },
+      {
+       "q": "The landlord owns a cat of his own.",
+       "answer": "Not Given",
+       "explain": "Bài viết không nói chủ nhà có mèo."
+      },
+      {
+       "q": "The flatmates' lease will end in March.",
+       "answer": "True",
+       "explain": "Hợp đồng \"will run out in March\" – hết hạn vào tháng Ba."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Back to the Village",
+   "text": "Last Sunday I drove back to my village for a school reunion. The village lies **on the banks of the river**, beside some **woods**, and it is **two hours away** from the city. **On my way to** the reunion I **took the wrong turning**, so I stopped and **asked a farmer the way**. He was sitting on a **tractor**, and he **directed me to** a narrow lane. I **followed signs to** the village, and there was **a bend in the road** where the lane **bends to the left**. As I **approached** it, a dog ran out. I **swerved** to avoid it and nearly **crashed into** **a parked car** **on the opposite side of the road**. Luckily nobody was **injured**, and there was only slight **damage to** my bumper.\n\nAt the reunion we laughed about our old **primary school**. My parents could not afford a **private school**, so they **sent me to school** in the village. Every **pupil** learned the **alphabet** by singing it, and our teacher always said, \"**Do your best**, and **try your best** even when the **material** is hard.\" Those who wanted to **stay at school** after sixteen dreamed of **further education**. We would **do some revision** every evening and **do exam preparation** in small groups. The **exam preparation** was long, but **with a bit of luck** we would **get a place** at university.\n\nMy classmates chose very different paths. Hung wanted to **go into business**. Lan studied **engineering** and is now **an engineer**, Minh loved **architecture** and became **an architect**, and Thu chose **psychology** and works as **a psychologist**. Quang became **a GP** in the next town.\n\nToday people are **divided on** how schools should change. Some want to **reform** the system so that pupils do not just **memorize facts**; they should **apply their knowledge to** real problems. Others fear that standards will fall. Some teachers say lessons are too theoretical. **This is especially the case for** pupils in small villages, who rarely see a real workplace.",
+   "summary_vi": "Chuyến lái xe về làng dự họp lớp suýt gây tai nạn, gợi lại ký ức đi học và những nghề nghiệp của bạn bè, cùng cuộc tranh luận về cải cách giáo dục.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase to its English definition.",
+     "items": [
+      {
+       "word": "woods",
+       "definition": "a small area covered with trees",
+       "explain": "\"woods\" có nghĩa là: khu rừng nhỏ, khu cây cối."
+      },
+      {
+       "word": "on the banks of the river",
+       "definition": "at the land beside a river",
+       "explain": "\"on the banks of the river\" có nghĩa là: bên bờ sông."
+      },
+      {
+       "word": "be khoảng cách + away",
+       "definition": "at a certain distance from a place",
+       "explain": "\"be khoảng cách + away\" có nghĩa là: cách đó bao xa."
+      },
+      {
+       "word": "tractor",
+       "definition": "a strong farm vehicle used to pull heavy machines",
+       "explain": "\"tractor\" có nghĩa là: máy kéo."
+      },
+      {
+       "word": "a bend (in the road)",
+       "definition": "a curve in the road where it changes direction",
+       "explain": "\"a bend (in the road)\" có nghĩa là: khúc cua."
+      },
+      {
+       "word": "bend (to the left/right)",
+       "definition": "(of a road) to curve in one direction",
+       "explain": "\"bend (to the left/right)\" có nghĩa là: (đường) cua, uốn cong."
+      },
+      {
+       "word": "on my way to somewhere",
+       "definition": "while travelling towards a place",
+       "explain": "\"on my way to somewhere\" có nghĩa là: trên đường tới (nơi nào)."
+      },
+      {
+       "word": "take the wrong turning",
+       "definition": "to go along a road that is not the one you meant to take",
+       "explain": "\"take the wrong turning\" có nghĩa là: rẽ nhầm đường."
+      },
+      {
+       "word": "ask somebody the way (to somewhere)",
+       "definition": "to request directions from someone",
+       "explain": "\"ask somebody the way (to somewhere)\" có nghĩa là: hỏi đường ai đó."
+      },
+      {
+       "word": "direct somebody to somewhere",
+       "definition": "to tell someone how to get to a place",
+       "explain": "\"direct somebody to somewhere\" có nghĩa là: chỉ đường cho ai tới đâu."
+      },
+      {
+       "word": "follow signs to somewhere",
+       "definition": "to use road signs to find a place",
+       "explain": "\"follow signs to somewhere\" có nghĩa là: đi theo biển chỉ dẫn tới (nơi nào)."
+      },
+      {
+       "word": "approach (something/somebody)",
+       "definition": "to come closer to something or someone",
+       "explain": "\"approach (something/somebody)\" có nghĩa là: tiến lại gần."
+      },
+      {
+       "word": "swerve (to avoid something)",
+       "definition": "to turn suddenly and sharply to avoid hitting something",
+       "explain": "\"swerve (to avoid something)\" có nghĩa là: đánh lái đột ngột (mất kiểm soát)."
+      },
+      {
+       "word": "crash into something",
+       "definition": "to hit something hard while moving",
+       "explain": "\"crash into something\" có nghĩa là: đâm vào cái gì."
+      },
+      {
+       "word": "a parked car",
+       "definition": "a car that is standing still and left by the road",
+       "explain": "\"a parked car\" có nghĩa là: xe đang đỗ."
+      },
+      {
+       "word": "on the opposite side of the road",
+       "definition": "across the road from where you are",
+       "explain": "\"on the opposite side of the road\" có nghĩa là: ở phía bên kia đường."
+      },
+      {
+       "word": "injure somebody",
+       "definition": "to hurt a person physically",
+       "explain": "\"injure somebody\" có nghĩa là: làm ai bị thương."
+      },
+      {
+       "word": "damage to something",
+       "definition": "harm that makes something worse or broken",
+       "explain": "\"damage to something\" có nghĩa là: thiệt hại đối với cái gì."
+      },
+      {
+       "word": "private school",
+       "definition": "a school that parents pay for",
+       "explain": "\"private school\" có nghĩa là: trường tư."
+      },
+      {
+       "word": "send somebody to school",
+       "definition": "to arrange for a child to go to a school",
+       "explain": "\"send somebody to school\" có nghĩa là: cho ai đi học (ở trường nào)."
+      },
+      {
+       "word": "primary school",
+       "definition": "a school for children aged about five to eleven",
+       "explain": "\"primary school\" có nghĩa là: trường tiểu học."
+      },
+      {
+       "word": "pupil",
+       "definition": "a child who attends school",
+       "explain": "\"pupil\" có nghĩa là: học sinh (Anh-Anh)."
+      },
+      {
+       "word": "stay at school",
+       "definition": "to continue studying instead of leaving",
+       "explain": "\"stay at school\" có nghĩa là: ở lại trường học tiếp."
+      },
+      {
+       "word": "further education",
+       "definition": "study at a college after leaving school",
+       "explain": "\"further education\" có nghĩa là: giáo dục tiếp tục (học nghề, cao đẳng sau phổ thông)."
+      },
+      {
+       "word": "alphabet",
+       "definition": "the set of letters used to write a language",
+       "explain": "\"alphabet\" có nghĩa là: bảng chữ cái."
+      },
+      {
+       "word": "do your best",
+       "definition": "to try as hard as you can",
+       "explain": "\"do your best\" có nghĩa là: cố gắng hết sức."
+      },
+      {
+       "word": "try your best",
+       "definition": "to make the greatest effort possible",
+       "explain": "\"try your best\" có nghĩa là: cố gắng hết sức (đồng nghĩa với do your best)."
+      },
+      {
+       "word": "do some revision",
+       "definition": "to study again what you learned before an exam",
+       "explain": "\"do some revision\" có nghĩa là: ôn tập (một chút)."
+      },
+      {
+       "word": "do exam preparation",
+       "definition": "to get ready for a test",
+       "explain": "\"do exam preparation\" có nghĩa là: luyện thi, chuẩn bị cho kỳ thi."
+      },
+      {
+       "word": "with a bit of luck",
+       "definition": "if things go well, as we hope",
+       "explain": "\"with a bit of luck\" có nghĩa là: nếu may mắn một chút."
+      },
+      {
+       "word": "exam preparation",
+       "definition": "the work done in order to get ready for a test",
+       "explain": "\"exam preparation\" có nghĩa là: việc chuẩn bị / luyện thi."
+      },
+      {
+       "word": "go into business",
+       "definition": "to start working in trade or commerce",
+       "explain": "\"go into business\" có nghĩa là: bước vào kinh doanh."
+      },
+      {
+       "word": "engineering",
+       "definition": "the study of designing and building machines or structures",
+       "explain": "\"engineering\" có nghĩa là: ngành kỹ thuật."
+      },
+      {
+       "word": "an engineer",
+       "definition": "a person trained to design or build machines or structures",
+       "explain": "\"an engineer\" có nghĩa là: kỹ sư."
+      },
+      {
+       "word": "architecture",
+       "definition": "the study and art of designing buildings",
+       "explain": "\"architecture\" có nghĩa là: ngành kiến trúc."
+      },
+      {
+       "word": "an architect",
+       "definition": "a person who designs buildings",
+       "explain": "\"an architect\" có nghĩa là: kiến trúc sư."
+      },
+      {
+       "word": "psychology",
+       "definition": "the scientific study of the mind and behaviour",
+       "explain": "\"psychology\" có nghĩa là: tâm lý học."
+      },
+      {
+       "word": "a psychologist",
+       "definition": "an expert in how the mind and behaviour work",
+       "explain": "\"a psychologist\" có nghĩa là: nhà tâm lý học."
+      },
+      {
+       "word": "material",
+       "definition": "information or content that students study",
+       "explain": "\"material\" có nghĩa là: Tài liệu học tập; nội dung hoặc kiến thức cần học."
+      },
+      {
+       "word": "get a place (at somewhere)",
+       "definition": "to be accepted as a student at a school or university",
+       "explain": "\"get a place (at somewhere)\" có nghĩa là: đỗ / có suất học (ở trường nào)."
+      },
+      {
+       "word": "GP (general practitioner)",
+       "definition": "a doctor who treats common illnesses in the community",
+       "explain": "\"GP (general practitioner)\" có nghĩa là: bác sĩ đa khoa/bác sĩ gia đình (không làm ở bệnh viện)."
+      },
+      {
+       "word": "be divided on something",
+       "definition": "to have different opinions about something",
+       "explain": "\"be divided on something\" có nghĩa là: bị chia rẽ ý kiến về."
+      },
+      {
+       "word": "reform something",
+       "definition": "to change a system in order to improve it",
+       "explain": "\"reform something\" có nghĩa là: cải cách, cải tổ cái gì đó."
+      },
+      {
+       "word": "memorize facts",
+       "definition": "to learn information by heart",
+       "explain": "\"memorize facts\" có nghĩa là: học thuộc lòng các dữ kiện."
+      },
+      {
+       "word": "apply something to something",
+       "definition": "to use an idea or skill in a particular situation",
+       "explain": "\"apply something to something\" có nghĩa là: áp dụng vào."
+      },
+      {
+       "word": "This is especially the case for somebody / something.",
+       "definition": "a pattern meaning that a point is even truer for a certain group",
+       "explain": "\"This is especially the case for somebody / something.\" có nghĩa là: Điều này đặc biệt đúng với ai / trường hợp nào."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word from the word bank.",
+     "wordBank": [
+      "tractor",
+      "alphabet",
+      "pupil",
+      "injure",
+      "engineering",
+      "architect",
+      "psychologist",
+      "woods"
+     ],
+     "items": [
+      {
+       "q": "The farmer drove his ____ across the muddy field.",
+       "answer": "tractor",
+       "explain": "Máy kéo của nông dân là \"tractor\"."
+      },
+      {
+       "q": "Children in the first year learn the ____ before they start reading.",
+       "answer": "alphabet",
+       "explain": "Bảng chữ cái là \"alphabet\"."
+      },
+      {
+       "q": "Every ____ in the class must wear a uniform.",
+       "answer": "pupil",
+       "explain": "Học sinh (Anh-Anh) là \"pupil\"."
+      },
+      {
+       "q": "Be careful with that knife or you may ____ yourself.",
+       "answer": "injure",
+       "explain": "Làm bị thương là \"injure\"."
+      },
+      {
+       "q": "He wants to study ____ because he loves designing bridges.",
+       "answer": "engineering",
+       "explain": "Thiết kế cầu thuộc ngành \"engineering\"."
+      },
+      {
+       "q": "The ____ drew a plan for the new library.",
+       "answer": "architect",
+       "explain": "Người vẽ thiết kế tòa nhà là \"architect\"."
+      },
+      {
+       "q": "A ____ listens to people and helps them with emotional problems.",
+       "answer": "psychologist",
+       "explain": "Nhà tâm lý học là \"psychologist\"."
+      },
+      {
+       "q": "We walked through the ____ and picked mushrooms.",
+       "answer": "woods",
+       "explain": "Khu rừng nhỏ có nấm là \"woods\"."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer.",
+     "items": [
+      {
+       "q": "Why did the writer stop to ask a farmer for help?",
+       "options": [
+        "The car broke down",
+        "The writer took the wrong turning",
+        "The tractor blocked the road",
+        "The writer was hungry"
+       ],
+       "answer": 1,
+       "explain": "Tác giả \"took the wrong turning\" nên dừng lại hỏi đường."
+      },
+      {
+       "q": "What nearly happened near the bend in the road?",
+       "options": [
+        "The writer hit the farmer",
+        "The writer crashed into a parked car",
+        "The writer drove into the river",
+        "The writer lost the keys"
+       ],
+       "answer": 1,
+       "explain": "Tác giả đánh lái và suýt \"crashed into a parked car\"."
+      },
+      {
+       "q": "What does the writer say about pupils in small villages?",
+       "options": [
+        "They are the best at exams",
+        "They rarely see a real workplace",
+        "They all go into business",
+        "They never take exams"
+       ],
+       "answer": 1,
+       "explain": "Câu cuối: học sinh vùng quê hiếm khi thấy nơi làm việc thực tế."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "The writer's parents sent the writer to a private school.",
+       "answer": "False",
+       "explain": "Bố mẹ không đủ tiền cho \"private school\"."
+      },
+      {
+       "q": "Nobody was hurt in the near accident.",
+       "answer": "True",
+       "explain": "\"Nobody was injured\" – không ai bị thương."
+      },
+      {
+       "q": "All the writer's classmates became engineers.",
+       "answer": "False",
+       "explain": "Các bạn chọn nhiều nghề khác nhau: kinh doanh, kiến trúc sư, tâm lý, bác sĩ..."
+      },
+      {
+       "q": "The writer now lives in the village.",
+       "answer": "Not Given",
+       "explain": "Bài không cho biết tác giả hiện sống ở đâu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "From Employee to Boss",
+   "text": "Linh used to **dream of** having her own company. At first life was hard: her first **job application** was rejected, so she kept writing more. She decided to **apply for** a place at a bank and to **apply to** a small firm in her town. She prepared **a portfolio**, which was **a collection of work** from her university projects. **Eventually** the firm **hired her as** an assistant. She had to **work for** a strict boss, and **a starting salary** of only 300 dollars was not much, but she needed **practical experience** more than money. She also chose to **go on a training course** to improve her **professional skills**.\n\nHer effort paid off. After two years the manager decided to **promote** Linh to team leader. She was glad to **get a promotion**, and **a pay rise** followed. She agreed to **take on more responsibilities**, although she had to **take time off** when her mother was ill. Then the economy turned bad, and the company had to **lay off** twenty workers. The manager also decided to **sack** one careless clerk, and Linh's friend Tuan **was given the sack** soon after. He became **unemployed** and **was out of work** for six months. Linh, who wanted to **gain international experience**, decided to **resign** from the bank and wrote **a letter of resignation**.\n\nShe opened **an accounting consultancy** and **gradually employed** four accountants. She was **willing to face difficulties**, because success did not **happen overnight**. Linh says that, **at the age of** 28, she finally found work that feels **meaningful**. People with clear goals are **more likely to** succeed, she believes.\n\nHer office rules are simple. Every Monday the team **mark a deadline on the calendar**, and Linh tells them, \"I always **write the date in my diary**.\" Staff **keep files in a filing cabinet**, **keep a file on a client** for every customer, **make a photocopy of a document** before sending it, **type on a keyboard** quietly and **check figures with a calculator**. They **put up a notice on the noticeboard** for visitors and **throw old drafts in the rubbish**. Each rule comes from the company's **internal regulations**.",
+   "summary_vi": "Hành trình của Linh từ xin việc, thăng chức, chứng kiến sa thải, đến mở công ty tư vấn kế toán riêng và xây dựng nội quy văn phòng.",
+   "exercises": [
+    {
+     "type": "match",
+     "instruction": "Match each word or phrase to its English definition.",
+     "items": [
+      {
+       "word": "work for something / somebody",
+       "definition": "to be employed by a company or a person",
+       "explain": "\"work for something / somebody\" có nghĩa là: làm việc cho (công ty / người nào)."
+      },
+      {
+       "word": "get a promotion",
+       "definition": "to be moved to a higher, better job",
+       "explain": "\"get a promotion\" có nghĩa là: được thăng chức."
+      },
+      {
+       "word": "a portfolio",
+       "definition": "a folder of examples of your work to show employers",
+       "explain": "\"a portfolio\" có nghĩa là: tập hồ sơ các bài đã làm (trong bài); danh mục đầu tư."
+      },
+      {
+       "word": "a collection of work",
+       "definition": "a group of finished pieces of work put together",
+       "explain": "\"a collection of work\" có nghĩa là: tập hợp các bài làm, sản phẩm đã hoàn thành."
+      },
+      {
+       "word": "take time off",
+       "definition": "to have a break from work or study",
+       "explain": "\"take time off\" có nghĩa là: Nghỉ làm/nghỉ học."
+      },
+      {
+       "word": "a job application",
+       "definition": "a form or letter asking for a job",
+       "explain": "\"a job application\" có nghĩa là: đơn xin việc, hồ sơ ứng tuyển."
+      },
+      {
+       "word": "apply for something",
+       "definition": "to officially ask for a job, visa or place",
+       "explain": "\"apply for something\" có nghĩa là: nộp đơn xin (việc, học bổng, visa)."
+      },
+      {
+       "word": "apply to somebody / something",
+       "definition": "to send a request to a company, school or organization",
+       "explain": "\"apply to somebody / something\" có nghĩa là: nộp đơn vào (công ty, trường, tổ chức)."
+      },
+      {
+       "word": "hire somebody as something",
+       "definition": "to employ someone in a particular position",
+       "explain": "\"hire somebody as something\" có nghĩa là: thuê, tuyển ai vào vị trí gì."
+      },
+      {
+       "word": "a starting salary",
+       "definition": "the pay you receive when you begin a job",
+       "explain": "\"a starting salary\" có nghĩa là: mức lương khởi điểm."
+      },
+      {
+       "word": "go on a training course",
+       "definition": "to attend lessons to learn job skills",
+       "explain": "\"go on a training course\" có nghĩa là: tham gia một khóa đào tạo."
+      },
+      {
+       "word": "professional skills",
+       "definition": "abilities needed to do a job well",
+       "explain": "\"professional skills\" có nghĩa là: kỹ năng chuyên môn, kỹ năng nghề nghiệp."
+      },
+      {
+       "word": "practical experience",
+       "definition": "knowledge gained by doing the real work",
+       "explain": "\"practical experience\" có nghĩa là: kinh nghiệm thực tế."
+      },
+      {
+       "word": "promote somebody (to something)",
+       "definition": "to give someone a higher position at work",
+       "explain": "\"promote somebody (to something)\" có nghĩa là: thăng chức cho ai (lên vị trí gì)."
+      },
+      {
+       "word": "a pay rise",
+       "definition": "an increase in the money you earn",
+       "explain": "\"a pay rise\" có nghĩa là: sự tăng lương."
+      },
+      {
+       "word": "take on more responsibilities",
+       "definition": "to accept extra duties at work",
+       "explain": "\"take on more responsibilities\" có nghĩa là: nhận thêm trách nhiệm."
+      },
+      {
+       "word": "sack somebody",
+       "definition": "to dismiss someone from their job (informal)",
+       "explain": "\"sack somebody\" có nghĩa là: sa thải ai (thân mật)."
+      },
+      {
+       "word": "lay somebody off",
+       "definition": "to end a worker's job because there is not enough work",
+       "explain": "\"lay somebody off\" có nghĩa là: cho ai nghỉ việc (do cắt giảm nhân sự)."
+      },
+      {
+       "word": "be given the sack",
+       "definition": "to be dismissed from your job",
+       "explain": "\"be given the sack\" có nghĩa là: bị sa thải."
+      },
+      {
+       "word": "unemployed",
+       "definition": "without a job but able to work",
+       "explain": "\"unemployed\" có nghĩa là: thất nghiệp."
+      },
+      {
+       "word": "be out of work",
+       "definition": "to have no job",
+       "explain": "\"be out of work\" có nghĩa là: không có việc làm."
+      },
+      {
+       "word": "gain international experience",
+       "definition": "to learn from working in other countries",
+       "explain": "\"gain international experience\" có nghĩa là: tích lũy kinh nghiệm quốc tế."
+      },
+      {
+       "word": "resign (from something)",
+       "definition": "to officially leave your job",
+       "explain": "\"resign (from something)\" có nghĩa là: từ chức, xin nghỉ việc."
+      },
+      {
+       "word": "a letter of resignation",
+       "definition": "a formal letter saying that you are quitting a job",
+       "explain": "\"a letter of resignation\" có nghĩa là: đơn xin thôi việc."
+      },
+      {
+       "word": "dream of doing something",
+       "definition": "to hope strongly to do something one day",
+       "explain": "\"dream of doing something\" có nghĩa là: mơ ước được làm gì."
+      },
+      {
+       "word": "an accounting consultancy",
+       "definition": "a company that gives advice on money records and taxes",
+       "explain": "\"an accounting consultancy\" có nghĩa là: công ty tư vấn kế toán."
+      },
+      {
+       "word": "gradually employ somebody",
+       "definition": "to give jobs to people slowly, step by step",
+       "explain": "\"gradually employ somebody\" có nghĩa là: từng bước tuyển dụng ai."
+      },
+      {
+       "word": "be willing to face difficulties",
+       "definition": "ready to deal with problems without giving up",
+       "explain": "\"be willing to face difficulties\" có nghĩa là: sẵn sàng đối mặt với khó khăn."
+      },
+      {
+       "word": "happen overnight",
+       "definition": "to occur very quickly, in a single night",
+       "explain": "\"happen overnight\" có nghĩa là: xảy ra chỉ sau một đêm, xảy ra nhanh chóng."
+      },
+      {
+       "word": "at the age of + number",
+       "definition": "when someone is a certain number of years old",
+       "explain": "\"at the age of + number\" có nghĩa là: ở tuổi...."
+      },
+      {
+       "word": "eventually",
+       "definition": "at last, after a long time",
+       "explain": "\"eventually\" có nghĩa là: cuối cùng, rốt cuộc (sau một thời gian dài)."
+      },
+      {
+       "word": "meaningful",
+       "definition": "having a serious purpose and value",
+       "explain": "\"meaningful\" có nghĩa là: có ý nghĩa."
+      },
+      {
+       "word": "be more likely to do something",
+       "definition": "having a greater chance of doing something",
+       "explain": "\"be more likely to do something\" có nghĩa là: có nhiều khả năng làm gì hơn."
+      },
+      {
+       "word": "mark a deadline on the calendar",
+       "definition": "to show the last date for a task on a wall planner",
+       "explain": "\"mark a deadline on the calendar\" có nghĩa là: đánh dấu hạn chót lên lịch."
+      },
+      {
+       "word": "write something in my diary",
+       "definition": "to note an appointment in a personal planner",
+       "explain": "\"write something in my diary\" có nghĩa là: ghi vào / xem lại trong sổ lịch hẹn."
+      },
+      {
+       "word": "keep files in a filing cabinet",
+       "definition": "to store papers in a metal furniture with drawers",
+       "explain": "\"keep files in a filing cabinet\" có nghĩa là: cất hồ sơ trong tủ hồ sơ."
+      },
+      {
+       "word": "keep a file on a client",
+       "definition": "to hold records about a customer",
+       "explain": "\"keep a file on a client\" có nghĩa là: lưu hồ sơ về một khách hàng."
+      },
+      {
+       "word": "make a photocopy of a document",
+       "definition": "to copy a paper using a machine",
+       "explain": "\"make a photocopy of a document\" có nghĩa là: photocopy một tài liệu."
+      },
+      {
+       "word": "type on a keyboard",
+       "definition": "to press keys to write on a computer",
+       "explain": "\"type on a keyboard\" có nghĩa là: gõ trên bàn phím."
+      },
+      {
+       "word": "check figures with a calculator",
+       "definition": "to test numbers using a small counting device",
+       "explain": "\"check figures with a calculator\" có nghĩa là: kiểm tra số liệu bằng máy tính."
+      },
+      {
+       "word": "put up a notice on the noticeboard",
+       "definition": "to fix an announcement on a board for everyone to read",
+       "explain": "\"put up a notice on the noticeboard\" có nghĩa là: dán thông báo lên bảng thông báo."
+      },
+      {
+       "word": "throw something in the rubbish",
+       "definition": "to put unwanted things in the bin",
+       "explain": "\"throw something in the rubbish\" có nghĩa là: vứt cái gì vào thùng rác."
+      },
+      {
+       "word": "internal regulations",
+       "definition": "the rules made inside a company or organization",
+       "explain": "\"internal regulations\" có nghĩa là: quy chế nội bộ, quy định nội bộ của công ty hoặc tổ chức."
+      }
+     ]
+    },
+    {
+     "type": "gapfill",
+     "instruction": "Complete each sentence with a word from the word bank.",
+     "wordBank": [
+      "portfolio",
+      "unemployed",
+      "resign",
+      "eventually",
+      "meaningful",
+      "calculator",
+      "noticeboard",
+      "diary"
+     ],
+     "items": [
+      {
+       "q": "The young designer showed her ____ of drawings to the interviewer.",
+       "answer": "portfolio",
+       "explain": "Tập hồ sơ các bài đã làm là \"portfolio\"."
+      },
+      {
+       "q": "After the factory closed, many workers were ____ for months.",
+       "answer": "unemployed",
+       "explain": "Thất nghiệp là \"unemployed\"."
+      },
+      {
+       "q": "If you disagree with the new policy, you can ____ from your post.",
+       "answer": "resign",
+       "explain": "Xin thôi việc là \"resign\"."
+      },
+      {
+       "q": "We tried three routes, and ____ we found the hotel.",
+       "answer": "eventually",
+       "explain": "\"Eventually\" nghĩa là cuối cùng, sau một thời gian dài."
+      },
+      {
+       "q": "Teaching gives her a ____ career because she helps children grow.",
+       "answer": "meaningful",
+       "explain": "Công việc có ý nghĩa là \"meaningful\"."
+      },
+      {
+       "q": "Use a ____ to add up the receipts quickly.",
+       "answer": "calculator",
+       "explain": "Máy tính bỏ túi để cộng số là \"calculator\"."
+      },
+      {
+       "q": "Please pin the party invitation on the ____ in the hall.",
+       "answer": "noticeboard",
+       "explain": "Bảng thông báo là \"noticeboard\"."
+      },
+      {
+       "q": "I wrote the dentist's appointment in my ____ so I wouldn't forget.",
+       "answer": "diary",
+       "explain": "Sổ lịch hẹn là \"diary\"."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the best answer.",
+     "items": [
+      {
+       "q": "What did Linh need more than money in her first job?",
+       "options": [
+        "A bigger office",
+        "Practical experience",
+        "A longer holiday",
+        "A new boss"
+       ],
+       "answer": 1,
+       "explain": "Bài viết: cô cần \"practical experience\" hơn tiền."
+      },
+      {
+       "q": "Why did the company lay off workers?",
+       "options": [
+        "Linh resigned",
+        "The economy turned bad",
+        "The office moved",
+        "The manager retired"
+       ],
+       "answer": 1,
+       "explain": "Công ty cho nghỉ việc vì \"the economy turned bad\"."
+      },
+      {
+       "q": "What did Linh do after leaving the bank?",
+       "options": [
+        "She became a teacher",
+        "She opened an accounting consultancy",
+        "She moved abroad",
+        "She became unemployed"
+       ],
+       "answer": 1,
+       "explain": "Cô mở \"an accounting consultancy\" sau khi nghỉ việc."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Write True, False or Not Given.",
+     "items": [
+      {
+       "q": "Linh's first job application was successful.",
+       "answer": "False",
+       "explain": "Đơn đầu tiên \"was rejected\" – bị từ chối."
+      },
+      {
+       "q": "Linh received a pay rise after her promotion.",
+       "answer": "True",
+       "explain": "Bài viết: \"a pay rise followed\"."
+      },
+      {
+       "q": "Tuan was out of work for six months.",
+       "answer": "True",
+       "explain": "Bài viết nêu rõ Tuan thất nghiệp sáu tháng."
+      },
+      {
+       "q": "Linh's company has offices in three countries.",
+       "answer": "Not Given",
+       "explain": "Bài không nhắc chi nhánh quốc tế của công ty."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
