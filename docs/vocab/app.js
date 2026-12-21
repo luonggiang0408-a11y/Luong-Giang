@@ -72,7 +72,7 @@ const App = {
     if (!this.views[tab]) tab = 'review';
     this.tab = tab;
     location.hash = tab;
-    const titles = { review: 'Ôn tập hôm nay', words: 'Kho từ vựng', reading: 'Bài đọc B1+/B2', settings: 'Cài đặt & đồng bộ' };
+    const titles = { review: 'Ôn tập hôm nay', words: 'Kho từ vựng', reading: 'Bài đọc B1+/B2', cloze: 'Bài tập điền từ', settings: 'Cài đặt & đồng bộ' };
     UI.$('#pageTitle').textContent = titles[tab] || '';
     UI.$$('#tabs button').forEach((b) => b.classList.toggle('active', b.dataset.tab === tab));
     this.render();
