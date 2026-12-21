@@ -680,3 +680,10 @@ select.lvsel.l0 { background: #ffe4e0; color: #c0392b; border-color: #ff8f84; } 
   .note { background: #fff6cf; border: 2px solid #ffcf40; color: #4d3900; font-weight: 600; }
   .kpi, .kpi *, .panel .ph b { -webkit-font-smoothing: antialiased; }
 }
+
+/* ===== đồng bộ phông chữ: mọi thành phần dùng cùng một phông (Nunito) ===== */
+button, input, select, textarea, optgroup, option, .ipa, .cz-h, .mono, .tbl, .toast, .wtip { font-family: Nunito, Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.mono { font-family: Nunito, Inter, system-ui, sans-serif; }
+button, input, select, textarea { font-size: inherit; letter-spacing: normal; }
+body, button, input, select, textarea { font-synthesis: none; }
+.cz-h { letter-spacing: 3px; font-weight: 800; }
