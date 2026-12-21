@@ -532,3 +532,55 @@ select.lvsel.l4 { background: #e9defe; color: #5a2fd0; border-color: #a98bff; }
 .week .wd.on .dot { background: linear-gradient(135deg, #ff8fb0, #8a5cf6); }
 @media (prefers-color-scheme: dark) { .hc.l1 { background: #5a2745; } .hc.l2 { background: #8f3a6c; } .hc.l3 { background: #d65a9f; } .hc.l4 { background: #ff9fcf; } }
 .schart .sl { stroke: #8a5cf6; } .schart circle { stroke: #8a5cf6; } .schart .sa { fill: rgba(194,92,255,.14); }
+
+/* ===================== v6: xanh biển – bạc hà (thay cho tông tím hồng) ===================== */
+:root {
+  --brand: #2f7df6; --brand-ink: #fff; --brand2: #14c8b0; --accent: #14c8b0;
+  --bg: #f0f8ff; --card: #fff; --line: #dcecf7; --muted: #5d7a93; --ink: #15304a;
+  --shadow: 0 2px 4px rgba(47,125,246,.05), 0 10px 28px rgba(20,160,200,.12);
+  --l0: #ff6b5e; --l0bg: #ffe4e0; --l1: #ff8a2b; --l1bg: #ffead2; --l2: #d49a00; --l2bg: #fff3c2; --l3: #12a97a; --l3bg: #d6f6ea; --l4: #2f7df6; --l4bg: #dcebff;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0e1b2a; --card: #152a3f; --line: #23405c; --ink: #eaf4ff; --muted: #9fb8cf; --brand: #6aa8ff; --brand-ink: #08203f; --accent: #3fe0c8;
+    --l0: #ff9a90; --l0bg: #4a2724; --l1: #ffb067; --l1bg: #4a3220; --l2: #ffd75e; --l2bg: #473d17; --l3: #5eeabd; --l3bg: #17403a; --l4: #8fc0ff; --l4bg: #1d3a63; }
+}
+.btn.primary { background-image: linear-gradient(135deg, #2f7df6, #14c8b0); box-shadow: 0 6px 16px rgba(20,160,220,.32); }
+.count, .badge { background: linear-gradient(135deg, #ff8f6b, #ff6b5e); color: #fff; }
+
+/* thanh bên: xanh biển → bạc hà */
+.side { background: linear-gradient(185deg, #1f6fe5 0%, #1a9fd8 55%, #14c8b0 100%); color: #eaf8ff; }
+.side-brand .brand-name b { color: #fff3a8; }
+.side nav button { color: #e6f6ff; }
+.side nav button:hover { background: rgba(255,255,255,.18); }
+.side nav button.active { background: rgba(255,255,255,.26); box-shadow: inset 4px 0 0 #fff3a8; }
+.side nav .badge { background: #ff6b5e; }
+.su-id small { color: #d9f4ff; }
+.av { background: linear-gradient(135deg, #fff3a8, #7ff0d8); color: #0f5a78; }
+.logo { background: linear-gradient(135deg, #fff3a8, #7ff0d8); color: #0f5a78; }
+.tb-title h1::after { content: " 🌊"; }
+
+/* thẻ số liệu */
+.kic { background: #dcecff; color: #2f7df6; } .kic.b { background: #d8f3ff; color: #0ea5d9; } .kic.g { background: #d6f6ea; color: #12a97a; } .kic.p { background: #fff0c9; color: #e09a00; }
+.kpis .kpi:nth-child(1) { border-bottom: 5px solid #9fd0ff; } .kpis .kpi:nth-child(2) { border-bottom: 5px solid #8fe6ee; }
+.kpis .kpi:nth-child(3) { border-bottom: 5px solid #9be8c8; } .kpis .kpi:nth-child(4) { border-bottom: 5px solid #ffe08a; }
+.lchip.on { background-image: linear-gradient(135deg, #2f7df6, #14c8b0); background-color: #2f7df6; }
+.track i, .tp .track i, .fcbox .track i, .kpi .goalbar i, .cz .track i { background-image: linear-gradient(90deg, #14c8b0, #2f7df6); background-color: #2f7df6; }
+.fc-card { background: linear-gradient(180deg, #ffffff, #f0f9ff); border: 2px solid #d9edfb; }
+.fc-word { color: #1a5fc9; } .fc-spk { background: #def0ff; color: #2f7df6; }
+.cz-h { color: #1a5fc9; }
+
+/* nút chấm mức nhớ: bỏ hồng, dùng san hô – cam – vàng – bạc hà – xanh biển */
+.lv.l0 { background-color: #ff8f84; background-image: linear-gradient(180deg, #ffc9c2, #ff8f84); color: #7a1a12; }
+.lv.l4 { background-color: #78b8ff; background-image: linear-gradient(180deg, #c3e1ff, #78b8ff); color: #123f7a; }
+.lv.sel { box-shadow: 0 0 0 4px #2f7df6, 0 4px 0 rgba(10,60,100,.16); }
+.lv { box-shadow: 0 4px 0 rgba(10,60,100,.16); } .lv2 { box-shadow: 0 3px 0 rgba(10,60,100,.12); } .lv2.sel { outline-color: #2f7df6; }
+.lv2.l0 { background: #ffe4e0; color: #9a2418; } .lv2.l4 { background: #dcebff; color: #1a4f9e; }
+.tag.l0 { background: #ffe4e0; color: #c0392b; } .tag.l4 { background: #dcebff; color: #1f5fd0; }
+select.lvsel.l0 { background: #ffe4e0; color: #c0392b; border-color: #ff8f84; } select.lvsel.l4 { background: #dcebff; color: #1f5fd0; border-color: #78b8ff; }
+.stack i.l0, .track i.l0, .dot.l0 { background: #ff8f84; } .stack i.l4, .track i.l4, .dot.l4 { background: #78b8ff; }
+
+/* lưới 90 ngày màu bạc hà → xanh biển */
+.hc.l1 { background: #c9f4ea; } .hc.l2 { background: #85e3cd; } .hc.l3 { background: #2fb8c9; } .hc.l4 { background: #1f6fe5; }
+@media (prefers-color-scheme: dark) { .hc.l1 { background: #1c4f55; } .hc.l2 { background: #23817a; } .hc.l3 { background: #3cc4c4; } .hc.l4 { background: #7fc0ff; } }
+.week .wd.on .dot { background: linear-gradient(135deg, #14c8b0, #2f7df6); }
+.schart .sl { stroke: #2f7df6; } .schart circle { stroke: #2f7df6; } .schart .sa { fill: rgba(20,200,176,.16); }
