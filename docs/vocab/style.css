@@ -584,3 +584,99 @@ select.lvsel.l0 { background: #ffe4e0; color: #c0392b; border-color: #ff8f84; } 
 @media (prefers-color-scheme: dark) { .hc.l1 { background: #1c4f55; } .hc.l2 { background: #23817a; } .hc.l3 { background: #3cc4c4; } .hc.l4 { background: #7fc0ff; } }
 .week .wd.on .dot { background: linear-gradient(135deg, #14c8b0, #2f7df6); }
 .schart .sl { stroke: #2f7df6; } .schart circle { stroke: #2f7df6; } .schart .sa { fill: rgba(20,200,176,.16); }
+
+/* ===================== v7: rõ nét — viền đậm, màu đặc, chữ đậm (kiểu thẻ dày, đáy tối màu) ===================== */
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f3f7fd; --card: #ffffff; --line: #c9d6ea; --ink: #14213d; --muted: #4a5d7a;
+    --brand: #1668e3; --brand-ink: #fff; --accent: #12b886;
+    --l0: #e8453c; --l0bg: #ffd9d4; --l1: #e87d00; --l1bg: #ffe2b8; --l2: #b88700; --l2bg: #ffefa8; --l3: #0e9f6e; --l3bg: #c3f2df; --l4: #1668e3; --l4bg: #cfe3ff;
+    --shadow: 0 3px 0 #c9d6ea;
+  }
+  body { color: var(--ink); background: var(--bg); }
+  h1, h2, h3, b, strong { color: var(--ink); } .muted { color: var(--muted); }
+  .panel, .kpi, .mini, .czbox, .modal-box { border: 2px solid #c9d6ea; border-bottom-width: 5px; box-shadow: none; border-radius: 18px; }
+  .panel { padding: 18px 20px; }
+
+  /* thanh trên + thanh bên trắng, rõ chữ */
+  .topbar { background: #fff; border-bottom: 2px solid #c9d6ea; }
+  .tb-title h1 { font-weight: 800; color: var(--ink); } .tb-title h1::after { content: ""; }
+  .tb-search { background: #fff; border: 2px solid #c9d6ea; border-radius: 999px; }
+  .side { background: #fff; color: var(--ink); border-right: 2px solid #c9d6ea; }
+  .side-brand { color: var(--ink); } .side-brand .brand-name { color: var(--ink); font-weight: 800; } .side-brand .brand-name b { color: #1668e3; }
+  .logo { background: #1668e3; color: #fff; }
+  .side nav button { color: #22335a; font-weight: 800; border: 2px solid transparent; border-radius: 14px; }
+  .side nav button:hover { background: #eef5ff; color: #1668e3; }
+  .side nav button.active { background: #dcebff; border-color: #6db3ff; color: #1668e3; box-shadow: none; }
+  .side nav button:nth-child(1) .ic { color: #1668e3; } .side nav button:nth-child(2) .ic { color: #f08a00; } .side nav button:nth-child(3) .ic { color: #0e9f6e; } .side nav button:nth-child(4) .ic { color: #8250df; }
+  .side nav .badge { background: #ff3b30; color: #fff; font-weight: 800; }
+  .side-user { border-top: 2px solid #dbe5f4; } .su-id { color: var(--ink); } .su-id b { color: var(--ink); } .su-id small { color: var(--muted); }
+  .av { background: #12b886; color: #fff; }
+  .btn.sbtn { background: #fff; color: #22335a; border: 2px solid #c9d6ea; border-bottom-width: 4px; font-weight: 800; } .btn.sbtn:hover { background: #eef5ff; border-color: #6db3ff; color: #1668e3; }
+  .tp small { color: var(--ink); } .pill.ok { background: #c3f2df; color: #06684a; font-weight: 800; }
+
+  /* nút dày, đáy tối màu */
+  .btn { background: #fff; color: var(--ink); border: 2px solid #c9d6ea; border-bottom-width: 4px; border-radius: 14px; font-weight: 800; box-shadow: none; }
+  .btn:hover { border-color: #6db3ff; background: #f3f9ff; } .btn:active { transform: translateY(2px); border-bottom-width: 2px; }
+  .btn.primary { background: #1668e3; background-image: none; color: #fff; border-color: #1668e3; border-bottom-color: #0d47a8; box-shadow: none; }
+  .btn.primary:hover { background: #2277f5; }
+  .btn.danger { color: #d92d20; } .btn.light { color: #fff; }
+  .count { background: #1668e3; background-image: none; color: #fff; } .badge { background: #ff3b30; background-image: none; color: #fff; }
+  .seg { border: 2px solid transparent; border-radius: 12px; font-weight: 800; color: #4a5d7a; }
+  .seg.on { background: #1668e3; color: #fff; box-shadow: none; } .segs { background: #e6eefa; border: 2px solid #d3def0; }
+  input, select, textarea { border: 2px solid #c9d6ea; background: #fff; color: var(--ink); border-radius: 12px; }
+  input:focus, select:focus, textarea:focus { border-color: #1668e3; outline: 3px solid rgba(22,104,227,.18); }
+
+  /* thẻ số liệu: nền màu + viền đậm + biểu tượng màu đặc */
+  .kpis .kpi:nth-child(1) { background: #e3f0ff; border-color: #6db3ff; } .kpis .kpi:nth-child(2) { background: #dcf8ee; border-color: #55d6ad; }
+  .kpis .kpi:nth-child(3) { background: #fff6cf; border-color: #ffcf40; } .kpis .kpi:nth-child(4) { background: #ffe5e1; border-color: #ff9a8e; }
+  .kpi { border-bottom-width: 5px; } .kpis .kpi:nth-child(n) { border-bottom-width: 5px; }
+  .kpi small { color: #3f526f; } .kpi b em { color: #3f526f; }
+  .kic { background: #1668e3; color: #fff; } .kic.b { background: #0e9f6e; color: #fff; } .kic.g { background: #f0a000; color: #fff; } .kic.p { background: #e8453c; color: #fff; }
+  .kpi.alert { background: #fff6cf; border-color: #ffcf40; }
+  .ring.sm { background: conic-gradient(#12b886 calc(var(--p) * 1%), #d5dff0 0); } .ring.sm::before { background: #dcf8ee; }
+
+  /* thanh tiến độ, biểu đồ */
+  .track { background: #dbe5f4; height: 10px; border: 0; } .track i, .tp .track i, .fcbox .track i, .kpi .goalbar i, .cz .track i { background: #12b886; background-image: none; }
+  .lchip { border: 2px solid #c9d6ea; border-bottom-width: 4px; background: #fff; border-radius: 12px; } .lchip b { color: var(--ink); } .lchip small { color: #4a5d7a; }
+  .lchip.on { background: #1668e3; background-image: none; border-color: #1668e3; border-bottom-color: #0d47a8; } .lchip.on b, .lchip.on small { color: #fff; }
+  .lchart .ll, .schart .sl { stroke: #1668e3; stroke-width: 3; } .lchart circle, .schart circle { stroke: #1668e3; stroke-width: 3; } .lchart .la, .schart .sa { fill: rgba(22,104,227,.14); }
+  .hc.l1 { background: #b6efd9; } .hc.l2 { background: #5fd9b0; } .hc.l3 { background: #12a878; } .hc.l4 { background: #086e50; } .hc, .hc.l0 { background: #e6edf8; }
+  .week .wd.on .dot { background: #12b886; } .wd .dot { background: #e1e9f5; }
+  .tbl th { background: #e9f1fc; color: #22335a; font-weight: 800; } .tbl td, .tbl th { border-bottom: 2px solid #e0e8f5; }
+  .mini { background: #fff; }
+
+  /* thẻ flashcard + bài điền từ */
+  .fc-card { background: #fff; border: 2px solid #8fc0ff; border-bottom-width: 6px; border-radius: 22px; box-shadow: none; }
+  .fc-word { color: #0f4fb8; font-weight: 800; } .fc-mean { color: var(--ink); font-weight: 700; } .fc-spk { background: #dcebff; color: #1668e3; border: 2px solid #8fc0ff; font-weight: 800; }
+  .czbox { border-color: #8fc0ff; background: #f5faff; } .cz-en { color: var(--ink); } .cz-vi { color: #3f526f; }
+  .czin { border: 2px solid #8fc0ff; border-bottom-width: 4px; background: #fff; } .czhint { color: #1668e3; font-weight: 800; }
+  .czfb.good { background: #c3f2df; color: #06684a; border: 2px solid #55d6ad; font-weight: 700; } .czfb.bad { background: #ffd9d4; color: #a3231b; border: 2px solid #ff9a8e; font-weight: 700; }
+  .pos { border: 2px solid #1668e3; color: #1668e3; font-weight: 800; }
+
+  /* 5 nút chấm mức nhớ: màu đặc, chữ rõ, đáy tối màu */
+  .lv, .lv2 { border: 0; border-radius: 16px; font-weight: 800; }
+  .lv { padding: 12px 6px; border-bottom: 5px solid rgba(0,0,0,.28); box-shadow: none; }
+  .lv.l0 { background: #ff5a4f; background-image: none; color: #fff; border-bottom-color: #b92a21; }
+  .lv.l1 { background: #ff9a1f; background-image: none; color: #fff; border-bottom-color: #b86400; }
+  .lv.l2 { background: #ffd02b; background-image: none; color: #4d3900; border-bottom-color: #b38d00; }
+  .lv.l3 { background: #1fc98b; background-image: none; color: #fff; border-bottom-color: #0a8a5c; }
+  .lv.l4 { background: #2f80ff; background-image: none; color: #fff; border-bottom-color: #164fb8; }
+  .lv small { color: inherit; opacity: .9; } .lv b { font-size: 14px; }
+  .lv.sel { outline: 3px solid #14213d; outline-offset: 2px; box-shadow: none; }
+  .lv:active { transform: translateY(3px); border-bottom-width: 2px; }
+  .lv2 { border: 2px solid; border-bottom-width: 5px; padding: 11px; box-shadow: none; }
+  .lv2.l0 { background: #ffd9d4; color: #a3231b; border-color: #ff7468; } .lv2.l1 { background: #ffe2b8; color: #8a4a00; border-color: #ffa94d; }
+  .lv2.l2 { background: #ffef9e; color: #5c4400; border-color: #ffd02b; } .lv2.l3 { background: #c3f2df; color: #06684a; border-color: #39d59f; } .lv2.l4 { background: #cfe3ff; color: #123f94; border-color: #5aa0ff; }
+  .lv2 small { color: inherit; opacity: .85; } .lv2.sel { outline: 3px solid #14213d; }
+  .tag { font-weight: 800; border: 1.5px solid transparent; }
+  .tag.l0 { background: #ffd9d4; color: #a3231b; border-color: #ff9a8e; } .tag.l1 { background: #ffe2b8; color: #8a4a00; border-color: #ffbf73; } .tag.l2 { background: #ffef9e; color: #5c4400; border-color: #ffd950; }
+  .tag.l3 { background: #c3f2df; color: #06684a; border-color: #6ee0bb; } .tag.l4 { background: #cfe3ff; color: #123f94; border-color: #7db4ff; } .tag.new { background: #e6edf8; color: #3f526f; }
+  select.lvsel.l0 { background: #ffd9d4; color: #a3231b; border-color: #ff7468; } select.lvsel.l1 { background: #ffe2b8; color: #8a4a00; border-color: #ffa94d; } select.lvsel.l2 { background: #ffef9e; color: #5c4400; border-color: #ffd02b; }
+  select.lvsel.l3 { background: #c3f2df; color: #06684a; border-color: #39d59f; } select.lvsel.l4 { background: #cfe3ff; color: #123f94; border-color: #5aa0ff; }
+  .stack i.l0, .track i.l0, .dot.l0 { background: #ff5a4f; } .stack i.l1, .track i.l1, .dot.l1 { background: #ff9a1f; } .stack i.l2, .track i.l2, .dot.l2 { background: #ffd02b; }
+  .stack i.l3, .track i.l3, .dot.l3 { background: #1fc98b; } .stack i.l4, .track i.l4, .dot.l4 { background: #2f80ff; }
+  .chip { border: 2px solid #c9d6ea; background: #fff; font-weight: 700; } .chip.warn { background: #ffe2b8; border-color: #ffa94d; }
+  .note { background: #fff6cf; border: 2px solid #ffcf40; color: #4d3900; font-weight: 600; }
+  .kpi, .kpi *, .panel .ph b { -webkit-font-smoothing: antialiased; }
+}
