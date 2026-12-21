@@ -83,12 +83,12 @@
   }
   const norm = (s) => String(s || '').toLowerCase().replace(/[’‘]/g, '\'').replace(/[^a-z0-9' -]/g, ' ').replace(/\s+/g, ' ').trim();
 
-  App.cz = { qs: [], i: 0, hint: 0, answered: false, ok: false, results: [], src: 'today', started: false, skipped: 0 };
+  /* ---- Điền từ ngay trong trang "Ôn hôm nay": làm câu → tự chấm mức nhớ → lịch ôn cập nhật ---- */
+  App.reviewMode = 'fc';
+  App.cz = { qs: [], i: 0, hint: 0, answered: false, ok: false, last: '', pickG: null, results: [], started: false, skipped: 0 };
 
   App.clozeBuild = function () {
-    const t = SRS.today();
-    let pool = this.todayWords ? this.todayWords() : this.words().filter((w) => SRS.isDue(w, t));
-    if (this.cz.src === 'all') pool = UI.shuffle(this.words().filter((w) => w.example)).slice(0, 30);
+    const pool = this.dueWords();   // từ đang đến hạn, xếp theo ngày hẹn
     const qs = []; let skipped = 0;
     pool.forEach((w) => {
       if (!w.example) { skipped++; return; }
@@ -98,71 +98,88 @@
       if (!m) { skipped++; return; }
       qs.push({ id: w.id, word: w.word, en, vi, before: en.slice(0, m.start), span: m.text, after: en.slice(m.end), example: w.example });
     });
-    this.cz = Object.assign(this.cz, { qs: UI.shuffle(qs), i: 0, hint: 0, answered: false, ok: false, results: [], skipped, started: true });
+    Object.assign(this.cz, { qs, i: 0, hint: 0, answered: false, ok: false, last: '', pickG: null, results: [], skipped, started: true });
   };
 
-  App.views.cloze = function () {
+  // Vẽ vào #fcHost khi đang ở chế độ "Điền từ"
+  App.czRender = function () {
+    const el = UI.$('#fcHost'); if (!el) return;
     const Z = this.cz;
     if (!Z.started) this.clozeBuild();
-    const seg = (k, label) => `<button class="seg ${Z.src === k ? 'on' : ''}" data-act="czSrc" data-s="${k}">${label}</button>`;
-    let body;
+    const info = UI.$('#fcInfo'); if (info) info.textContent = Z.qs.length && Z.i < Z.qs.length ? `· Câu ${Z.i + 1}/${Z.qs.length}` : '';
+    let h;
     if (!Z.qs.length) {
-      body = `<div class="empty">Chưa có câu ví dụ nào để làm bài. Hãy thêm <b>ví dụ</b> cho từ vựng (cột “Ví dụ” trong Kho từ vựng) hoặc chọn “Tất cả từ”.</div>`;
+      h = `<div class="fcidle"><p>${this.dueWords().length ? 'Các từ cần ôn chưa có câu ví dụ phù hợp để làm bài điền từ. Hãy thêm ví dụ cho từ (cột “Ví dụ” trong Kho từ vựng) hoặc ôn bằng Flashcard.' : 'Không còn từ nào đến hạn hôm nay.'}</p><button class="btn" data-act="czRestart">Tải lại</button></div>`;
     } else if (Z.i >= Z.qs.length) {
-      const good = Z.results.filter((r) => r.ok && !r.hint).length, hinted = Z.results.filter((r) => r.ok && r.hint).length, bad = Z.results.filter((r) => !r.ok);
-      body = `<div class="czdone"><h3>Hoàn thành ${Z.qs.length} câu</h3>
-        <div class="czstats"><div><b>${good}</b><small>đúng, không gợi ý</small></div><div><b>${hinted}</b><small>đúng, có gợi ý</small></div><div><b>${bad.length}</b><small>chưa đúng</small></div></div>
-        ${bad.length ? `<p class="muted">Cần ôn lại: ${bad.map((r) => `<span class="chip warn">${UI.esc(r.word)}</span>`).join(' ')}</p>` : '<p class="muted">Tuyệt vời! Bạn làm đúng hết.</p>'}
-        <div class="row"><button class="btn primary" data-act="czRestart">Làm lại từ đầu</button>${bad.length ? '<button class="btn" data-act="czRedo">Làm lại các câu sai</button>' : ''}</div></div>`;
+      const rated = Z.results.filter((r) => r.lv !== null).length, wrong = Z.results.filter((r) => !r.ok);
+      h = `<div class="czdone"><h3>Xong ${Z.qs.length} câu</h3>
+        <div class="czstats"><div><b>${Z.results.filter((r) => r.ok && !r.hint).length}</b><small>đúng, không gợi ý</small></div><div><b>${Z.results.filter((r) => r.ok && r.hint).length}</b><small>đúng, có gợi ý</small></div><div><b>${wrong.length}</b><small>chưa đúng</small></div></div>
+        <p class="muted">Đã chấm mức nhớ cho ${rated}/${Z.qs.length} từ.${Z.skipped ? ` ${Z.skipped} từ chưa có câu ví dụ phù hợp nên không có trong bài.` : ''}</p>
+        <div class="row"><button class="btn primary" data-act="czRestart">Làm các từ còn đến hạn</button></div></div>`;
     } else {
       const q = Z.qs[Z.i];
       const blank = Z.answered ? `<b class="cz-ans ${Z.ok ? 'good' : 'bad'}">${UI.esc(q.span)}</b>` : '<span class="cz-blank">__________</span>';
       const hintLine = Z.hint === 1 ? `Gợi ý: <b class="cz-h">${UI.esc(mask(q.span))}</b>` : Z.hint >= 2 ? `Gợi ý: <b class="cz-h">${UI.esc(q.span)}</b>` : '';
-      body = `<div class="czbox"><p class="cz-en">${UI.esc(q.before)}${blank}${UI.esc(q.after)}</p>${q.vi ? `<p class="cz-vi">${UI.esc(q.vi)}</p>` : ''}</div>
-        <div class="czin"><input id="czAns" placeholder="Câu trả lời" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" ${Z.answered ? 'disabled' : ''} value="${Z.answered ? UI.esc(Z.last || '') : ''}">
+      h = `<div class="czbox"><p class="cz-en">${UI.esc(q.before)}${blank}${UI.esc(q.after)}</p>${q.vi ? `<p class="cz-vi">${UI.esc(q.vi)}</p>` : ''}</div>
+        <div class="czin"><input id="czAns" placeholder="Câu trả lời" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" ${Z.answered ? 'disabled' : ''} value="${UI.esc(Z.last || '')}">
           ${Z.answered ? '' : `<button class="czhint" data-act="czHint">${Z.hint === 0 ? 'Gợi ý' : Z.hint === 1 ? 'Hiện đáp án' : 'Đã hiện'}</button>`}</div>
         ${hintLine ? `<p class="cz-hl">${hintLine}</p>` : ''}
         ${Z.answered
           ? `<div class="czfb ${Z.ok ? 'good' : 'bad'}">${Z.ok ? '✅ Chính xác!' : `❌ Chưa đúng. Đáp án: <b>${UI.esc(q.span)}</b>`}${q.word !== q.span ? ` <span class="muted">(từ vựng: ${UI.esc(q.word)})</span>` : ''}</div>
-             <div class="row"><button class="btn" data-act="czSpeak">${I('volume', 15)} Nghe câu</button><button class="btn primary" data-act="czNext">${Z.i === Z.qs.length - 1 ? 'Xem kết quả' : 'Câu tiếp theo'} ▶</button></div>`
+             <div class="row"><button class="btn sm" data-act="czSpeak">${I('volume', 15)} Nghe câu</button><span class="muted">Chọn mức nhớ của từ này:</span></div>
+             ${this.czRateHTML(Z, q)}`
           : `<div class="row"><button class="btn primary" data-act="czCheck">Kiểm tra</button><button class="btn ghost" data-act="czSkip">Bỏ qua</button></div>`}`;
     }
-    const html = `<section class="panel cz">
-      <div class="ph spread">${I('pen', 16)} <b>Điền từ còn thiếu vào chỗ trống</b>
-        ${Z.qs.length && Z.i < Z.qs.length ? `<span class="muted">Câu ${Z.i + 1}/${Z.qs.length}</span>` : ''}
-        <span class="grow"></span><div class="segs">${seg('today', 'Từ cần ôn hôm nay')}${seg('all', 'Tất cả từ (30 câu ngẫu nhiên)')}</div></div>
-      ${Z.qs.length && Z.i < Z.qs.length ? `<div class="track"><i style="width:${Z.i / Z.qs.length * 100}%"></i></div>` : ''}
-      ${body}
-      ${Z.skipped ? `<p class="muted cz-note">${Z.skipped} từ chưa có câu ví dụ phù hợp nên không có trong bài tập.</p>` : ''}
-    </section>`;
-    return { html, after() { const el = UI.$('#czAns'); if (el && !Z.answered) el.focus(); } };
+    el.innerHTML = `<div class="cz">${h}</div>`;
+    if (!Z.answered && Z.qs.length && Z.i < Z.qs.length) { const a = UI.$('#czAns'); if (a) a.focus(); }
+  };
+
+  App.czRateHTML = function (Z, q) {
+    const t = SRS.today();
+    if (Z.pickG == null) {
+      return `<div class="rate">${SRS.GROUPS.map((g, i) => `<button class="lv ${g.cls}" data-act="czGroup" data-g="${i}"><b>${i + 1}. ${g.short}</b><small>${SRS.DAYS[i * 2]}d · ${SRS.DAYS[i * 2 + 1]}d</small></button>`).join('')}</div>`;
+    }
+    const g = Z.pickG;
+    return `<div class="rate2 open">${[g * 2, g * 2 + 1].map((i, k) => `<button class="lv2 ${SRS.LEVELS[i].cls}" data-act="czRate" data-lv="${i}"><b>${k + 1}. Sau ${SRS.LEVELS[i].days} ngày</b><small>${SRS.fmtFull(SRS.addDays(t, SRS.LEVELS[i].days))}</small></button>`).join('')}</div>
+      <div class="row end"><button class="btn ghost" data-act="czBack">← Đổi nhóm (Backspace)</button></div>`;
   };
 
   const cur = () => App.cz.qs[App.cz.i];
-  App.actions.czSrc = function (el) { this.cz.src = el.dataset.s; this.cz.started = false; this.render(); };
-  App.actions.czRestart = function () { this.cz.started = false; this.render(); };
-  App.actions.czRedo = function () {
-    const wrong = this.cz.results.filter((r) => !r.ok).map((r) => r.id);
-    const qs = this.cz.qs.filter((q) => wrong.includes(q.id));
-    Object.assign(this.cz, { qs: UI.shuffle(qs), i: 0, hint: 0, answered: false, ok: false, results: [] }); this.render();
+  const advance = (lv) => {
+    const Z = App.cz, q = cur();
+    if (q) Z.results.push({ id: q.id, word: q.word, ok: Z.ok, hint: Z.hint, lv });
+    Z.i++; Z.hint = 0; Z.answered = false; Z.ok = false; Z.last = ''; Z.pickG = null;
+    App.refresh();   // cập nhật số liệu, bảng và biểu đồ ở bên cạnh
   };
-  App.actions.czHint = function () { if (this.cz.hint < 2 && !this.cz.answered) { this.cz.hint++; const v = (UI.$('#czAns') || {}).value || ''; this.render(); const el = UI.$('#czAns'); if (el) { el.value = v; el.focus(); } } };
+  App.actions.reviewMode = function (el) { TTS.stop(); this.fc.active = false; this.reviewMode = el.dataset.m; if (this.reviewMode === 'cz') this.cz.started = false; this.refresh(); };
+  App.actions.czRestart = function () { this.cz.started = false; this.refresh(); };
+  App.actions.czHint = function () { const Z = this.cz; if (Z.hint < 2 && !Z.answered) { Z.last = (UI.$('#czAns') || {}).value || ''; Z.hint++; this.czRender(); const a = UI.$('#czAns'); if (a) { a.focus(); a.setSelectionRange(a.value.length, a.value.length); } } };
   App.actions.czCheck = function () {
     const Z = this.cz, q = cur(); if (!q || Z.answered) return;
     const val = (UI.$('#czAns') || {}).value || '';
     if (!val.trim()) { UI.toast('Hãy nhập câu trả lời hoặc bấm Gợi ý'); return; }
-    Z.ok = norm(val) === norm(q.span);
-    Z.answered = true; Z.last = val.trim();
-    Z.results.push({ id: q.id, word: q.word, ok: Z.ok, hint: Z.hint });
-    this.render();
+    Z.ok = norm(val) === norm(q.span); Z.answered = true; Z.last = val.trim(); Z.pickG = null;
+    this.czRender();
   };
-  App.actions.czSkip = function () { const Z = this.cz, q = cur(); if (!q) return; Z.results.push({ id: q.id, word: q.word, ok: false, hint: Z.hint }); Z.i++; Z.hint = 0; Z.answered = false; Z.last = ''; this.render(); };
-  App.actions.czNext = function () { const Z = this.cz; Z.i++; Z.hint = 0; Z.answered = false; Z.last = ''; this.render(); window.scrollTo(0, 0); };
+  App.actions.czSkip = function () { advance(null); };
   App.actions.czSpeak = function () { const q = cur(); if (q) TTS.speakExample(q.example); };
+  App.actions.czGroup = function (el) { this.cz.pickG = +el.dataset.g; this.czRender(); };
+  App.actions.czBack = function () { this.cz.pickG = null; this.czRender(); };
+  App.actions.czRate = function (el) {
+    const q = cur(), w = q && this.byId(q.id); if (!w) return;
+    const lv = +el.dataset.lv;
+    SRS.rate(w, lv, SRS.today()); Store.save();
+    UI.toast('“' + w.word + '” → ' + SRS.LEVELS[lv].short + ', nhắc lại ' + SRS.fmtFull(w.schedule[0]));
+    advance(lv);
+  };
   document.addEventListener('keydown', (e) => {
-    if (App.tab !== 'cloze') return;
-    if (e.key === 'Enter' && (e.target.id === 'czAns')) { e.preventDefault(); App.actions.czCheck.call(App); }
-    else if (e.key === 'Enter' && App.cz.answered && !/^(INPUT|SELECT|TEXTAREA|BUTTON)$/.test(e.target.tagName)) { App.actions.czNext.call(App); }
+    if (App.tab !== 'review' || App.reviewMode !== 'cz') return;
+    const Z = App.cz;
+    if (e.target.id === 'czAns') { if (e.key === 'Enter') { e.preventDefault(); App.actions.czCheck.call(App); } return; }
+    if (/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName || '') || !Z.answered) return;
+    if (/^[1-5]$/.test(e.key) && Z.pickG == null) App.actions.czGroup.call(App, { dataset: { g: +e.key - 1 } });
+    else if (/^[12]$/.test(e.key) && Z.pickG != null) App.actions.czRate.call(App, { dataset: { lv: Z.pickG * 2 + (+e.key - 1) } });
+    else if (e.key === 'Backspace' && Z.pickG != null) { e.preventDefault(); App.actions.czBack.call(App); }
   });
   App.clozeFindSpan = findSpan; App.clozeMask = mask;
 })();

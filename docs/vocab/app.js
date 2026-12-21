@@ -72,7 +72,7 @@ const App = {
     if (!this.views[tab]) tab = 'review';
     this.tab = tab;
     location.hash = tab;
-    const titles = { review: 'Ôn tập hôm nay', words: 'Kho từ vựng', reading: 'Bài đọc B1+/B2', cloze: 'Bài tập điền từ', settings: 'Cài đặt & đồng bộ' };
+    const titles = { review: 'Ôn tập hôm nay', words: 'Kho từ vựng', reading: 'Bài đọc B1+/B2', settings: 'Cài đặt & đồng bộ' };
     UI.$('#pageTitle').textContent = titles[tab] || '';
     UI.$$('#tabs button').forEach((b) => b.classList.toggle('active', b.dataset.tab === tab));
     this.render();
@@ -551,7 +551,7 @@ App.views.review = function () {
   </section>
 
   <section class="cols">
-    <div class="panel fcpanel"><div class="ph">${I('cards', 16)} <b>Flashcard ôn tập</b> <span class="muted" id="fcInfo"></span></div><div id="fcHost"></div></div>
+    <div class="panel fcpanel"><div class="ph spread">${I('cards', 16)} <b>Ôn tập</b> <span class="muted" id="fcInfo"></span><span class="grow"></span><div class="segs" style="margin:0"><button class="seg ${this.reviewMode !== 'cz' ? 'on' : ''}" data-act="reviewMode" data-m="fc">Flashcard</button><button class="seg ${this.reviewMode === 'cz' ? 'on' : ''}" data-act="reviewMode" data-m="cz">Điền từ</button></div></div><div id="fcHost"></div></div>
     <div class="panel">
       <div class="ph">${I('repeat', 16)} <b>Tiến độ 10 mốc lặp lại (Spaced Repetition)</b></div>
       <div class="lchips">${counts.map((n, i) => `<button class="lchip ${i === sel ? 'on' : ''}" data-act="selLevel" data-i="${i}"><b>${SRS.DAYS[i]}d</b><small>${n} từ</small></button>`).join('')}</div>
@@ -582,7 +582,7 @@ App.views.review = function () {
     after() {
       UI.$('#hideMean').addEventListener('change', (e) => { this.hideMeaning = e.target.checked; this.refresh(); });
       UI.$('#dueSize').addEventListener('change', (e) => { this.dueSize = +e.target.value; this.duePage = 0; this.refresh(); });
-      this.fcRender(true);
+      if (this.reviewMode === 'cz') this.czRender(); else this.fcRender(true);
     },
   };
 };
