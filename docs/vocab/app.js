@@ -958,8 +958,14 @@ App.actions.fcStart = function () {
   if (this.tab !== 'review') { this.go('review'); } else this.fcRender();
   const h = UI.$('#fcHost'); if (h) h.scrollIntoView({ block: 'center', behavior: 'smooth' });
 };
+// Từ đã được chấm ở nơi khác hôm nay (vd. bài điền từ) → thẻ hiện như đã chấm
+App.fcSyncDone = function () {
+  const F = this.fc, t = SRS.today();
+  F.ids.forEach((id) => { const w = this.byId(id); if (w && F.done[id] === undefined && !SRS.isNew(w) && w.lastReviewed === t && !SRS.isDue(w, t)) F.done[id] = w.level; });
+};
 App.fcGo = function (i) {
   const F = this.fc;
+  this.fcSyncDone();
   F.i = Math.max(0, Math.min(F.ids.length, i));
   F.pickG = null; F.peek = false;
   F.flipped = F.i < F.ids.length && F.done[F.ids[F.i]] !== undefined;   // thẻ đã chấm: hiện luôn đáp án
@@ -968,6 +974,7 @@ App.fcGo = function (i) {
 App.fcRender = function (noSpeak) {
   const el = UI.$('#fcHost'); if (!el) return;
   const F = this.fc;
+  if (F.active) this.fcSyncDone();
   const info = UI.$('#fcInfo');
   if (!F.active) {
     if (info) info.textContent = '';
@@ -1033,6 +1040,7 @@ App.actions.fcNext = function () { this.fcGo(this.fc.i + 1); };
 App.actions.fcRate = function (el) {
   const F = this.fc, lv = +el.dataset.lv, w = this.byId(F.ids[F.i]);
   // Chấm lại cùng một thẻ: khôi phục trạng thái ban đầu rồi chấm lại, để không đếm trùng lần ôn / lần quên.
+  if (F.snap[w.id] === undefined && F.done[w.id] !== undefined) SRS.unrate(w, SRS.today());   // đã chấm ở bài điền từ: hoàn tác lần đó rồi chấm lại, tránh đếm trùng
   if (F.snap[w.id] === undefined) F.snap[w.id] = JSON.stringify(w);
   Object.assign(w, JSON.parse(F.snap[w.id]));
   SRS.rate(w, lv, SRS.today()); Store.save();
@@ -1045,7 +1053,7 @@ App.actions.fcRate = function (el) {
 App.actions.fcClose = function () { TTS.stop(); this.fc.active = false; this.refresh(); };
 document.addEventListener('keydown', (e) => {
   const F = App.fc;
-  if (!F.active || App.tab !== 'review') return;
+  if (!F.active || App.tab !== 'review' || App.reviewMode === 'cz') return;
   if (/^(INPUT|SELECT|TEXTAREA)$/.test((e.target || {}).tagName || '')) return;
   const inCard = F.i < F.ids.length;
   if (e.key === 'Escape') App.actions.fcClose.call(App);

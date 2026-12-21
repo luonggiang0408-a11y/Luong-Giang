@@ -106,24 +106,33 @@
     const el = UI.$('#fcHost'); if (!el) return;
     const Z = this.cz;
     if (!Z.started) this.clozeBuild();
+    // Từ đã chấm trong Flashcard (hoặc nơi khác) hôm nay → coi như đã chấm, tự chuyển sang câu kế tiếp
+    while (Z.i < Z.qs.length && !Z.answered) {
+      const w0 = this.byId(Z.qs[Z.i].id);
+      if (w0 && !SRS.isDue(w0, SRS.today()) && !SRS.isNew(w0)) { Z.results.push({ id: w0.id, word: w0.word, ok: true, hint: 0, lv: w0.level, auto: true }); Z.i++; } else break;
+    }
     const info = UI.$('#fcInfo'); if (info) info.textContent = Z.qs.length && Z.i < Z.qs.length ? `· Câu ${Z.i + 1}/${Z.qs.length}` : '';
     let h;
     if (!Z.qs.length) {
       h = `<div class="fcidle"><p>${this.dueWords().length ? 'Các từ cần ôn chưa có câu ví dụ phù hợp để làm bài điền từ. Hãy thêm ví dụ cho từ (cột “Ví dụ” trong Kho từ vựng) hoặc ôn bằng Flashcard.' : 'Không còn từ nào đến hạn hôm nay.'}</p><button class="btn" data-act="czRestart">Tải lại</button></div>`;
     } else if (Z.i >= Z.qs.length) {
-      const rated = Z.results.filter((r) => r.lv !== null).length, wrong = Z.results.filter((r) => !r.ok);
+      const real = Z.results.filter((r) => !r.auto), auto = Z.results.length - real.length;
+      const rated = Z.results.filter((r) => r.lv !== null).length, wrong = real.filter((r) => !r.ok);
       h = `<div class="czdone"><h3>Xong ${Z.qs.length} câu</h3>
-        <div class="czstats"><div><b>${Z.results.filter((r) => r.ok && !r.hint).length}</b><small>đúng, không gợi ý</small></div><div><b>${Z.results.filter((r) => r.ok && r.hint).length}</b><small>đúng, có gợi ý</small></div><div><b>${wrong.length}</b><small>chưa đúng</small></div></div>
-        <p class="muted">Đã chấm mức nhớ cho ${rated}/${Z.qs.length} từ.${Z.skipped ? ` ${Z.skipped} từ chưa có câu ví dụ phù hợp nên không có trong bài.` : ''}</p>
+        <div class="czstats"><div><b>${real.filter((r) => r.ok && !r.hint).length}</b><small>đúng, không gợi ý</small></div><div><b>${real.filter((r) => r.ok && r.hint).length}</b><small>đúng, có gợi ý</small></div><div><b>${wrong.length}</b><small>chưa đúng</small></div></div>
+        <p class="muted">Đã chấm mức nhớ cho ${rated}/${Z.qs.length} từ${auto ? ` (${auto} từ đã chấm ở Flashcard)` : ''}.${Z.skipped ? ` ${Z.skipped} từ chưa có câu ví dụ phù hợp nên không có trong bài.` : ''}</p>
         <div class="row"><button class="btn primary" data-act="czRestart">Làm các từ còn đến hạn</button></div></div>`;
     } else {
       const q = Z.qs[Z.i];
       const blank = Z.answered ? `<b class="cz-ans ${Z.ok ? 'good' : 'bad'}">${UI.esc(q.span)}</b>` : '<span class="cz-blank">__________</span>';
+      const w1 = this.byId(q.id);
+      const lvLine = w1 && !SRS.isNew(w1) ? `<p class="fc-lv muted">Mốc hiện tại: ${SRS.LEVELS[w1.level].days} ngày · chấm lúc ${w1.lastReviewed ? SRS.fmt(w1.lastReviewed) : '—'}</p>` : '';
       const hintLine = Z.hint === 1 ? `Gợi ý: <b class="cz-h">${UI.esc(mask(q.span))}</b>` : Z.hint >= 2 ? `Gợi ý: <b class="cz-h">${UI.esc(q.span)}</b>` : '';
       h = `<div class="czbox"><p class="cz-en">${UI.esc(q.before)}${blank}${UI.esc(q.after)}</p>${q.vi ? `<p class="cz-vi">${UI.esc(q.vi)}</p>` : ''}</div>
         <div class="czin"><input id="czAns" placeholder="Câu trả lời" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" ${Z.answered ? 'disabled' : ''} value="${UI.esc(Z.last || '')}">
           ${Z.answered ? '' : `<button class="czhint" data-act="czHint">${Z.hint === 0 ? 'Gợi ý' : Z.hint === 1 ? 'Hiện đáp án' : 'Đã hiện'}</button>`}</div>
         ${hintLine ? `<p class="cz-hl">${hintLine}</p>` : ''}
+        ${lvLine}
         ${Z.answered
           ? `<div class="czfb ${Z.ok ? 'good' : 'bad'}">${Z.ok ? '✅ Chính xác!' : `❌ Chưa đúng. Đáp án: <b>${UI.esc(q.span)}</b>`}${q.word !== q.span ? ` <span class="muted">(từ vựng: ${UI.esc(q.word)})</span>` : ''}</div>
              <div class="row"><button class="btn sm" data-act="czSpeak">${I('volume', 15)} Nghe câu</button><span class="muted">Chọn mức nhớ của từ này:</span></div>
@@ -151,7 +160,7 @@
     Z.i++; Z.hint = 0; Z.answered = false; Z.ok = false; Z.last = ''; Z.pickG = null;
     App.refresh();   // cập nhật số liệu, bảng và biểu đồ ở bên cạnh
   };
-  App.actions.reviewMode = function (el) { TTS.stop(); this.fc.active = false; this.reviewMode = el.dataset.m; if (this.reviewMode === 'cz') this.cz.started = false; this.refresh(); };
+  App.actions.reviewMode = function (el) { TTS.stop(); this.reviewMode = el.dataset.m; if (this.reviewMode === 'cz') this.cz.started = false; this.refresh(); };
   App.actions.czRestart = function () { this.cz.started = false; this.refresh(); };
   App.actions.czHint = function () { const Z = this.cz; if (Z.hint < 2 && !Z.answered) { Z.last = (UI.$('#czAns') || {}).value || ''; Z.hint++; this.czRender(); const a = UI.$('#czAns'); if (a) { a.focus(); a.setSelectionRange(a.value.length, a.value.length); } } };
   App.actions.czCheck = function () {
