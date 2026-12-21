@@ -146,7 +146,7 @@
   App.czRateHTML = function (Z, q) {
     const t = SRS.today();
     if (Z.pickG == null) {
-      return `<div class="rate">${SRS.GROUPS.map((g, i) => `<button class="lv ${g.cls}" data-act="czGroup" data-g="${i}"><b>${i + 1}. ${g.short}</b><small>${SRS.DAYS[i * 2]}d · ${SRS.DAYS[i * 2 + 1]}d</small></button>`).join('')}</div>`;
+      return `<div class="rate">${SRS.GROUPS.map((g, i) => `<button class="lv ${g.cls}" data-act="czGroup" data-g="${i}"><b>${g.emoji} ${i + 1}. ${g.short}</b><small>${SRS.DAYS[i * 2]}d · ${SRS.DAYS[i * 2 + 1]}d</small></button>`).join('')}</div>`;
     }
     const g = Z.pickG;
     return `<div class="rate2 open">${[g * 2, g * 2 + 1].map((i, k) => `<button class="lv2 ${SRS.LEVELS[i].cls}" data-act="czRate" data-lv="${i}"><b>${k + 1}. Sau ${SRS.LEVELS[i].days} ngày</b><small>${SRS.fmtFull(SRS.addDays(t, SRS.LEVELS[i].days))}</small></button>`).join('')}</div>

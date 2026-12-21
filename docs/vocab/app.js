@@ -143,7 +143,7 @@ const App = {
 
   rateButtons(w) {
     return SRS.GROUPS.map((g, i) => `<button class="lv ${g.cls}" data-act="rateGroup" data-g="${i}" title="${g.name}: nhắc lại sau ${SRS.DAYS[i * 2]} hoặc ${SRS.DAYS[i * 2 + 1]} ngày">
-        <b>${g.short}</b><small>${SRS.DAYS[i * 2]}d · ${SRS.DAYS[i * 2 + 1]}d</small></button>`).join('');
+        <b>${g.emoji} ${g.short}</b><small>${SRS.DAYS[i * 2]}d · ${SRS.DAYS[i * 2 + 1]}d</small></button>`).join('');
   },
 
   onClick(e) {
@@ -699,7 +699,7 @@ App.fcRender = function (noSpeak) {
 App.fcRateHTML = function (F, mine) {
   const t = SRS.today();
   if (F.pickG == null) {
-    return `<div class="rate">${SRS.GROUPS.map((g, i) => `<button class="lv ${g.cls} ${mine !== undefined && SRS.LEVELS[mine].group === i ? 'sel' : ''}" data-act="fcGroup" data-g="${i}"><b>${i + 1}. ${g.short}</b><small>${SRS.DAYS[i * 2]}d · ${SRS.DAYS[i * 2 + 1]}d</small></button>`).join('')}</div>`;
+    return `<div class="rate">${SRS.GROUPS.map((g, i) => `<button class="lv ${g.cls} ${mine !== undefined && SRS.LEVELS[mine].group === i ? 'sel' : ''}" data-act="fcGroup" data-g="${i}"><b>${g.emoji} ${i + 1}. ${g.short}</b><small>${SRS.DAYS[i * 2]}d · ${SRS.DAYS[i * 2 + 1]}d</small></button>`).join('')}</div>`;
   }
   const g = F.pickG;
   return `<div class="rate2 open">${[g * 2, g * 2 + 1].map((i, k) => `<button class="lv2 ${SRS.LEVELS[i].cls} ${mine === i ? 'sel' : ''}" data-act="fcRate" data-lv="${i}"><b>${k + 1}. Sau ${SRS.LEVELS[i].days} ngày</b><small>${SRS.fmtFull(SRS.addDays(t, SRS.LEVELS[i].days))}</small></button>`).join('')}</div>

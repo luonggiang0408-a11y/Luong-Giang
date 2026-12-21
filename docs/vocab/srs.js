@@ -3,11 +3,11 @@
   // 10 mốc ôn: mỗi nút là một mốc, lịch ôn kế tiếp = ngày đánh dấu + số ngày của mốc.
   const DAYS = [1, 3, 7, 14, 21, 30, 45, 60, 90, 120];
   const GROUPS = [
-    { name: 'Chưa nhớ', short: 'Chưa nhớ', cls: 'l0' },
-    { name: 'Nhớ chưa chắc', short: 'Chưa chắc', cls: 'l1' },
-    { name: 'Nhớ nhưng chưa vận dụng', short: 'Chưa vận dụng', cls: 'l2' },
-    { name: 'Vận dụng có hỗ trợ', short: 'Có hỗ trợ', cls: 'l3' },
-    { name: 'Vận dụng thành thạo', short: 'Thành thạo', cls: 'l4' },
+    { name: 'Chưa nhớ', short: 'Chưa nhớ', cls: 'l0', emoji: '🥺' },
+    { name: 'Nhớ chưa chắc', short: 'Chưa chắc', cls: 'l1', emoji: '🤔' },
+    { name: 'Nhớ nhưng chưa vận dụng', short: 'Chưa vận dụng', cls: 'l2', emoji: '🙂' },
+    { name: 'Vận dụng có hỗ trợ', short: 'Có hỗ trợ', cls: 'l3', emoji: '😊' },
+    { name: 'Vận dụng thành thạo', short: 'Thành thạo', cls: 'l4', emoji: '🥳' },
   ];
   const LEVELS = DAYS.map((d, i) => {
     const g = GROUPS[Math.floor(i / 2)];
