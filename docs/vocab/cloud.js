@@ -127,6 +127,19 @@ const Cloud = {
     Object.keys(deleted || {}).forEach((k) => { const w = map.get(k); if (w && deleted[k] > (w.mod || 0)) map.delete(k); });
     return this.dedupeById(Array.from(map.values()), deleted);
   },
+  // Thời gian học: mỗi thiết bị ghi riêng theo ngày; gộp = lấy giá trị lớn nhất của từng thiết bị (không đếm trùng)
+  mergeAct(a, b) {
+    const out = {}, cutoff = SRS.addDays(SRS.today(), -400);
+    [a || {}, b || {}].forEach((src) => Object.keys(src).forEach((d) => {
+      if (d < cutoff) return;
+      out[d] = out[d] || {};
+      Object.keys(src[d]).forEach((dev) => {
+        const x = src[d][dev] || {}, o = out[d][dev] = out[d][dev] || { fc: 0, cz: 0, other: 0 };
+        ['fc', 'cz', 'other'].forEach((k) => { o[k] = Math.max(o[k], x[k] || 0); });
+      });
+    }));
+    return out;
+  },
   mergeArr(a, b) {
     const seen = new Set();
     return [].concat(a || [], b || []).filter((x) => { const k = JSON.stringify(x); if (seen.has(k)) return false; seen.add(k); return true; })
@@ -140,10 +153,11 @@ const Cloud = {
     let words = [];
     snap.forEach((d) => { words = words.concat(JSON.parse(d.data().json)); });
     const m = meta.data();
-    let deleted = {}, gen = {};
+    let deleted = {}, gen = {}, activity = {};
     try { deleted = JSON.parse(m.deleted || '{}'); } catch (e) { /* bỏ qua */ }
     try { gen = JSON.parse(m.gen || '{}'); } catch (e) { /* bỏ qua */ }
-    return { words: words.map((w) => SRS.migrate(w)), meta: m, deleted, gen };
+    try { activity = JSON.parse(m.activity || '{}'); } catch (e) { /* bỏ qua */ }
+    return { words: words.map((w) => SRS.migrate(w)), meta: m, deleted, gen, activity };
   },
 
   // Gộp bản trên đám mây vào bản trên máy này. Trả về { changed: máy này có thay đổi, needPush: đám mây cần cập nhật }.
@@ -155,6 +169,10 @@ const Cloud = {
     const changed = this.canon(merged) !== this.canon(Store.data.words);
     const needPush = this.canon(merged) !== this.canon(r.words) || JSON.stringify(del) !== JSON.stringify(r.deleted);
     Store.data.deleted = del;
+    if (typeof Track !== 'undefined') Track.flush(false);
+    const actMerged = this.mergeAct(Store.data.activity, r.activity);
+    const actPush = JSON.stringify(actMerged) !== JSON.stringify(r.activity || {});
+    Store.data.activity = actMerged;
     Store.data.gen.speaking = this.mergeArr(Store.data.gen.speaking, r.gen.speaking);
     Store.data.gen.writing = this.mergeArr(Store.data.gen.writing, r.gen.writing);
     if (changed) {
@@ -163,7 +181,7 @@ const Cloud = {
       Store.data.updatedAt = Math.max(Store.data.updatedAt || 0, r.meta.updatedAt || 0);
     }
     try { localStorage.setItem(Store.KEY, JSON.stringify(Store.data)); } catch (e) { /* bỏ qua */ }
-    return { changed, needPush, count: merged.length };
+    return { changed, needPush: needPush || actPush, count: merged.length };
   },
 
   // Nhận và gộp dữ liệu từ đám mây. Trả về true nếu máy này có thay đổi.
@@ -202,7 +220,7 @@ const Cloud = {
       chunks.forEach((c, i) => batch.set(col.doc('c' + String(i).padStart(3, '0')), { i, json: JSON.stringify(c) }));
       for (let i = chunks.length; i < chunks.length + 10; i++) batch.delete(col.doc('c' + String(i).padStart(3, '0')));   // dọn phần thừa khi danh sách ngắn lại
       const gen = JSON.stringify({ speaking: Store.data.gen.speaking, writing: Store.data.gen.writing });
-      batch.set(this.uref(), { updatedAt: Store.data.updatedAt || Date.now(), count: words.length, chunks: chunks.length, gen, deleted: JSON.stringify(Store.data.deleted || {}), email: this.user.email });
+      batch.set(this.uref(), { updatedAt: Store.data.updatedAt || Date.now(), count: words.length, chunks: chunks.length, gen, deleted: JSON.stringify(Store.data.deleted || {}), activity: JSON.stringify(Store.data.activity || {}), email: this.user.email });
       await batch.commit();
       this.setStatus('Đã đồng bộ lúc ' + new Date().toLocaleTimeString('vi-VN'));
     } catch (e) { this.setStatus('Đồng bộ thất bại: ' + this.errMsg(e)); UI.toast('Đồng bộ thất bại: ' + this.errMsg(e)); }
