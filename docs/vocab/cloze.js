@@ -83,9 +83,11 @@
   }
   const norm = (s) => String(s || '').toLowerCase().replace(/[’‘]/g, '\'').replace(/[^a-z0-9' -]/g, ' ').replace(/\s+/g, ' ').trim();
 
-  /* ---- Điền từ ngay trong trang "Ôn hôm nay": làm câu → tự chấm mức nhớ → lịch ôn cập nhật ---- */
+  /* ---- Điền từ ngay trong trang "Ôn hôm nay": làm câu → tự chấm mức nhớ → lịch ôn cập nhật. Có Trước/Sau và viết lại. ---- */
   App.reviewMode = 'fc';
-  App.cz = { qs: [], i: 0, hint: 0, answered: false, ok: false, last: '', pickG: null, results: [], started: false, skipped: 0 };
+  App.cz = { qs: [], i: 0, started: false, skipped: 0 };
+
+  const newState = () => ({ hint: 0, last: '', status: 'idle', tries: 0, rated: null });   // status: idle | wrong | correct | revealed
 
   App.clozeBuild = function () {
     const pool = this.dueWords();   // từ đang đến hạn, xếp theo ngày hẹn
@@ -96,99 +98,113 @@
       const en = (parts[0] || '').trim(), vi = (parts[1] || '').trim();
       const m = en && findSpan(en, w.word);
       if (!m) { skipped++; return; }
-      qs.push({ id: w.id, word: w.word, en, vi, before: en.slice(0, m.start), span: m.text, after: en.slice(m.end), example: w.example });
+      qs.push({ id: w.id, word: w.word, en, vi, before: en.slice(0, m.start), span: m.text, after: en.slice(m.end), example: w.example, st: newState() });
     });
-    Object.assign(this.cz, { qs, i: 0, hint: 0, answered: false, ok: false, last: '', pickG: null, results: [], skipped, started: true });
+    Object.assign(this.cz, { qs, i: 0, skipped, started: true });
   };
+
+  const cur = () => App.cz.qs[App.cz.i];
 
   // Vẽ vào #fcHost khi đang ở chế độ "Điền từ"
   App.czRender = function () {
     const el = UI.$('#fcHost'); if (!el) return;
-    const Z = this.cz;
+    const Z = this.cz, t = SRS.today();
     if (!Z.started) this.clozeBuild();
-    // Từ đã chấm trong Flashcard (hoặc nơi khác) hôm nay → coi như đã chấm, tự chuyển sang câu kế tiếp
-    while (Z.i < Z.qs.length && !Z.answered) {
-      const w0 = this.byId(Z.qs[Z.i].id);
-      if (w0 && !SRS.isDue(w0, SRS.today()) && !SRS.isNew(w0)) { Z.results.push({ id: w0.id, word: w0.word, ok: true, hint: 0, lv: w0.level, auto: true }); Z.i++; } else break;
-    }
+    // Từ đã được chấm ở nơi khác hôm nay (Flashcard): hiện như đã chấm
+    Z.qs.forEach((q) => { const w0 = this.byId(q.id); if (w0 && q.st.rated === null && !SRS.isNew(w0) && w0.lastReviewed === t && !SRS.isDue(w0, t)) { q.st.rated = w0.level; q.st.external = true; } });
     const info = UI.$('#fcInfo'); if (info) info.textContent = Z.qs.length && Z.i < Z.qs.length ? `· Câu ${Z.i + 1}/${Z.qs.length}` : '';
     let h;
     if (!Z.qs.length) {
       h = `<div class="fcidle"><p>${this.dueWords().length ? 'Các từ cần ôn chưa có câu ví dụ phù hợp để làm bài điền từ. Hãy thêm ví dụ cho từ (cột “Ví dụ” trong Kho từ vựng) hoặc ôn bằng Flashcard.' : 'Không còn từ nào đến hạn hôm nay.'}</p><button class="btn" data-act="czRestart">Tải lại</button></div>`;
     } else if (Z.i >= Z.qs.length) {
-      const real = Z.results.filter((r) => !r.auto), auto = Z.results.length - real.length;
-      const rated = Z.results.filter((r) => r.lv !== null).length, wrong = real.filter((r) => !r.ok);
+      const done = Z.qs.filter((q) => q.st.status !== 'idle'), good = done.filter((q) => q.st.status === 'correct' && !q.st.hint).length, hinted = done.filter((q) => q.st.status === 'correct' && q.st.hint).length;
+      const bad = Z.qs.filter((q) => q.st.status !== 'correct' && !q.st.external), rated = Z.qs.filter((q) => q.st.rated !== null).length;
       h = `<div class="czdone"><h3>Xong ${Z.qs.length} câu</h3>
-        <div class="czstats"><div><b>${real.filter((r) => r.ok && !r.hint).length}</b><small>đúng, không gợi ý</small></div><div><b>${real.filter((r) => r.ok && r.hint).length}</b><small>đúng, có gợi ý</small></div><div><b>${wrong.length}</b><small>chưa đúng</small></div></div>
-        <p class="muted">Đã chấm mức nhớ cho ${rated}/${Z.qs.length} từ${auto ? ` (${auto} từ đã chấm ở Flashcard)` : ''}.${Z.skipped ? ` ${Z.skipped} từ chưa có câu ví dụ phù hợp nên không có trong bài.` : ''}</p>
-        <div class="row"><button class="btn primary" data-act="czRestart">Làm các từ còn đến hạn</button></div></div>`;
+        <div class="czstats"><div><b>${good}</b><small>đúng, không gợi ý</small></div><div><b>${hinted}</b><small>đúng, có gợi ý</small></div><div><b>${bad.length}</b><small>chưa đúng / bỏ qua</small></div></div>
+        <p class="muted">Đã chấm mức nhớ cho ${rated}/${Z.qs.length} từ.${Z.skipped ? ` ${Z.skipped} từ chưa có câu ví dụ phù hợp nên không có trong bài.` : ''}</p>
+        <div class="row"><button class="btn" data-act="czPrev">◀ Quay lại câu cuối</button><button class="btn primary" data-act="czRestart">Làm các từ còn đến hạn</button></div></div>`;
     } else {
-      const q = Z.qs[Z.i];
-      const blank = Z.answered ? `<b class="cz-ans ${Z.ok ? 'good' : 'bad'}">${UI.esc(q.span)}</b>` : '<span class="cz-blank">__________</span>';
-      const w1 = this.byId(q.id);
+      const q = cur(), S = q.st, w1 = this.byId(q.id);
+      const show = S.status === 'correct' || S.status === 'revealed';
+      const blank = show ? `<b class="cz-ans ${S.status === 'correct' ? 'good' : 'bad'}">${UI.esc(q.span)}</b>` : '<span class="cz-blank">__________</span>';
+      const hintLine = S.hint === 1 ? `Gợi ý: <b class="cz-h">${UI.esc(mask(q.span))}</b>` : S.hint >= 2 ? `Gợi ý: <b class="cz-h">${UI.esc(q.span)}</b>` : '';
       const lvLine = w1 && !SRS.isNew(w1) ? `<p class="fc-lv muted">Mốc hiện tại: ${SRS.LEVELS[w1.level].days} ngày · chấm lúc ${w1.lastReviewed ? SRS.fmt(w1.lastReviewed) : '—'}</p>` : '';
-      const hintLine = Z.hint === 1 ? `Gợi ý: <b class="cz-h">${UI.esc(mask(q.span))}</b>` : Z.hint >= 2 ? `Gợi ý: <b class="cz-h">${UI.esc(q.span)}</b>` : '';
+      const editable = S.status === 'idle' || S.status === 'wrong';
+      let action;
+      if (S.status === 'idle') action = `<div class="row"><button class="btn primary" data-act="czCheck">Kiểm tra</button></div>`;
+      else if (S.status === 'wrong') action = `<div class="czfb bad">❌ Chưa đúng. Hãy viết lại hoặc bấm Gợi ý.</div>
+        <div class="row"><button class="btn primary" data-act="czCheck">Kiểm tra lại</button><button class="btn" data-act="czReveal">👀 Xem đáp án</button></div>`;
+      else action = `<div class="czfb ${S.status === 'correct' ? 'good' : 'bad'}">${S.status === 'correct' ? `✅ Chính xác!${S.tries > 1 ? ` (sau ${S.tries} lần viết)` : ''}` : `Đáp án: <b>${UI.esc(q.span)}</b>`}${q.word !== q.span ? ` <span class="muted">(từ vựng: ${UI.esc(q.word)})</span>` : ''}</div>
+        <div class="row"><button class="btn sm" data-act="czSpeak">${I('volume', 15)} Nghe câu</button>${S.status === 'revealed' ? '<button class="btn sm ghost" data-act="czRetry">✏️ Viết lại</button>' : ''}<span class="muted">${S.rated !== null ? '' : 'Chọn mức nhớ của từ này:'}</span></div>
+        ${S.rated !== null ? `<p class="rated">Đã đánh dấu: <span class="tag ${SRS.LEVELS[S.rated].cls}">${SRS.LEVELS[S.rated].short}</span>${w1 && w1.schedule[0] ? ` → nhắc lại ${SRS.fmtFull(w1.schedule[0])}` : ''}. Bấm mức khác để đổi.</p>` : ''}
+        ${this.czRateHTML(q)}`;
       h = `<div class="czbox"><p class="cz-en">${UI.esc(q.before)}${blank}${UI.esc(q.after)}</p>${q.vi ? `<p class="cz-vi">${UI.esc(q.vi)}</p>` : ''}</div>
-        <div class="czin"><input id="czAns" placeholder="Câu trả lời" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" ${Z.answered ? 'disabled' : ''} value="${UI.esc(Z.last || '')}">
-          ${Z.answered ? '' : `<button class="czhint" data-act="czHint">${Z.hint === 0 ? 'Gợi ý' : Z.hint === 1 ? 'Hiện đáp án' : 'Đã hiện'}</button>`}</div>
+        <div class="czin"><input id="czAns" placeholder="Câu trả lời" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" ${editable ? '' : 'disabled'} value="${UI.esc(S.last || '')}">
+          ${editable ? `<button class="czhint" data-act="czHint">${S.hint === 0 ? 'Gợi ý' : S.hint === 1 ? 'Hiện đáp án' : 'Đã hiện'}</button>` : ''}</div>
         ${hintLine ? `<p class="cz-hl">${hintLine}</p>` : ''}
         ${lvLine}
-        ${Z.answered
-          ? `<div class="czfb ${Z.ok ? 'good' : 'bad'}">${Z.ok ? '✅ Chính xác!' : `❌ Chưa đúng. Đáp án: <b>${UI.esc(q.span)}</b>`}${q.word !== q.span ? ` <span class="muted">(từ vựng: ${UI.esc(q.word)})</span>` : ''}</div>
-             <div class="row"><button class="btn sm" data-act="czSpeak">${I('volume', 15)} Nghe câu</button><span class="muted">Chọn mức nhớ của từ này:</span></div>
-             ${this.czRateHTML(Z, q)}`
-          : `<div class="row"><button class="btn primary" data-act="czCheck">Kiểm tra</button><button class="btn ghost" data-act="czSkip">Bỏ qua</button></div>`}`;
+        ${action}
+        <div class="fc-nav"><button class="btn" data-act="czPrev" ${Z.i === 0 ? 'disabled' : ''}>◀ Trước</button><span class="muted">← → để chuyển câu</span><button class="btn" data-act="czNext">${Z.i === Z.qs.length - 1 ? 'Kết thúc' : 'Sau'} ▶</button></div>`;
     }
     el.innerHTML = `<div class="cz">${h}</div>`;
-    if (!Z.answered && Z.qs.length && Z.i < Z.qs.length) { const a = UI.$('#czAns'); if (a) a.focus(); }
+    const a = UI.$('#czAns'); if (a && !a.disabled) { a.focus(); a.setSelectionRange(a.value.length, a.value.length); }
   };
 
-  App.czRateHTML = function (Z, q) {
-    const t = SRS.today();
-    if (Z.pickG == null) {
-      return `<div class="rate">${SRS.GROUPS.map((g, i) => `<button class="lv ${g.cls}" data-act="czGroup" data-g="${i}"><b>${g.emoji} ${i + 1}. ${g.short}</b><small>${SRS.DAYS[i * 2]}d · ${SRS.DAYS[i * 2 + 1]}d</small></button>`).join('')}</div>`;
+  App.czRateHTML = function (q) {
+    const t = SRS.today(), S = q.st;
+    if (S.pickG == null) {
+      return `<div class="rate">${SRS.GROUPS.map((g, i) => `<button class="lv ${g.cls} ${S.rated !== null && SRS.LEVELS[S.rated].group === i ? 'sel' : ''}" data-act="czGroup" data-g="${i}"><b>${g.emoji} ${i + 1}. ${g.short}</b><small>${SRS.DAYS[i * 2]}d · ${SRS.DAYS[i * 2 + 1]}d</small></button>`).join('')}</div>`;
     }
-    const g = Z.pickG;
-    return `<div class="rate2 open">${[g * 2, g * 2 + 1].map((i, k) => `<button class="lv2 ${SRS.LEVELS[i].cls}" data-act="czRate" data-lv="${i}"><b>${k + 1}. Sau ${SRS.LEVELS[i].days} ngày</b><small>${SRS.fmtFull(SRS.addDays(t, SRS.LEVELS[i].days))}</small></button>`).join('')}</div>
+    const g = S.pickG;
+    return `<div class="rate2 open">${[g * 2, g * 2 + 1].map((i, k) => `<button class="lv2 ${SRS.LEVELS[i].cls} ${S.rated === i ? 'sel' : ''}" data-act="czRate" data-lv="${i}"><b>${k + 1}. Sau ${SRS.LEVELS[i].days} ngày</b><small>${SRS.fmtFull(SRS.addDays(t, SRS.LEVELS[i].days))}</small></button>`).join('')}</div>
       <div class="row end"><button class="btn ghost" data-act="czBack">← Đổi nhóm (Backspace)</button></div>`;
   };
 
-  const cur = () => App.cz.qs[App.cz.i];
-  const advance = (lv) => {
-    const Z = App.cz, q = cur();
-    if (q) Z.results.push({ id: q.id, word: q.word, ok: Z.ok, hint: Z.hint, lv });
-    Z.i++; Z.hint = 0; Z.answered = false; Z.ok = false; Z.last = ''; Z.pickG = null;
-    App.refresh();   // cập nhật số liệu, bảng và biểu đồ ở bên cạnh
-  };
+  const go = (i) => { const Z = App.cz; Z.i = Math.max(0, Math.min(Z.qs.length, i)); App.czRender(); };
   App.actions.reviewMode = function (el) { TTS.stop(); this.reviewMode = el.dataset.m; if (this.reviewMode === 'cz') this.cz.started = false; this.refresh(); };
   App.actions.czRestart = function () { this.cz.started = false; this.refresh(); };
-  App.actions.czHint = function () { const Z = this.cz; if (Z.hint < 2 && !Z.answered) { Z.last = (UI.$('#czAns') || {}).value || ''; Z.hint++; this.czRender(); const a = UI.$('#czAns'); if (a) { a.focus(); a.setSelectionRange(a.value.length, a.value.length); } } };
+  App.actions.czPrev = function () { go(this.cz.i - 1); };
+  App.actions.czNext = function () { const q = cur(); if (q) q.st.pickG = null; go(this.cz.i + 1); };
+  App.actions.czHint = function () {
+    const q = cur(); if (!q || !(q.st.status === 'idle' || q.st.status === 'wrong') || q.st.hint >= 2) return;
+    q.st.last = (UI.$('#czAns') || {}).value || ''; q.st.hint++; this.czRender();
+  };
   App.actions.czCheck = function () {
-    const Z = this.cz, q = cur(); if (!q || Z.answered) return;
+    const q = cur(); if (!q) return;
     const val = (UI.$('#czAns') || {}).value || '';
     if (!val.trim()) { UI.toast('Hãy nhập câu trả lời hoặc bấm Gợi ý'); return; }
-    Z.ok = norm(val) === norm(q.span); Z.answered = true; Z.last = val.trim(); Z.pickG = null;
+    q.st.last = val.trim(); q.st.tries++;
+    q.st.status = norm(val) === norm(q.span) ? 'correct' : 'wrong';
+    q.st.pickG = null;
     this.czRender();
   };
-  App.actions.czSkip = function () { advance(null); };
+  App.actions.czReveal = function () { const q = cur(); if (!q) return; q.st.status = 'revealed'; q.st.pickG = null; this.czRender(); };
+  App.actions.czRetry = function () { const q = cur(); if (!q) return; q.st.status = 'idle'; q.st.last = ''; q.st.pickG = null; this.czRender(); };
   App.actions.czSpeak = function () { const q = cur(); if (q) TTS.speakExample(q.example); };
-  App.actions.czGroup = function (el) { this.cz.pickG = +el.dataset.g; this.czRender(); };
-  App.actions.czBack = function () { this.cz.pickG = null; this.czRender(); };
+  App.actions.czGroup = function (el) { const q = cur(); if (q) { q.st.pickG = +el.dataset.g; this.czRender(); } };
+  App.actions.czBack = function () { const q = cur(); if (q) { q.st.pickG = null; this.czRender(); } };
   App.actions.czRate = function (el) {
     const q = cur(), w = q && this.byId(q.id); if (!w) return;
-    const lv = +el.dataset.lv;
-    SRS.rate(w, lv, SRS.today()); Store.save();
+    const lv = +el.dataset.lv, t = SRS.today();
+    // đổi mức đã chấm hôm nay (ở đây hoặc ở Flashcard): hoàn tác lần chấm trước rồi chấm lại, không đếm trùng
+    if (q.st.rated !== null && w.lastReviewed === t) SRS.unrate(w, t);
+    SRS.rate(w, lv, t); Store.save();
+    q.st.rated = lv; q.st.external = false; q.st.pickG = null;
     UI.toast('“' + w.word + '” → ' + SRS.LEVELS[lv].short + ', nhắc lại ' + SRS.fmtFull(w.schedule[0]));
-    advance(lv);
+    this.cz.i = Math.min(this.cz.qs.length, this.cz.i + 1);
+    this.refresh();   // cập nhật số liệu, bảng và biểu đồ bên cạnh
   };
   document.addEventListener('keydown', (e) => {
     if (App.tab !== 'review' || App.reviewMode !== 'cz') return;
-    const Z = App.cz;
+    const q = cur();
     if (e.target.id === 'czAns') { if (e.key === 'Enter') { e.preventDefault(); App.actions.czCheck.call(App); } return; }
-    if (/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName || '') || !Z.answered) return;
-    if (/^[1-5]$/.test(e.key) && Z.pickG == null) App.actions.czGroup.call(App, { dataset: { g: +e.key - 1 } });
-    else if (/^[12]$/.test(e.key) && Z.pickG != null) App.actions.czRate.call(App, { dataset: { lv: Z.pickG * 2 + (+e.key - 1) } });
-    else if (e.key === 'Backspace' && Z.pickG != null) { e.preventDefault(); App.actions.czBack.call(App); }
+    if (/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName || '')) return;
+    if (e.key === 'ArrowRight') { App.actions.czNext.call(App); return; }
+    if (e.key === 'ArrowLeft') { App.actions.czPrev.call(App); return; }
+    if (!q || !(q.st.status === 'correct' || q.st.status === 'revealed')) return;
+    if (/^[1-5]$/.test(e.key) && q.st.pickG == null) App.actions.czGroup.call(App, { dataset: { g: +e.key - 1 } });
+    else if (/^[12]$/.test(e.key) && q.st.pickG != null) App.actions.czRate.call(App, { dataset: { lv: q.st.pickG * 2 + (+e.key - 1) } });
+    else if (e.key === 'Backspace' && q.st.pickG != null) { e.preventDefault(); App.actions.czBack.call(App); }
   });
   App.clozeFindSpan = findSpan; App.clozeMask = mask;
 })();
