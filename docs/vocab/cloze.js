@@ -85,22 +85,45 @@
 
   /* ---- Điền từ ngay trong trang "Ôn hôm nay": làm câu → tự chấm mức nhớ → lịch ôn cập nhật. Có Trước/Sau và viết lại. ---- */
   App.reviewMode = 'fc';
-  App.cz = { qs: [], i: 0, started: false, skipped: 0 };
+  App.cz = { qs: [], i: 0, started: false, skipped: 0, nMeaning: 0 };
+
+  function answersOf(word) {
+    const base = String(word || '').replace(/\([^)]*\)/g, ' ').replace(/\.{2,}|…/g, ' ');
+    const out = [];
+    base.split(/\s*=\s*|\s+\/\s+/).forEach((seg) => {
+      seg = seg.trim();
+      const sl = /(\w+)\/(\w+)(?:\/(\w+))?/.exec(seg);
+      const list = sl ? [sl[1], sl[2], sl[3]].filter(Boolean).map((alt) => seg.replace(sl[0], alt)) : [seg];
+      list.forEach((s) => {
+        const toks = s.split(/\s+/).filter(Boolean), keep = [];
+        toks.forEach((x, k) => { if (x === '+' || (toks[k - 1] === '+' && k === toks.length - 1) || PLACEHOLDER.has(x.toLowerCase())) return; keep.push(x); });   // bỏ "+ disease", sb, sth...
+        const t = keep.join(' ').trim();
+        if (t && !out.includes(t)) out.push(t);
+      });
+    });
+    return out;
+  }
 
   const newState = () => ({ hint: 0, last: '', status: 'idle', tries: 0, rated: null });   // status: idle | wrong | correct | revealed
 
   App.clozeBuild = function () {
     const pool = this.dueWords();   // từ đang đến hạn, xếp theo ngày hẹn
-    const qs = []; let skipped = 0;
+    const qs = []; let skipped = 0, nMeaning = 0;
     pool.forEach((w) => {
-      if (!w.example) { skipped++; return; }
-      const parts = String(w.example).split(/\s*(?:→|=>|->)\s*/);
-      const en = (parts[0] || '').trim(), vi = (parts[1] || '').trim();
-      const m = en && findSpan(en, w.word);
-      if (!m) { skipped++; return; }
-      qs.push({ id: w.id, word: w.word, en, vi, before: en.slice(0, m.start), span: m.text, after: en.slice(m.end), example: w.example, st: newState() });
+      let m = null, en = '', vi = '';
+      if (w.example) {
+        const parts = String(w.example).split(/\s*(?:→|=>|->)\s*/);
+        en = (parts[0] || '').trim(); vi = (parts[1] || '').trim();
+        m = en && findSpan(en, w.word);
+      }
+      if (m) { qs.push({ id: w.id, word: w.word, en, vi, before: en.slice(0, m.start), span: m.text, after: en.slice(m.end), example: w.example, alts: [m.text], st: newState() }); return; }
+      // chưa có ví dụ phù hợp: hỏi theo nghĩa (đọc nghĩa tiếng Việt → viết từ tiếng Anh) để mọi từ cần ôn đều có câu hỏi
+      const alts = answersOf(w.word);
+      if (!alts.length || !w.meaning) { skipped++; return; }
+      nMeaning++;
+      qs.push({ id: w.id, word: w.word, kind: 'meaning', meaning: w.meaning, pos: w.pos, before: '', span: alts[0], after: '', alts, example: w.example || '', st: newState() });
     });
-    Object.assign(this.cz, { qs, i: 0, skipped, started: true });
+    Object.assign(this.cz, { qs, i: 0, skipped, nMeaning, started: true });
   };
 
   const cur = () => App.cz.qs[App.cz.i];
@@ -113,6 +136,7 @@
     // Từ đã được chấm ở nơi khác hôm nay (Flashcard): hiện như đã chấm
     Z.qs.forEach((q) => { const w0 = this.byId(q.id); if (w0 && q.st.rated === null && !SRS.isNew(w0) && w0.lastReviewed === t && !SRS.isDue(w0, t)) { q.st.rated = w0.level; q.st.external = true; } });
     const info = UI.$('#fcInfo'); if (info) info.textContent = Z.qs.length && Z.i < Z.qs.length ? `· Câu ${Z.i + 1}/${Z.qs.length}` : '';
+    const mix = Z.qs.length && Z.nMeaning ? `<p class="muted cz-note" style="margin:0 0 8px">${Z.qs.length - Z.nMeaning} câu điền từ vào ví dụ + ${Z.nMeaning} câu viết từ theo nghĩa (những từ chưa có ví dụ phù hợp) = ${Z.qs.length} từ cần ôn.</p>` : '';
     let h;
     if (!Z.qs.length) {
       h = `<div class="fcidle"><p>${this.dueWords().length ? 'Các từ cần ôn chưa có câu ví dụ phù hợp để làm bài điền từ. Hãy thêm ví dụ cho từ (cột “Ví dụ” trong Kho từ vựng) hoặc ôn bằng Flashcard.' : 'Không còn từ nào đến hạn hôm nay.'}</p><button class="btn" data-act="czRestart">Tải lại</button></div>`;
@@ -121,7 +145,7 @@
       const bad = Z.qs.filter((q) => q.st.status !== 'correct' && !q.st.external), rated = Z.qs.filter((q) => q.st.rated !== null).length;
       h = `<div class="czdone"><h3>Xong ${Z.qs.length} câu</h3>
         <div class="czstats"><div><b>${good}</b><small>đúng, không gợi ý</small></div><div><b>${hinted}</b><small>đúng, có gợi ý</small></div><div><b>${bad.length}</b><small>chưa đúng / bỏ qua</small></div></div>
-        <p class="muted">Đã chấm mức nhớ cho ${rated}/${Z.qs.length} từ.${Z.skipped ? ` ${Z.skipped} từ chưa có câu ví dụ phù hợp nên không có trong bài.` : ''}</p>
+        <p class="muted">Đã chấm mức nhớ cho ${rated}/${Z.qs.length} từ.${Z.skipped ? ` ${Z.skipped} từ không tạo được câu hỏi (thiếu nghĩa).` : ''}</p>
         <div class="row"><button class="btn" data-act="czPrev">◀ Quay lại câu cuối</button><button class="btn primary" data-act="czRestart">Làm các từ còn đến hạn</button></div></div>`;
     } else {
       const q = cur(), S = q.st, w1 = this.byId(q.id);
@@ -138,7 +162,10 @@
         <div class="row"><button class="btn sm" data-act="czSpeak">${I('volume', 15)} Nghe câu</button>${S.status === 'revealed' ? '<button class="btn sm ghost" data-act="czRetry">✏️ Viết lại</button>' : ''}<span class="muted">${S.rated !== null ? '' : 'Chọn mức nhớ của từ này:'}</span></div>
         ${S.rated !== null ? `<p class="rated">Đã đánh dấu: <span class="tag ${SRS.LEVELS[S.rated].cls}">${SRS.LEVELS[S.rated].short}</span>${w1 && w1.schedule[0] ? ` → nhắc lại ${SRS.fmtFull(w1.schedule[0])}` : ''}. Bấm mức khác để đổi.</p>` : ''}
         ${this.czRateHTML(q)}`;
-      h = `<div class="czbox"><p class="cz-en">${UI.esc(q.before)}${blank}${UI.esc(q.after)}</p>${q.vi ? `<p class="cz-vi">${UI.esc(q.vi)}</p>` : ''}</div>
+      const box = q.kind === 'meaning'
+        ? `<p class="cz-vi">Viết từ / cụm từ tiếng Anh có nghĩa:</p><p class="cz-en">${UI.esc(q.meaning)}${q.pos ? ` <span class="pos">${UI.esc(UI.posAbbr(q.pos))}</span>` : ''}</p><p class="cz-en">→ ${blank}${show && q.alts.length > 1 ? ` <span class="muted" style="font-weight:600">(hoặc: ${UI.esc(q.alts.slice(1).join(', '))})</span>` : ''}</p>`
+        : `<p class="cz-en">${UI.esc(q.before)}${blank}${UI.esc(q.after)}</p>${q.vi ? `<p class="cz-vi">${UI.esc(q.vi)}</p>` : ''}`;
+      h = `<div class="czbox">${box}</div>
         <div class="czin"><input id="czAns" placeholder="Câu trả lời" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" ${editable ? '' : 'disabled'} value="${UI.esc(S.last || '')}">
           ${editable ? `<button class="czhint" data-act="czHint">${S.hint === 0 ? 'Gợi ý' : S.hint === 1 ? 'Hiện đáp án' : 'Đã hiện'}</button>` : ''}</div>
         ${hintLine ? `<p class="cz-hl">${hintLine}</p>` : ''}
@@ -146,7 +173,7 @@
         ${action}
         <div class="fc-nav"><button class="btn" data-act="czPrev" ${Z.i === 0 ? 'disabled' : ''}>◀ Trước</button><span class="muted">← → để chuyển câu</span><button class="btn" data-act="czNext">${Z.i === Z.qs.length - 1 ? 'Kết thúc' : 'Sau'} ▶</button></div>`;
     }
-    el.innerHTML = `<div class="cz">${h}</div>`;
+    el.innerHTML = `<div class="cz">${Z.i < Z.qs.length ? mix : ''}${h}</div>`;
     const a = UI.$('#czAns'); if (a && !a.disabled) { a.focus(); a.setSelectionRange(a.value.length, a.value.length); }
   };
 
@@ -174,7 +201,7 @@
     const val = (UI.$('#czAns') || {}).value || '';
     if (!val.trim()) { UI.toast('Hãy nhập câu trả lời hoặc bấm Gợi ý'); return; }
     q.st.last = val.trim(); q.st.tries++;
-    q.st.status = norm(val) === norm(q.span) ? 'correct' : 'wrong';
+    q.st.status = (q.alts || [q.span]).some((a) => norm(a) === norm(val)) ? 'correct' : 'wrong';
     q.st.pickG = null;
     this.czRender();
   };
